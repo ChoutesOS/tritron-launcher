@@ -1,0 +1,2366 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 22:58+0000\n"
+"PO-Revision-Date: 2026-08-29 01:20+0000\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github-"
+"integration@weblate.org>\n"
+"Language-Team: Persian <https://hosted.weblate.org/projects/tritron-launcher/"
+"tritron-launcher/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Weblate 2026.9.dev0\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#: tritron_launcher/backup.py:177 tritron_launcher/backup.py:326
+#, fuzzy
+#| msgid "Extracting %s..."
+msgid "Calculating..."
+msgstr "در حال استخراج %s..."
+
+#: tritron_launcher/backup.py:199
+#, fuzzy
+#| msgid "Game/App"
+msgid "Game"
+msgstr "بازی/برنامه"
+
+#: tritron_launcher/backup.py:204 tritron_launcher/backup.py:368 tritron_launcher/launcher.py:9994
+msgid "Prefix"
+msgstr ""
+
+#: tritron_launcher/backup.py:209 tritron_launcher/backup.py:393 tritron_launcher/launcher.py:3297
+#: tritron_launcher/launcher.py:3326
+msgid "Size"
+msgstr ""
+
+#: tritron_launcher/backup.py:221 tritron_launcher/backup.py:284 tritron_launcher/backup.py:405
+#: tritron_launcher/backup.py:534
+msgid "Total:"
+msgstr ""
+
+#: tritron_launcher/backup.py:347
+msgid "Game/App"
+msgstr "بازی/برنامه"
+
+#: tritron_launcher/backup.py:389
+#, fuzzy
+#| msgid "Shortcut"
+msgid "Shortcuts"
+msgstr "میانبر"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:8105
+msgid "Proton"
+msgstr ""
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:9915
+#: tritron_launcher/launcher.py:9951 tritron_launcher/utils.py:2880
+msgid "Path"
+msgstr "مسیر"
+
+#: tritron_launcher/backup.py:640
+msgid "Backup Destination"
+msgstr ""
+
+#: tritron_launcher/backup.py:653
+msgid "Backup destination path"
+msgstr ""
+
+#: tritron_launcher/backup.py:666
+msgid "No backup yet"
+msgstr ""
+
+#: tritron_launcher/backup.py:667 tritron_launcher/backup.py:1019
+msgid "Last backup:"
+msgstr ""
+
+#: tritron_launcher/backup.py:671 tritron_launcher/backup.py:937
+#, fuzzy
+msgid "Backup now"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/backup.py:682
+msgid "Automatic Backup"
+msgstr ""
+
+#: tritron_launcher/backup.py:688
+msgid "Monday"
+msgstr ""
+
+#: tritron_launcher/backup.py:689
+msgid "Tuesday"
+msgstr ""
+
+#: tritron_launcher/backup.py:690
+msgid "Wednesday"
+msgstr ""
+
+#: tritron_launcher/backup.py:691
+msgid "Thursday"
+msgstr ""
+
+#: tritron_launcher/backup.py:692
+msgid "Friday"
+msgstr ""
+
+#: tritron_launcher/backup.py:693
+msgid "Saturday"
+msgstr ""
+
+#: tritron_launcher/backup.py:694
+msgid "Sunday"
+msgstr ""
+
+#: tritron_launcher/backup.py:779 tritron_launcher/backup.py:1114 tritron_launcher/launcher.py:3375
+#: tritron_launcher/launcher.py:8210 tritron_launcher/launcher.py:8937 tritron_launcher/launcher.py:9068
+#: tritron_launcher/launcher.py:9598 tritron_launcher/launcher.py:9654 tritron_launcher/launcher.py:10076
+#: tritron_launcher/launcher.py:10610 tritron_launcher/proton_manager.py:401
+#: tritron_launcher/proton_manager.py:490 tritron_launcher/shortcut.py:76 tritron_launcher/utils.py:1270
+#: tritron_launcher/utils.py:1281
+msgid "Cancel"
+msgstr "انصراف"
+
+#: tritron_launcher/backup.py:783 tritron_launcher/backup.py:1118 tritron_launcher/backup.py:1306
+#: tritron_launcher/launcher.py:8214 tritron_launcher/launcher.py:8734 tritron_launcher/launcher.py:8941
+#: tritron_launcher/launcher.py:10080 tritron_launcher/launcher.py:10606 tritron_launcher/shortcut.py:80
+#: tritron_launcher/utils.py:1623
+msgid "Ok"
+msgstr "باشه"
+
+#: tritron_launcher/backup.py:825 tritron_launcher/backup.py:856 tritron_launcher/utils.py:2274
+#, fuzzy
+#| msgid "Disable Hidraw"
+msgid "Disabled"
+msgstr "غیر فعال کردن Hidraw"
+
+#: tritron_launcher/backup.py:826 tritron_launcher/backup.py:858
+msgid "Daily"
+msgstr ""
+
+#: tritron_launcher/backup.py:831 tritron_launcher/backup.py:852
+msgid "Weekly"
+msgstr ""
+
+#: tritron_launcher/backup.py:837 tritron_launcher/backup.py:854
+msgid "Monthly"
+msgstr ""
+
+#: tritron_launcher/backup.py:854
+msgid "Day"
+msgstr ""
+
+#: tritron_launcher/backup.py:900
+#, fuzzy
+msgid "Select the backup destination"
+msgstr "یک فایل پشتیبان گیری برای برگرداندن انتخاب کنید"
+
+#: tritron_launcher/backup.py:943
+#, fuzzy
+#| msgid "Extracting %s..."
+msgid "Cancelling..."
+msgstr "در حال استخراج %s..."
+
+#: tritron_launcher/backup.py:960
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to save the backup settings?"
+msgstr "آیا می‌خواهید تغییرات را ذخیره کنید؟"
+
+#: tritron_launcher/backup.py:962 tritron_launcher/backup.py:1320 tritron_launcher/launcher.py:1532
+#: tritron_launcher/launcher.py:3079 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5387
+#: tritron_launcher/launcher.py:7372 tritron_launcher/launcher.py:8734
+msgid "Yes"
+msgstr "بله"
+
+#: tritron_launcher/backup.py:963 tritron_launcher/backup.py:1321 tritron_launcher/launcher.py:1533
+#: tritron_launcher/launcher.py:3080 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5388
+#: tritron_launcher/launcher.py:7373 tritron_launcher/launcher.py:8735
+msgid "No"
+msgstr "خیر"
+
+#: tritron_launcher/backup.py:975 tritron_launcher/backup_daemon.py:566
+msgid "Backup failed: not enough disk space ({} needed, {} available)."
+msgstr ""
+
+#: tritron_launcher/backup.py:985 tritron_launcher/backup.py:1027
+#, fuzzy
+#| msgid "Cancel"
+msgid "Cancel backup"
+msgstr "انصراف"
+
+#: tritron_launcher/backup.py:1104
+#, fuzzy
+#| msgid "Extracting %s..."
+msgid "Extracting backup..."
+msgstr "در حال استخراج %s..."
+
+#: tritron_launcher/backup.py:1261
+msgid "Restoring backup..."
+msgstr ""
+
+#: tritron_launcher/backup.py:1303
+#, fuzzy
+msgid "Failed to restore backup:"
+msgstr "حذف Prefix ناموفق بود."
+
+#: tritron_launcher/backup.py:1304 tritron_launcher/backup.py:1318 tritron_launcher/launcher.py:8675
+#, fuzzy
+#| msgid "Restore"
+msgid "Restore Backup"
+msgstr "برگرداندن"
+
+#: tritron_launcher/backup.py:1317 tritron_launcher/launcher.py:8721
+msgid "Are you sure you want to overwrite the settings?"
+msgstr "آیا اطمینان دارید می خواهید تنظیمات را جایگزین کنید؟"
+
+#: tritron_launcher/backup_daemon.py:158
+#, fuzzy
+#| msgid "Default Prefix Tools"
+msgid "Default Prefix"
+msgstr "ابزار های پیش فرض Prefix"
+
+#: tritron_launcher/backup_daemon.py:517
+#, fuzzy
+msgid "Backup started"
+msgstr "پشتیبان گیری/برگرداندن تنظیمات"
+
+#: tritron_launcher/backup_daemon.py:529
+#, fuzzy
+msgid "Backup cancelled"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/backup_daemon.py:531
+#, fuzzy
+msgid "Backup completed"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/backup_daemon.py:589 tritron_launcher/backup_daemon.py:784
+#, fuzzy
+msgid "Backup failed."
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/keyboard.py:34
+msgid "Virtual Keyboard"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1511 tritron_launcher/launcher.py:1750 tritron_launcher/launcher.py:2124
+#: tritron_launcher/launcher.py:2145 tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3062 tritron_launcher/launcher.py:3125
+msgid "All"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1513 tritron_launcher/launcher.py:1752 tritron_launcher/launcher.py:2138
+#: tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+msgid "Uncategorized"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1530
+#, fuzzy
+#| msgid "Are you sure you want to delete %s?"
+msgid "Are you sure you want to quit?"
+msgstr "آیا اطمینان دارید می خواهید %s را پاک کنید؟"
+
+#: tritron_launcher/launcher.py:1539
+msgid "An installation is in progress."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1542
+msgid "A backup is in progress."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1721
+#, fuzzy
+msgid "Kill all running games"
+msgstr "بستن اجباری تمام بازی های باز"
+
+#: tritron_launcher/launcher.py:1727
+msgid "Filter..."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1737
+msgid "Alphabetical"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1738 tritron_launcher/launcher.py:4477
+#, fuzzy
+msgid "Playtime"
+msgstr "باز کردن"
+
+#: tritron_launcher/launcher.py:1739 tritron_launcher/launcher.py:5337
+msgid "Last played"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1740 tritron_launcher/launcher.py:3255
+msgid "Custom"
+msgstr ""
+
+#: tritron_launcher/launcher.py:2139 tritron_launcher/launcher.py:2140 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3061 tritron_launcher/launcher.py:4133 tritron_launcher/launcher.py:4144
+#: tritron_launcher/launcher.py:5459
+msgid "None"
+msgstr ""
+
+#: tritron_launcher/launcher.py:2986
+msgid "Manage categories"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3020
+msgid "Manage Categories"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3076 tritron_launcher/launcher.py:3947
+#, fuzzy
+#| msgid "Are you sure you want to delete %s?"
+msgid "Are you sure you want to delete?"
+msgstr "آیا اطمینان دارید می خواهید %s را پاک کنید؟"
+
+#: tritron_launcher/launcher.py:3077 tritron_launcher/launcher.py:4184
+msgid "Delete"
+msgstr "حذف"
+
+#: tritron_launcher/launcher.py:3252 tritron_launcher/launcher.py:3265 tritron_launcher/launcher.py:3272
+#: tritron_launcher/launcher.py:8062 tritron_launcher/launcher.py:8123 tritron_launcher/launcher.py:10013
+#: tritron_launcher/shortcut.py:51 tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2270
+#: tritron_launcher/utils.py:3054
+#, fuzzy
+msgid "Default"
+msgstr "Proton پیشفرض"
+
+#: tritron_launcher/launcher.py:3253
+msgid "Accent color"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3254
+msgid "Dominant color"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3257
+#, fuzzy
+msgid "Background color"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/launcher.py:3266
+msgid "Light"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3267
+msgid "Dark"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3269
+msgid "Color Scheme"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3272
+msgid "Accent Color"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3273 tritron_launcher/launcher.py:3274
+#, fuzzy
+msgid "Background"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/launcher.py:3274
+msgid "Widgets"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3274
+msgid "Text/Icon"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3275 tritron_launcher/launcher.py:3340
+msgid "Overview"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3276 tritron_launcher/launcher.py:8930 tritron_launcher/launcher.py:9871
+#: tritron_launcher/launcher.py:9897 tritron_launcher/launcher.py:9929 tritron_launcher/shortcut.py:41
+msgid "Title"
+msgstr "عنوان"
+
+#: tritron_launcher/launcher.py:3277
+msgid "Title outline"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3278
+msgid "Details text"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3279
+#, fuzzy
+msgid "Details background"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/launcher.py:3280
+msgid "Details border"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3292
+msgid "Above"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3293
+msgid "Below"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3296 tritron_launcher/launcher.py:3324
+msgid "Position"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3302
+msgid "Top"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3302
+msgid "Middle"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3302
+msgid "Bottom"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3304
+msgid "Sets how games are positioned on the screen"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3306
+msgid "Vertical"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3307
+msgid "Horizontal"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3308
+msgid "Sets how games are scrolled through"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3310
+msgid "Carousel"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3311
+msgid "Shelf"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3325
+msgid "Orientation"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3327
+msgid "Style"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3331
+msgid "Layout"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3337
+msgid "Labels"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3337
+msgid "Displays the game title below the cover"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3338
+msgid "Platform icons"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3338
+msgid "Displays the platform icon on each game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3339
+msgid "Banner"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3339 tritron_launcher/launcher.py:3668
+msgid "Displays a banner for the currently selected game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3340
+msgid ""
+"Displays a panel with the game title, categories, playtime, and last played "
+"date"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3341
+#, fuzzy
+msgid "Hidden games"
+msgstr "نمایش بازی های پنهان شده"
+
+#: tritron_launcher/launcher.py:3341
+#, fuzzy
+msgid "Displays hidden games"
+msgstr "نمایش بازی های پنهان شده"
+
+#: tritron_launcher/launcher.py:3341
+#, fuzzy
+msgid "Ctrl+H toggles hidden games"
+msgstr "برای نمایش دادن یا پنهان کردن بازی‌ها Ctrl+H را فشار دهید."
+
+#: tritron_launcher/launcher.py:3342
+msgid "Auto-hide"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3342
+msgid "Automatically hides widgets"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3343
+msgid "Filter"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3343
+#, fuzzy
+msgid "Displays a button to filter games"
+msgstr "بستن اجباری تمام بازی های باز"
+
+#: tritron_launcher/launcher.py:3343
+msgid "Ctrl+F opens the filter"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3344 tritron_launcher/launcher.py:5321
+msgid "Categories"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3344
+msgid "Displays a button to manage game categories"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3345
+msgid "Clock"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3345
+msgid "Displays a clock"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3346
+msgid "Sort"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3346
+msgid "Displays a button to change the game sorting order"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3347
+msgid "Kill"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3347
+#, fuzzy
+msgid "Displays a button to kill all running games"
+msgstr "بستن اجباری تمام بازی های باز"
+
+#: tritron_launcher/launcher.py:3353
+msgid "Display"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3378
+msgid "Done"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3390
+#, fuzzy
+#| msgid "Restore"
+msgid "Restore Defaults"
+msgstr "برگرداندن"
+
+#: tritron_launcher/launcher.py:3531
+msgid "Opacity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3669
+#, fuzzy
+msgid "Covers or Showcase mode with SteamGridDB"
+msgstr "استیم"
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Rows"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Columns"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3832
+msgid "Shut down"
+msgstr "خاموش کردن"
+
+#: tritron_launcher/launcher.py:3833
+msgid "Reboot"
+msgstr "راه اندازی مجدد"
+
+#: tritron_launcher/launcher.py:3834
+#, fuzzy
+msgid "Close Tritron Launcher"
+msgstr "باز کردن Tritron Launcher"
+
+#: tritron_launcher/launcher.py:3949
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Uninstall the game"
+msgstr "%s نصب نشد!"
+
+#: tritron_launcher/launcher.py:3954
+#, fuzzy
+msgid "Delete the prefix:"
+msgstr "prefix را هم پاک کن."
+
+#: tritron_launcher/launcher.py:3961
+#, python-format
+msgid "WARNING: This prefix is used by %d other games."
+msgstr ""
+
+#: tritron_launcher/launcher.py:3963
+msgid "WARNING: This prefix is used by 1 other game."
+msgstr ""
+
+#: tritron_launcher/launcher.py:4080
+#, fuzzy
+msgid "Playtime: {}"
+msgstr "باز کردن"
+
+#: tritron_launcher/launcher.py:4088
+#, fuzzy
+msgid "Playing for: {}"
+msgstr "باز کردن"
+
+#: tritron_launcher/launcher.py:4093
+msgid "Last played: {}"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4094 tritron_launcher/launcher.py:5338
+msgid "Never played"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4122
+msgid "Remove from hidden"
+msgstr "حذف از حالت مخفی"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Hide"
+msgstr "پنهان کردن"
+
+#: tritron_launcher/launcher.py:4125 tritron_launcher/utils.py:3880
+msgid "Stop"
+msgstr "توقف"
+
+#: tritron_launcher/launcher.py:4127
+msgid "Play with logs"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4129
+msgid "Play"
+msgstr "باز کردن"
+
+#: tritron_launcher/launcher.py:4183
+msgid "Edit"
+msgstr "ویرایش"
+
+#: tritron_launcher/launcher.py:4187
+msgid "Repair"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4188 tritron_launcher/launcher.py:5385
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Uninstall"
+msgstr "%s نصب نشد!"
+
+#: tritron_launcher/launcher.py:4191
+msgid "Duplicate"
+msgstr "تکثیر"
+
+#: tritron_launcher/launcher.py:4194 tritron_launcher/launcher.py:5321
+msgid "Category"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4196
+msgid "Open game location"
+msgstr "باز کردن محل بازی"
+
+#: tritron_launcher/launcher.py:4199
+msgid "Open prefix location"
+msgstr "بازکردن محل prefix"
+
+#: tritron_launcher/launcher.py:4202
+#, fuzzy
+msgid "Show logs"
+msgstr "نمایش لاگ"
+
+#: tritron_launcher/launcher.py:4209
+#, fuzzy
+msgid "Run file in the prefix"
+msgstr "اجرا کردن یک فایل در prefix"
+
+#: tritron_launcher/launcher.py:4223
+msgid "Clear recent"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4226 tritron_launcher/launcher.py:4274
+msgid "Recent"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4344
+#, fuzzy
+#| msgid "hour"
+msgid "{} hour"
+msgstr "ساعت"
+
+#: tritron_launcher/launcher.py:4344
+#, fuzzy
+#| msgid "hours"
+msgid "{} hours"
+msgstr "ساعت"
+
+#: tritron_launcher/launcher.py:4347
+#, fuzzy
+#| msgid "minute"
+msgid "{} minute"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4347
+#, fuzzy
+#| msgid "minutes"
+msgid "{} minutes"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4354 tritron_launcher/launcher.py:4371
+msgid "Less than a minute"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4403
+msgid "Just now"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4408
+#, fuzzy
+#| msgid "minute"
+msgid "A minute ago"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4409
+#, fuzzy
+#| msgid "minute"
+msgid "{} minutes ago"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4414
+msgid "An hour ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4415
+msgid "{} hours ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4420
+msgid "Yesterday"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4421
+msgid "{} days ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4426
+#, fuzzy
+#| msgid "minute"
+msgid "A week ago"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4427
+msgid "{} weeks ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4432
+#, fuzzy
+#| msgid "minute"
+msgid "A month ago"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4433
+#, fuzzy
+#| msgid "minute"
+msgid "{} months ago"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4437
+#, fuzzy
+#| msgid "minute"
+msgid "A year ago"
+msgstr "دقیقه"
+
+#: tritron_launcher/launcher.py:4438
+msgid "{} years ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5326
+#, fuzzy
+msgid "Playing for"
+msgstr "باز کردن"
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d, %Y"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5384
+#, fuzzy, python-format
+#| msgid "Installing %s..."
+msgid "Uninstall %s?"
+msgstr "در حال نصب کردن %s..."
+
+#: tritron_launcher/launcher.py:5396
+#, python-format
+msgid "Failed to uninstall %s"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5555
+#, fuzzy
+msgid "Select a file to run in the prefix"
+msgstr "یک فایل برای باز کردن درون prefix انتخاب کنید"
+
+#: tritron_launcher/launcher.py:5598
+#, python-format
+msgid "%s Logs"
+msgstr "لاگ %s"
+
+#: tritron_launcher/launcher.py:5635 tritron_launcher/utils.py:1617
+msgid "Copy to clipboard"
+msgstr "کپی به کلیپبورد"
+
+#: tritron_launcher/launcher.py:5639
+msgid "Open file location"
+msgstr "باز کردن محل فایل"
+
+#: tritron_launcher/launcher.py:5689 tritron_launcher/launcher.py:7183
+#, fuzzy, python-format
+msgid "%s already exists"
+msgstr "%s از قبل وجود دارد."
+
+#: tritron_launcher/launcher.py:5828 tritron_launcher/launcher.py:7026
+#, fuzzy, python-format
+msgid "%s is running"
+msgstr "%s از قبل باز است."
+
+#: tritron_launcher/launcher.py:6320 tritron_launcher/launcher.py:8732
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: tritron_launcher/launcher.py:6709
+#, fuzzy
+msgid "Steam games can't run"
+msgstr "%s یافت نشد."
+
+#: tritron_launcher/launcher.py:6710
+msgid "To run Steam games, Tritron Launcher needs access to the host system."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6710 tritron_launcher/utils.py:1754
+msgid "Run the command below in a terminal, then restart Tritron Launcher."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6958
+#, python-format
+msgid "Edit %s"
+msgstr "تغییر %s"
+
+#: tritron_launcher/launcher.py:7083
+#, fuzzy
+msgid "Failed to remove prefix"
+msgstr "حذف Prefix ناموفق بود."
+
+#: tritron_launcher/launcher.py:7324
+#, fuzzy
+msgid "No internet connection"
+msgstr "اینترنت متصل نیست."
+
+#: tritron_launcher/launcher.py:7358
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to discard these prefixes?"
+msgstr "آیا می‌خواهید تغییرات را ذخیره کنید؟"
+
+#: tritron_launcher/launcher.py:7359
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to discard this prefix?"
+msgstr "آیا می‌خواهید تغییرات را ذخیره کنید؟"
+
+#: tritron_launcher/launcher.py:7420 tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1330
+#, fuzzy
+#| msgid "Downloading %s..."
+msgid "Downloading {}..."
+msgstr "در حال دانلود %s..."
+
+#: tritron_launcher/launcher.py:7479
+#, python-format
+msgid "%s was not installed!"
+msgstr "%s نصب نشد!"
+
+#: tritron_launcher/launcher.py:7526
+msgid "Download complete"
+msgstr "دانلود به پایان رسید"
+
+#: tritron_launcher/launcher.py:7533
+#, python-format
+msgid "Error during download: %s"
+msgstr "در هنگام دانلود %s مشکلی پیش آمد"
+
+#: tritron_launcher/launcher.py:7538
+#, python-format
+msgid "Installing %s..."
+msgstr "در حال نصب کردن %s..."
+
+#: tritron_launcher/launcher.py:7540 tritron_launcher/launcher.py:7543 tritron_launcher/launcher.py:7546
+#: tritron_launcher/launcher.py:7550
+#, fuzzy
+msgid "Please close the login window and wait."
+msgstr "لطفا صفحه لاگین را ببندید و سپس منتظر بمانید..."
+
+#: tritron_launcher/launcher.py:7549
+msgid "Please don't change the installation path."
+msgstr "لطفا مسیر نصب را تغییر ندهید."
+
+#: tritron_launcher/launcher.py:7556
+#, fuzzy
+msgid "Please close Wargaming to finish the installation."
+msgstr "لطفا مسیر نصب را تغییر ندهید."
+
+#: tritron_launcher/launcher.py:8043
+msgid "Language"
+msgstr "زبان"
+
+#: tritron_launcher/launcher.py:8047
+#, fuzzy
+msgid "Interface Mode"
+msgstr "حالت رابط کاربری"
+
+#: tritron_launcher/launcher.py:8051
+msgid "List"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8052
+msgid "Grid"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8053
+msgid "Covers"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8054
+#, fuzzy
+#| msgid "Show labels"
+msgid "Showcase"
+msgstr "نشان دادن برچسب اسم"
+
+#: tritron_launcher/launcher.py:8056
+msgid "Customize"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8059
+msgid "Theme"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8063
+msgid "System Theme"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8067
+msgid "Startup Window Size"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8071
+#, fuzzy
+msgid "Default size"
+msgstr "Proton پیشفرض"
+
+#: tritron_launcher/launcher.py:8072
+msgid "Remember size"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8073
+#, fuzzy
+msgid "Maximized"
+msgstr "باز شدن در حالت maximize"
+
+#: tritron_launcher/launcher.py:8074
+#, fuzzy
+msgid "Fullscreen"
+msgstr "مثال: -d3d11 -fullscreen"
+
+#: tritron_launcher/launcher.py:8075 tritron_launcher/launcher.py:8488
+msgid "Alt+Enter toggles fullscreen"
+msgstr "Alt+Enter حالت تمام صفحه را روشن می کند"
+
+#: tritron_launcher/launcher.py:8077
+#, fuzzy
+msgid "SteamGridDB"
+msgstr "استیم"
+
+#: tritron_launcher/launcher.py:8078
+msgid "Automatically fetches game icons, covers, and banners from SteamGridDB"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8082
+msgid "API Key"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8089
+#, fuzzy
+#| msgid "Default Prefixes Location"
+msgid "Prefixes Location"
+msgstr "محل اصلی prefix ها"
+
+#: tritron_launcher/launcher.py:8093
+msgid "The location where prefixes are created"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8102 tritron_launcher/launcher.py:10093
+msgid "Tools"
+msgstr "ابزار ها"
+
+#: tritron_launcher/launcher.py:8109
+msgid "Runtime"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8114 tritron_launcher/launcher.py:8561
+msgid "Proton Manager"
+msgstr "مدیریت کننده Proton"
+
+#: tritron_launcher/launcher.py:8117
+msgid "Miscellaneous"
+msgstr "متفرقه"
+
+#: tritron_launcher/launcher.py:8120 tritron_launcher/launcher.py:10010 tritron_launcher/shortcut.py:48
+msgid "GPU"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8129
+msgid "Auto-close"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8130
+msgid "Automatically closes the application when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8132
+msgid "Autostart"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8133
+msgid "Automatically starts the application with the system"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8135
+msgid "System tray icon"
+msgstr "نشان دادن آیکون در system tray"
+
+#: tritron_launcher/launcher.py:8136
+msgid "Displays the application icon in the system tray"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8139
+msgid "Minimized startup"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8140
+#, fuzzy
+msgid "Starts the application minimized to the system tray"
+msgstr "باز شدن در حالت maximize"
+
+#: tritron_launcher/launcher.py:8143
+msgid "Monochrome icon"
+msgstr "آیکون سیاه سفید"
+
+#: tritron_launcher/launcher.py:8144
+msgid "Displays a monochrome application icon in the system tray"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8147
+#, fuzzy
+msgid "Splash window"
+msgstr "غیرفعال کردن پنجره اسپلش"
+
+#: tritron_launcher/launcher.py:8148
+msgid ""
+"Displays a splash window with information about Proton, Steam Linux Runtime, "
+"and other required components when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8151
+msgid "Automatic updates"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8152
+msgid ""
+"Checks for and updates Proton, Steam Linux Runtime, and other required "
+"components when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8155 tritron_launcher/launcher.py:9464
+msgid "What's new"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8156
+msgid "Displays the release notes when the application starts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8159
+msgid "AppImage update"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8160
+msgid "Checks for a new version of the AppImage when the application starts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8164
+msgid "Auto-create shortcuts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8166
+msgid ""
+"Automatically creates shortcuts when installing something through the file "
+"manager"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8169
+#, fuzzy
+#| msgid "Title"
+msgid "Title Bar"
+msgstr "عنوان"
+
+#: tritron_launcher/launcher.py:8172 tritron_launcher/utils.py:2233
+msgid "System"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8174
+#, fuzzy
+msgid "Hidden"
+msgstr "نمایش بازی های پنهان شده"
+
+#: tritron_launcher/launcher.py:8176
+msgid "System: title bar drawn by the window manager"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8176
+msgid "GTK: default GTK header bar"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8176
+msgid ""
+"Hidden: hides the title bar of the main window, keeping only the window "
+"buttons"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8178
+msgid "Gamepad navigation"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8179
+msgid "Allows navigation through the application using a gamepad"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8181 tritron_launcher/launcher.py:10032 tritron_launcher/shortcut.py:71
+#, fuzzy
+msgid "Wayland driver"
+msgstr "استفاده از درایور Wayland (آزمایشی)"
+
+#: tritron_launcher/launcher.py:8182 tritron_launcher/launcher.py:10033 tritron_launcher/shortcut.py:72
+msgid "Runs games using the Wine Wayland driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8185 tritron_launcher/launcher.py:10035 tritron_launcher/shortcut.py:74
+msgid "Runs 32-bit games using the 64-bit driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8195 tritron_launcher/launcher.py:10022
+msgid "Cloud Sync"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8196 tritron_launcher/launcher.py:10023
+msgid ""
+"Syncs the saves and playtime of Steam, GOG and Epic Games with the cloud"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8199 tritron_launcher/launcher.py:10027 tritron_launcher/shortcut.py:66
+msgid "May fix gamepad issues with some games"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8200 tritron_launcher/launcher.py:10028 tritron_launcher/shortcut.py:67
+msgid "No Sleep"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8201 tritron_launcher/launcher.py:10029 tritron_launcher/shortcut.py:68
+msgid "Prevents the system from suspending while gaming"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8203 tritron_launcher/launcher.py:10031 tritron_launcher/shortcut.py:70
+msgid "Shows the running game as your Discord activity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8205
+msgid "Support the Project"
+msgstr "حمایت کردن از پروژه"
+
+#: tritron_launcher/launcher.py:8223
+msgid "Global Environment Variables"
+msgstr "Environment Variables های عمومی"
+
+#: tritron_launcher/launcher.py:8259
+msgid "Version"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8302
+msgid "Default Prefix Tools"
+msgstr "ابزار های پیش فرض Prefix"
+
+#: tritron_launcher/launcher.py:8332
+msgid "A lightweight and minimalist game launcher"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8341
+msgid "Report a Bug"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8354 tritron_launcher/launcher.py:10092 tritron_launcher/launcher.py:10239
+#: tritron_launcher/shortcut.py:151
+msgid "General"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8355
+#, fuzzy
+msgid "Defaults"
+msgstr "Proton پیشفرض"
+
+#: tritron_launcher/launcher.py:8356
+#, fuzzy
+msgid "Interface"
+msgstr "حالت رابط کاربری"
+
+#: tritron_launcher/launcher.py:8357
+msgid "About"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8365
+msgid "Backup"
+msgstr "پشتیبان گیری"
+
+#: tritron_launcher/launcher.py:8365
+msgid "Restore"
+msgstr "برگرداندن"
+
+#: tritron_launcher/launcher.py:8439
+#, python-format
+msgid "Clear Logs (%s)"
+msgstr "پاک کردن لاگ‌ها (%s)"
+
+#: tritron_launcher/launcher.py:8442
+msgid "Clear Logs"
+msgstr "پاک کردن لاگ‌ها"
+
+#: tritron_launcher/launcher.py:8488
+#, fuzzy
+msgid "Grid, Covers or Showcase mode"
+msgstr "استیم"
+
+#: tritron_launcher/launcher.py:8606
+msgid "Do you want to save the changes?"
+msgstr "آیا می‌خواهید تغییرات را ذخیره کنید؟"
+
+#: tritron_launcher/launcher.py:8636
+#, fuzzy
+msgid "Backup Settings"
+msgstr "پشتیبان گیری/برگرداندن تنظیمات"
+
+#: tritron_launcher/launcher.py:8643
+msgid "Select a backup file to restore"
+msgstr "یک فایل پشتیبان گیری برای برگرداندن انتخاب کنید"
+
+#: tritron_launcher/launcher.py:8649
+msgid "Tritron Launcher Backup files"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8664 tritron_launcher/launcher.py:8698
+#, fuzzy
+msgid "This is not a valid Tritron Launcher backup file."
+msgstr "فایل انتخاب شده یک فایل پشتیبان گیری سالم Tritron Launcher نیست."
+
+#: tritron_launcher/launcher.py:8742 tritron_launcher/launcher.py:11649
+msgid "Select a prefix location"
+msgstr "یک مسیر prefix انتخاب کنید"
+
+#: tritron_launcher/launcher.py:8928
+#, python-format
+msgid "Duplicate %s"
+msgstr "تکثیر %s"
+
+#: tritron_launcher/launcher.py:8989
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to Steam"
+msgstr "در حال دانلود کردن Epic Games..."
+
+#: tritron_launcher/launcher.py:9014
+msgid "Username"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9014
+msgid "Password"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9070 tritron_launcher/launcher.py:9893 tritron_launcher/launcher.py:11130
+msgid "Sign in"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9084 tritron_launcher/launcher.py:9892 tritron_launcher/launcher.py:11127
+#: tritron_launcher/launcher.py:11139
+#, fuzzy
+#| msgid "Downloading..."
+msgid "Loading..."
+msgstr "در حال دانلود..."
+
+#: tritron_launcher/launcher.py:9090
+#, fuzzy
+#| msgid "Downloading Battle.net..."
+msgid "Failed to download Aurelia"
+msgstr "در حال دانلود کردن Battle.net..."
+
+#: tritron_launcher/launcher.py:9142 tritron_launcher/launcher.py:9221
+msgid "Approve this sign-in in your Steam Mobile app."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9157
+msgid "QR sign-in is unavailable"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9183 tritron_launcher/launcher.py:9194 tritron_launcher/launcher.py:9378
+msgid "Signing in..."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9224
+msgid "Steam Guard code sent to your email"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9226
+msgid "Steam Guard code from your Steam Mobile app"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9236
+msgid "Approve this sign-in in your Steam Mobile app, then sign in again."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9256 tritron_launcher/utils.py:2307 tritron_launcher/utils.py:2371
+#: tritron_launcher/utils.py:2378 tritron_launcher/utils.py:2470
+msgid "Sign-in failed"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9277
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to Epic Games"
+msgstr "در حال دانلود کردن Epic Games..."
+
+#: tritron_launcher/launcher.py:9403
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to GOG"
+msgstr "در حال دانلود کردن Epic Games..."
+
+#: tritron_launcher/launcher.py:9422
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to Battle.net"
+msgstr "در حال دانلود کردن Epic Games..."
+
+#: tritron_launcher/launcher.py:9478
+msgid "Don't show this next time"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9592
+msgid "Blizzard does not allow third-party apps to connect to Battle.net."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9593
+msgid ""
+"Use it at your own risk: your account could be suspended or banned.\n"
+"If you prefer a safe option, install the official Battle.net client."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9596 tritron_launcher/utils.py:1561
+msgid "Warning"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9597 tritron_launcher/utils.py:3992
+msgid "Continue"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9600
+#, fuzzy
+#| msgid "Downloading Battle.net..."
+msgid "Install Battle.net"
+msgstr "در حال دانلود کردن Battle.net..."
+
+#: tritron_launcher/launcher.py:9611
+#, python-brace-format
+msgid "Tritron Launcher {0} is available."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9612
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to install it?"
+msgstr "آیا می‌خواهید تغییرات را ذخیره کنید؟"
+
+#: tritron_launcher/launcher.py:9614
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Install"
+msgstr "در حال نصب کردن %s..."
+
+#: tritron_launcher/launcher.py:9615
+msgid "Later"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9617 tritron_launcher/launcher.py:9623
+msgid "Update"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9649
+#, fuzzy, python-brace-format
+#| msgid "Downloading %s..."
+msgid "Downloading Tritron Launcher {0}..."
+msgstr "در حال دانلود %s..."
+
+#: tritron_launcher/launcher.py:9680
+msgid "Failed to install the update."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9745
+msgid "New"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Pre-launch"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Command or script to run before the game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Post-launch"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Command or script to run after the game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9851
+#, fuzzy
+msgid "Steam User"
+msgstr "بازی استیم"
+
+#: tritron_launcher/launcher.py:9868 tritron_launcher/launcher.py:10413 tritron_launcher/launcher.py:10415
+msgid "No Steam users found"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9884
+msgid "User"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9910
+msgid "Account"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9955
+msgid "Path to the game executable"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9972
+#, fuzzy
+msgid "Select an executable"
+msgstr "فایل .exe بازی را انتخاب کنید"
+
+#: tritron_launcher/launcher.py:9973
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Run an installer"
+msgstr "%s نصب نشد!"
+
+#: tritron_launcher/launcher.py:9990
+#, fuzzy
+#| msgid "Default Proton"
+msgid "Specific Runtime"
+msgstr "Proton پیشفرض"
+
+#: tritron_launcher/launcher.py:9998
+#, fuzzy
+msgid "Path to the prefix"
+msgstr "prefix را هم پاک کن."
+
+#: tritron_launcher/launcher.py:10006
+#, fuzzy
+#| msgid "Default Proton"
+msgid "Specific Proton"
+msgstr "Proton پیشفرض"
+
+#: tritron_launcher/launcher.py:10017 tritron_launcher/shortcut.py:55
+msgid "Game Arguments"
+msgstr "Argument های بازی"
+
+#: tritron_launcher/launcher.py:10045
+msgid "Shortcut"
+msgstr "میانبر"
+
+#: tritron_launcher/launcher.py:10050
+msgid "Desktop"
+msgstr "دسکتاب"
+
+#: tritron_launcher/launcher.py:10051
+msgid "App Menu"
+msgstr "منو برنامه"
+
+#: tritron_launcher/launcher.py:10052
+msgid "Steam"
+msgstr "استیم"
+
+#: tritron_launcher/launcher.py:10094 tritron_launcher/shortcut.py:152 tritron_launcher/utils.py:2710
+msgid "Launch Arguments"
+msgstr "Argument های باز کردن"
+
+#: tritron_launcher/launcher.py:10095 tritron_launcher/shortcut.py:153
+msgid "Additional Application"
+msgstr "برنامه اضافه"
+
+#: tritron_launcher/launcher.py:10219
+msgid "Refresh"
+msgstr "تازه کردن"
+
+#: tritron_launcher/launcher.py:10222
+msgid "Load from file"
+msgstr "بارگذاری از فایل"
+
+#: tritron_launcher/launcher.py:10225
+msgid "Load from URL"
+msgstr "بارگذاری از آدرس"
+
+#: tritron_launcher/launcher.py:10228 tritron_launcher/proton_manager.py:334
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:426 tritron_launcher/proton_manager.py:453
+#: tritron_launcher/proton_manager.py:521
+msgid "Remove"
+msgstr "حذف"
+
+#: tritron_launcher/launcher.py:10409
+#, fuzzy
+msgid "Steam not found"
+msgstr "%s یافت نشد."
+
+#: tritron_launcher/launcher.py:10410
+msgid "To add Steam shortcuts, Tritron Launcher needs access to Steam."
+msgstr ""
+
+#: tritron_launcher/launcher.py:10410
+msgid "Run the commands below in a terminal, then restart Tritron Launcher."
+msgstr ""
+
+#: tritron_launcher/launcher.py:10419 tritron_launcher/shortcut.py:169
+#, fuzzy
+msgid "Vulkan Layer not found"
+msgstr "%s یافت نشد."
+
+#: tritron_launcher/launcher.py:10570
+#, fuzzy
+msgid "Select an image for the cover"
+msgstr "یک تصویر برای بنر انتخاب کنید"
+
+#: tritron_launcher/launcher.py:10571
+msgid "Select an image for the banner"
+msgstr "یک تصویر برای بنر انتخاب کنید"
+
+#: tritron_launcher/launcher.py:10572
+#, fuzzy
+msgid "Select an image for the icon"
+msgstr "یک تصویر برای بنر انتخاب کنید"
+
+#: tritron_launcher/launcher.py:10602
+msgid "Enter the image URL"
+msgstr "آدرس تصویر را وارد کنید"
+
+#: tritron_launcher/launcher.py:11129
+msgid "Not logged in"
+msgstr ""
+
+#: tritron_launcher/launcher.py:11130
+#, fuzzy
+msgid "Switch User"
+msgstr "بازی استیم"
+
+#: tritron_launcher/launcher.py:11333
+#, fuzzy
+#| msgid "Select a prefix location"
+msgid "Select an install location"
+msgstr "یک مسیر prefix انتخاب کنید"
+
+#: tritron_launcher/launcher.py:11349
+#, fuzzy
+#| msgid "Steam Game"
+msgid "Add a game"
+msgstr "بازی استیم"
+
+#: tritron_launcher/launcher.py:11356
+msgid "Install a launcher"
+msgstr ""
+
+#: tritron_launcher/launcher.py:11364
+#, fuzzy
+msgid "Experimental"
+msgstr "فعال کردن WOW64 (آزمایشی)"
+
+#: tritron_launcher/launcher.py:11418
+#, fuzzy
+msgid "Select the game installer"
+msgstr "فایل .exe بازی را انتخاب کنید"
+
+#: tritron_launcher/launcher.py:11626
+#, fuzzy
+msgid "Select the game executable"
+msgstr "فایل .exe بازی را انتخاب کنید"
+
+#: tritron_launcher/proton_manager.py:161
+msgid "Retry"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:203
+#, python-format
+msgid "GitHub rate limit reached until %s"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:205
+msgid "GitHub rate limit reached"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:207
+msgid "Set the GITHUB_TOKEN environment variable to raise the limit"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:209
+msgid "Could not reach the server"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:235
+msgid "Could not load releases"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:393 tritron_launcher/proton_manager.py:426
+#: tritron_launcher/proton_manager.py:527 tritron_launcher/proton_manager.py:531
+#: tritron_launcher/proton_manager.py:541
+msgid "Download"
+msgstr "دانلود"
+
+#: tritron_launcher/proton_manager.py:425
+#, fuzzy
+#| msgid "Download"
+msgid "Download failed"
+msgstr "دانلود"
+
+#: tritron_launcher/runner.py:298
+msgid "Starting Steam game..."
+msgstr "در حال باز کردن گیم استیم..."
+
+#: tritron_launcher/runner.py:609 tritron_launcher/runner.py:946
+#, python-format
+msgid "Failed to install %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:612 tritron_launcher/runner.py:615
+#, fuzzy, python-format
+#| msgid "Do you want to save the changes?"
+msgid "Not enough space to install %s"
+msgstr "آیا می‌خواهید تغییرات را ذخیره کنید؟"
+
+#: tritron_launcher/runner.py:613
+#, python-format
+msgid "It needs %s, but only %s is free."
+msgstr ""
+
+#: tritron_launcher/runner.py:629
+#, fuzzy, python-format
+msgid "Failed to repair %s"
+msgstr "حذف Prefix ناموفق بود."
+
+#: tritron_launcher/runner.py:631
+#, python-format
+msgid "%s was repaired"
+msgstr ""
+
+#: tritron_launcher/runner.py:656 tritron_launcher/runner.py:795 tritron_launcher/runner.py:882
+#: tritron_launcher/runner.py:955 tritron_launcher/runner.py:1267
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installing"
+msgstr "در حال نصب کردن %s..."
+
+#: tritron_launcher/runner.py:673 tritron_launcher/runner.py:813 tritron_launcher/runner.py:900
+#: tritron_launcher/runner.py:972
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installed"
+msgstr "در حال نصب کردن %s..."
+
+#: tritron_launcher/runner.py:680 tritron_launcher/runner.py:903 tritron_launcher/runner.py:993
+msgid "Syncing saves"
+msgstr ""
+
+#: tritron_launcher/runner.py:697 tritron_launcher/runner.py:838 tritron_launcher/runner.py:980
+#, python-format
+msgid "Failed to launch %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:723
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installing prerequisites"
+msgstr "در حال نصب کردن %s..."
+
+#: tritron_launcher/runner.py:798 tritron_launcher/runner.py:885 tritron_launcher/runner.py:958
+#: tritron_launcher/runner.py:1200 tritron_launcher/runner.py:1267
+msgid "Verifying"
+msgstr ""
+
+#: tritron_launcher/runner.py:1077
+#, fuzzy, python-format
+msgid "%s was not found"
+msgstr "%s یافت نشد."
+
+#: tritron_launcher/runner.py:1078
+msgid "Please install it or use another Proton version."
+msgstr "لطفاً آن را نصب کنید یا از نسخه پروتون دیگری استفاده کنید."
+
+#: tritron_launcher/runner.py:1236 tritron_launcher/runner.py:1273
+#, python-format
+msgid "Time remaining: %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:1240 tritron_launcher/runner.py:1267 tritron_launcher/runner.py:1269
+#: tritron_launcher/runner.py:1271
+#, fuzzy
+msgid "Downloading"
+msgstr "در حال دانلود..."
+
+#: tritron_launcher/runner.py:1320 tritron_launcher/runner.py:1339
+#, fuzzy
+msgid "{} is up to date"
+msgstr "GE-Proton به روز است"
+
+#: tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1328
+#, fuzzy
+#| msgid "Updating BattlEye..."
+msgid "Updating {}..."
+msgstr "در حال بروزرسانی BattlEye..."
+
+#: tritron_launcher/runner.py:1332
+#, fuzzy
+msgid "{} are up to date"
+msgstr "GE-Proton به روز است"
+
+#: tritron_launcher/runner.py:1394
+msgid "The keys and values were successfully added to the registry."
+msgstr "کلیدها و مقادیر با موفقیت به رجیستری اضافه شدند."
+
+#: tritron_launcher/tray_sni.py:264
+#, fuzzy
+msgid "Open Tritron Launcher"
+msgstr "باز کردن Tritron Launcher"
+
+#: tritron_launcher/tray_sni.py:265
+msgid "Quit"
+msgstr "بستن"
+
+#: tritron_launcher/utils.py:1269 tritron_launcher/utils.py:1282
+msgid "Open"
+msgstr "باز کردن"
+
+#: tritron_launcher/utils.py:1332
+msgid "Windows files"
+msgstr "فایل های ویندوز"
+
+#: tritron_launcher/utils.py:1340
+msgid "All files"
+msgstr "همه فایل ها"
+
+#: tritron_launcher/utils.py:1519
+msgid "Image files"
+msgstr "فایل های عکس"
+
+#: tritron_launcher/utils.py:1561
+msgid "Confirmation"
+msgstr ""
+
+#: tritron_launcher/utils.py:1646
+msgid "The selected file is not a valid image."
+msgstr "فایل انتخاب شده عکس معتبر نیست."
+
+#: tritron_launcher/utils.py:1647
+msgid "Please choose another one."
+msgstr "لطفا یک مورد دیگر انتخاب کنید."
+
+#: tritron_launcher/utils.py:1753 tritron_launcher/utils.py:1761
+#, fuzzy
+msgid "MangoHud not found"
+msgstr "%s یافت نشد."
+
+#: tritron_launcher/utils.py:1754
+msgid "To use MangoHud, Tritron Launcher needs the MangoHud extension."
+msgstr ""
+
+#: tritron_launcher/utils.py:1760 tritron_launcher/utils.py:1774
+#, fuzzy
+msgid ""
+"Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more"
+msgstr ""
+"یک overlay برای نشان دادن FPS, دما, بار پردازنده و کارت گرافیک و... نشان می "
+"دهد."
+
+#: tritron_launcher/utils.py:1768 tritron_launcher/utils.py:1776
+#, fuzzy
+msgid "Tweaks your system to improve performance"
+msgstr "تغییراتی برای بهبود عملکرد سیستم انجام می دهد."
+
+#: tritron_launcher/utils.py:1768
+#, fuzzy
+msgid "GameMode not found"
+msgstr "%s یافت نشد."
+
+#: tritron_launcher/utils.py:1782
+msgid "Select an icon for the shortcut"
+msgstr "یک آیکون برای میانبر انتخاب کنید"
+
+#: tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2228 tritron_launcher/utils.py:2229
+#: tritron_launcher/utils.py:2230
+msgid "Latest"
+msgstr ""
+
+#: tritron_launcher/utils.py:2254 tritron_launcher/utils.py:2260
+msgid "Flatpak"
+msgstr ""
+
+#: tritron_launcher/utils.py:2304
+msgid "Failed to download Legendary"
+msgstr ""
+
+#: tritron_launcher/utils.py:2368
+msgid "Failed to download GOGDL"
+msgstr ""
+
+#: tritron_launcher/utils.py:2417
+#, python-format
+msgid "Could not remove %s"
+msgstr ""
+
+#: tritron_launcher/utils.py:2429 tritron_launcher/utils.py:2506 tritron_launcher/utils.py:2555
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Uninstall failed"
+msgstr "%s نصب نشد!"
+
+#: tritron_launcher/utils.py:2467
+#, fuzzy
+#| msgid "Downloading Battle.net..."
+msgid "Failed to download Battle.net"
+msgstr "در حال دانلود کردن Battle.net..."
+
+#: tritron_launcher/utils.py:2659
+#, fuzzy
+msgid "Select a command or script"
+msgstr "یک آیکون برای میانبر انتخاب کنید"
+
+#: tritron_launcher/utils.py:2708
+msgid "Presets"
+msgstr ""
+
+#: tritron_launcher/utils.py:2877 tritron_launcher/utils.py:3022
+#, fuzzy
+msgid "Enable"
+msgstr "فعال کردن لاگ"
+
+#: tritron_launcher/utils.py:2884
+msgid "Path to the application"
+msgstr ""
+
+#: tritron_launcher/utils.py:2896
+msgid "Select an additional application"
+msgstr "یک برنامه داخلی را انتخاب کنید"
+
+#: tritron_launcher/utils.py:2914
+msgid "Delay (seconds)"
+msgstr ""
+
+#: tritron_launcher/utils.py:2923
+msgid "Run the application first"
+msgstr ""
+
+#: tritron_launcher/utils.py:2979
+msgid "Lossless Scaling Location"
+msgstr "محل فایل Lossless Scaling"
+
+#: tritron_launcher/utils.py:2985
+#, fuzzy
+msgid "Lossless.dll location"
+msgstr "محل فایل Lossless Scaling"
+
+#: tritron_launcher/utils.py:2997
+msgid "Select the Lossless.dll file"
+msgstr "فایل Lossless.dll را انتخاب کنید"
+
+#: tritron_launcher/utils.py:3025
+msgid "Multiplier"
+msgstr "ضریب"
+
+#: tritron_launcher/utils.py:3030
+#, fuzzy
+msgid "Multiply the FPS"
+msgstr "چند برابر کردن FPS."
+
+#: tritron_launcher/utils.py:3032
+msgid "Flow Scale"
+msgstr ""
+
+#: tritron_launcher/utils.py:3041
+#, fuzzy
+msgid "Lower the internal motion estimation resolution"
+msgstr "وضوح برآورد حرکت داخلی را کاهش دهید."
+
+#: tritron_launcher/utils.py:3043
+msgid "Performance Mode"
+msgstr "حالت بهینه عملکرد"
+
+#: tritron_launcher/utils.py:3044
+#, fuzzy
+msgid "Massively improve performance at the cost of quality"
+msgstr "به‌طور چشمگیری کارایی را به بهای کاهش کیفیت افزایش می‌دهد."
+
+#: tritron_launcher/utils.py:3046
+msgid "HDR Mode"
+msgstr "حالت HDR"
+
+#: tritron_launcher/utils.py:3047
+#, fuzzy
+msgid "Enable special HDR-only behavior"
+msgstr "رفتار های خاصی را فقط برای HDR فعال می کند."
+
+#: tritron_launcher/utils.py:3049
+msgid "Present Mode (Experimental)"
+msgstr ""
+
+#: tritron_launcher/utils.py:3053
+msgid "Override the present mode"
+msgstr ""
+
+#: tritron_launcher/utils.py:3464
+msgid "No SteamGridDB API key configured."
+msgstr ""
+
+#: tritron_launcher/utils.py:3465
+msgid "Add your API key in Settings first."
+msgstr ""
+
+#: tritron_launcher/utils.py:3478
+#, fuzzy
+msgid "Choose a cover"
+msgstr "نشان دادن آیکون در system tray"
+
+#: tritron_launcher/utils.py:3479
+#, fuzzy
+msgid "Choose a banner"
+msgstr "نشان دادن آیکون در system tray"
+
+#: tritron_launcher/utils.py:3480
+#, fuzzy
+msgid "Choose an icon"
+msgstr "نشان دادن آیکون در system tray"
+
+#: tritron_launcher/utils.py:3614
+msgid "No results found"
+msgstr ""
+
+#: tritron_launcher/utils.py:3972
+msgid "Are you enjoying Tritron Launcher?"
+msgstr ""
+
+#: tritron_launcher/utils.py:3976
+#, fuzzy
+msgid "Please consider donating"
+msgstr "لطفا یک مورد دیگر انتخاب کنید."
+
+#: tritron_launcher/utils.py:3982
+msgid "Never show this message again"
+msgstr ""
+
+#: tritron_launcher/utils.py:4024
+#, python-format
+msgid "The local saves of %s are different from the cloud saves."
+msgstr ""
+
+#: tritron_launcher/utils.py:4025
+msgid "Which saves do you want to keep?"
+msgstr ""
+
+#: tritron_launcher/utils.py:4026
+msgid "Keep cloud saves"
+msgstr ""
+
+#: tritron_launcher/utils.py:4027
+msgid "Keep local saves"
+msgstr ""
+
+#: tritron_launcher/utils.py:4029
+msgid "Save conflict"
+msgstr ""
+
+#, fuzzy
+#~| msgid "Enable HDR (experimental)"
+#~ msgid "Battle.net (Experimental)"
+#~ msgstr "فعال کردن HDR (آزمایشی)"
+
+#~ msgid "Search..."
+#~ msgstr "جستجو..."
+
+#, fuzzy
+#~| msgid "Search..."
+#~ msgid "Search"
+#~ msgstr "جستجو..."
+
+#~ msgid "Windows Game"
+#~ msgstr "بازی ویندوز"
+
+#~ msgid "Linux Game"
+#~ msgstr "بازی لینوکس"
+
+#~ msgid "Run"
+#~ msgstr "اجرا"
+
+#, fuzzy
+#~ msgid "Run a file in the prefix"
+#~ msgstr "اجرا کردن یک فایل در prefix"
+
+#~ msgid "New Game/App"
+#~ msgstr "بازی/برنامه جدید"
+
+#~ msgid "Default Proton"
+#~ msgstr "Proton پیشفرض"
+
+#, fuzzy
+#~ msgid "Covers or Carrousel mode"
+#~ msgstr "استیم"
+
+#, fuzzy
+#~ msgid "Grid or Covers mode"
+#~ msgstr "استیم"
+
+#, python-format
+#~ msgid "Delete %s"
+#~ msgstr "پاک کردن %s"
+
+#~ msgid "Components are up to date"
+#~ msgstr "همه پیش نیاز ها بروز هستند"
+
+#~ msgid "Close"
+#~ msgstr "بستن"
+
+#~ msgid "Backup/Restore Settings"
+#~ msgstr "پشتیبان گیری/برگرداندن تنظیمات"
+
+#, fuzzy
+#~ msgid "Interface Sounds"
+#~ msgstr "حالت رابط کاربری"
+
+#, fuzzy
+#~| msgid "Windows files"
+#~ msgid "Sound file"
+#~ msgstr "فایل های ویندوز"
+
+#, fuzzy
+#~| msgid "Select the Lossless.dll file"
+#~ msgid "Select a sound file"
+#~ msgstr "فایل Lossless.dll را انتخاب کنید"
+
+#, fuzzy
+#~| msgid "All files"
+#~ msgid "Audio files"
+#~ msgstr "همه فایل ها"
+
+#, fuzzy
+#~ msgid "Launch Settings"
+#~ msgstr "تنظیمات"
+
+#, fuzzy
+#~ msgid "Additional application to run with the game"
+#~ msgstr ""
+#~ "یک برنامه اضافه که به همراه بازی اجرا شود. مانند Cheat Engine, ترینر ها, "
+#~ "ماد ها و..."
+
+#, fuzzy
+#~ msgid "Extracting"
+#~ msgstr "در حال استخراج..."
+
+#, fuzzy
+#~ msgid "Discrete GPU"
+#~ msgstr "استفاده از گرافیک اصلی"
+
+#, fuzzy
+#~ msgid "Internet connection error"
+#~ msgstr "خطای در به اینترنت."
+
+#, fuzzy
+#~| msgid "Save the backup file as..."
+#~ msgid "Automatic backup failed."
+#~ msgstr "ذخیره کردن فایل پشتیبان گیری به عنوان..."
+
+#, fuzzy
+#~| msgid "Backup"
+#~ msgid "Backing up..."
+#~ msgstr "پشتیبان گیری"
+
+#~ msgid "Proton may generate huge log files."
+#~ msgstr "پروتون ممکن است فایل‌های لاگ بزرگی ایجاد کند."
+
+#~ msgid "Enable logging only when debugging a problem."
+#~ msgstr "فقط هنگام اشکال‌زدایی یک مشکل، ثبت وقایع را فعال کنید."
+
+#, fuzzy
+#~ msgid "Playtime: —"
+#~ msgstr "باز کردن"
+
+#, fuzzy
+#~| msgid "Backup"
+#~ msgid "Tritron Launcher Backup"
+#~ msgstr "پشتیبان گیری"
+
+#, fuzzy
+#~ msgid "Backup now ({})"
+#~ msgstr "پشتیبان گیری"
+
+#, fuzzy
+#~ msgid "Prefixes and Protons will not be backed up!"
+#~ msgstr "Prefix ها و باز کننده ها پشتیبان گیری نخواهند شد!"
+
+#~ msgid "ZIP files"
+#~ msgstr "فایل های فشرده"
+
+#, fuzzy
+#~ msgid "Select an installer to run in the prefix"
+#~ msgstr "یک فایل برای باز کردن درون prefix انتخاب کنید"
+
+#, fuzzy
+#~| msgid "Steam"
+#~ msgid "SteamRT4"
+#~ msgstr "استیم"
+
+#, fuzzy
+#~ msgid "SteamGridDB API Key"
+#~ msgstr "استیم"
+
+#, fuzzy
+#~ msgid "Error during download"
+#~ msgstr "در هنگام دانلود %s مشکلی پیش آمد"
+
+#, fuzzy
+#~ msgid "Mode"
+#~ msgstr "حالت HDR"
+
+#, fuzzy
+#~ msgid ""
+#~ "Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more\n"
+#~ "MangoHud not found"
+#~ msgstr ""
+#~ "یک overlay برای نشان دادن FPS, دما, بار پردازنده و کارت گرافیک و... نشان "
+#~ "می دهد."
+
+#, fuzzy
+#~ msgid ""
+#~ "Tweaks your system to improve performance\n"
+#~ "GameMode not found"
+#~ msgstr "تغییراتی برای بهبود عملکرد سیستم انجام می دهد."
+
+#~ msgid "-d3d11 -fullscreen"
+#~ msgstr "مثال: -d3d11 -fullscreen"
+
+#, fuzzy
+#~ msgid "Run file inside the prefix"
+#~ msgstr "اجرا کردن یک فایل در prefix"
+
+#, python-format
+#~ msgid "%s is already running."
+#~ msgstr "%s از قبل باز است."
+
+#, fuzzy
+#~ msgid "Show hero"
+#~ msgstr "نمایش لاگ"
+
+#~ msgid "Start in fullscreen"
+#~ msgstr "باز شدن در حالت تمام صفحه"
+
+#~ msgid "Close when running a game/app"
+#~ msgstr "بسته شدن هنگام اجرای بازی/برنامه"
+
+#~ msgid "Start on boot"
+#~ msgstr "باز شدن هنگام روشن شدن"
+
+#~ msgid "Enable logging"
+#~ msgstr "فعال کردن لاگ"
+
+#~ msgid "Prevent Sleep"
+#~ msgstr "جلوگیری از به خواب رفتن"
+
+#, fuzzy
+#~ msgid "Lossless.dll not found"
+#~ msgstr "%s یافت نشد."
+
+#, fuzzy
+#~ msgid ""
+#~ "Lossless.dll NOT FOUND. If it's installed, go to Tritron Launcher's settings and "
+#~ "set the location."
+#~ msgstr ""
+#~ "Lossless.dll پیدا نشد. اگر از نصب بودن آن اطمینان دارید به تنظیمات Tritron Launcher "
+#~ "Launcher بروید و محل آن را انتخاب کنید."
+
+#~ msgid "Lossless Scaling Vulkan Layer NOT INSTALLED."
+#~ msgstr "لایه Vulkan برای Lossless Scaling نصب نشده است."
+
+#~ msgid ""
+#~ "Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more. "
+#~ "NOT INSTALLED."
+#~ msgstr ""
+#~ "یک overlay برای نشان دادن FPS, دما, بار پردازنده و کارت گرافیک و... نشان "
+#~ "می دهد. نصب نیست."
+
+#~ msgid "Tweaks your system to improve performance. NOT INSTALLED."
+#~ msgstr "تغییراتی برای بهبود عملکرد سیستم انجام می دهد. نصب نیست."
+
+#~ msgid "Add to favorites"
+#~ msgstr "افزودن به علاقه‌مندی‌ها"
+
+#~ msgid "Remove from favorites"
+#~ msgstr "حذف از موارد مورد علاقه"
+
+#~ msgid ""
+#~ "Add or remove a shortcut from Steam. Steam needs to be restarted. NO "
+#~ "STEAM USERS FOUND."
+#~ msgstr ""
+#~ "اضافه یا حذف کردن یک میانبر از استیم. استیم باید دوباره باز شود. هیچ "
+#~ "کاربر استیم پیدا نشد."
+
+#, python-format
+#~ msgid "%s is running. Please close it first."
+#~ msgstr "%s باز است. لطفا اول آن رو ببندید."
+
+#~ msgid "Finish installation"
+#~ msgstr "پایان نصب"
+
+#~ msgid "Downloading EA App..."
+#~ msgstr "در حال دانلود کردن EA App..."
+
+#~ msgid "Downloading Ubisoft Connect..."
+#~ msgstr "در حال دانلود کردن Ubisoft Connect..."
+
+#~ msgid "Downloading Rockstar Launcher..."
+#~ msgstr "در حال دانلود کردن Rockstar Launcher..."
+
+#~ msgid "Smaller banners"
+#~ msgstr "بنر های کوچک تر"
+
+#~ msgid "Only works with GE-Proton10 or Proton-EM-10."
+#~ msgstr "فقط با GE-Proton10 یا Proton-EM-10 کار می کند."
+
+#~ msgid ""
+#~ "Only works with GE-Proton10-9 or superior and Proton-EM-10-24 or superior."
+#~ msgstr ""
+#~ "فقط با GE-Proton10-9 یا بالاتر یا Proton-EM-10-24 یا بالاتر کار می کند."
+
+#~ msgid ""
+#~ "May fix controller issues with some games. Only works with GE-Proton10 or "
+#~ "Proton-EM-10."
+#~ msgstr ""
+#~ "امکان دارد مشکلات کنترلر در بعضی بازی ها را برطرف کند. فقط با GE-Proton10 "
+#~ "یا Proton-EM-10 کار می کند."
+
+#~ msgid "Save"
+#~ msgstr "ذخیره"
+
+#~ msgid "Game Title"
+#~ msgstr "عنوان بازی"
+
+#~ msgid "e.g.: PROTON_USE_WINED3D=1 gamescope -W 2560 -H 1440"
+#~ msgstr "مثال: PROTON_USE_WINED3D=1 gamescope -W 2560 -H 1440"
+
+#~ msgid "Add or remove a shortcut from the Desktop."
+#~ msgstr "اضافه یا حذف کردن یک میانبر از دسکتاپ."
+
+#~ msgid "Add or remove a shortcut from the Application Menu."
+#~ msgstr "اضافه یا حذف کردن یک میانبر از منو برنامه."
+
+#~ msgid "Add or remove a shortcut from Steam. Steam needs to be restarted."
+#~ msgstr "اضافه یا حذف کردن یک میانبر از استیم. استیم باید دوباره اجرا شود."
+
+#~ msgid "Updating UMU-Launcher..."
+#~ msgstr "در حال بروزرسانی UMU-Launcher..."
+
+#~ msgid "UMU-Launcher is up to date"
+#~ msgstr "UMU-Launcher به‌روز است"
+
+#~ msgid "Updating Easy Anti-Cheat..."
+#~ msgstr "ر حال بروزرسانی Easy Anti-Cheat..."
+
+#~ msgid "Downloading UMU-Proton..."
+#~ msgstr "در حال دانلود UMU-Proton..."
+
+#~ msgid "Downloading Steam Runtime..."
+#~ msgstr "در حال دانلود Steam Runtime..."
+
+#~ msgid "Extracting Steam Runtime..."
+#~ msgstr "در حال استخراج Steam Runtime..."
+
+#~ msgid "Extracting UMU-Proton..."
+#~ msgstr "در حال استخراج UMU-Proton..."
+
+#~ msgid "UMU-Proton is up to date"
+#~ msgstr "UMU-Proton به روز است"
+
+#~ msgid "Steam Runtime is up to date"
+#~ msgstr "Steam Runtime به روز است"
+
+#~ msgid "Downloading GE-Proton..."
+#~ msgstr "در حال دانلود GE-Proton..."
+
+#~ msgid "Extracting GE-Proton..."
+#~ msgstr "در حال استخراج GE-Proton..."
+
+#~ msgid "Downloading Proton-EM..."
+#~ msgstr "در حال دانلود Proton-EM..."
+
+#~ msgid "Extracting Proton-EM..."
+#~ msgstr "در حال استخراج Proton-EM..."
+
+#~ msgid "Proton-EM is up to date"
+#~ msgstr "Proton-EM به روز است"
+
+#~ msgid "Invalid Image"
+#~ msgstr "تصویر غیرقابل قبول"
+
+#, python-format
+#~ msgid "Using %s"
+#~ msgstr "در حال استفاده از %s"

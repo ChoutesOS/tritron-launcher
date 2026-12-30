@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+  <!-- Tritron Launcher, one colour (tray) -->
+  <g fill="#bebebe" transform="translate(-14 -6) scale(1.12)">
+    <path d="M34 28h50a9 9 0 0 1 0 18H68v46a9 9 0 0 1-18 0V46H34a9 9 0 0 1 0-18z"/>
+    <path fill-opacity="0.75" d="M68 52a9 9 0 0 1 9 9v21h14.5l-1.2-1.3a6 6 0 0 1 8.4-8.5l12.2 11.3a6 6 0 0 1 0 8.8l-12.2 11.3a6 6 0 0 1-8.4-8.5l1.2-1.3H68a9 9 0 0 1-9-9V61a9 9 0 0 1 9-9z"/>
+  </g>
+</svg>

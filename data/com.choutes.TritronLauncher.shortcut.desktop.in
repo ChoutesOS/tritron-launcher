@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Create Shortcut with Tritron Launcher
+Name[pt_BR]=Criar Atalho com Tritron Launcher
+Name[it]=Crea Scorciatoia con Tritron Launcher
+Name[ru]=Создать ярлык с помощью Tritron Launcher
+Exec=tritron-launcher --shortcut %f
+MimeType=application/x-ms-dos-executable;application/x-msi;application/x-ms-shortcut;application/x-bat;text/x-ms-regedit
+Icon=@ICON@
+NoDisplay=true

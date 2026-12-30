@@ -1,0 +1,2326 @@
+# Georgian translation for tritron-launcher.
+# Copyright (C) 2026 tritron-launcher's authors.
+# This file is distributed under the same license as the tritron-launcher package.
+# Ekaterine Papava <papava.e@gtu.ge>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tritron-launcher\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 22:58+0000\n"
+"PO-Revision-Date: 2026-10-03 21:51+0000\n"
+"Last-Translator: Luka Ogadze <lukaogadze@live.com>\n"
+"Language-Team: Georgian <https://hosted.weblate.org/projects/tritron-launcher/"
+"tritron-launcher/ka/>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Weblate 2026.10.1.dev0\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: tritron_launcher/backup.py:177 tritron_launcher/backup.py:326
+msgid "Calculating..."
+msgstr "მიმდინარეობს გამოთვლა..."
+
+#: tritron_launcher/backup.py:199
+msgid "Game"
+msgstr "თამაში"
+
+#: tritron_launcher/backup.py:204 tritron_launcher/backup.py:368 tritron_launcher/launcher.py:9994
+msgid "Prefix"
+msgstr "პრეფიქსი"
+
+#: tritron_launcher/backup.py:209 tritron_launcher/backup.py:393 tritron_launcher/launcher.py:3297
+#: tritron_launcher/launcher.py:3326
+msgid "Size"
+msgstr "ზომა"
+
+#: tritron_launcher/backup.py:221 tritron_launcher/backup.py:284 tritron_launcher/backup.py:405
+#: tritron_launcher/backup.py:534
+msgid "Total:"
+msgstr "სულ:"
+
+#: tritron_launcher/backup.py:347
+msgid "Game/App"
+msgstr "თამაში/აპლიკაცია"
+
+#: tritron_launcher/backup.py:389
+msgid "Shortcuts"
+msgstr "მალსახმობები"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:8105
+msgid "Proton"
+msgstr "პროტონი"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:9915
+#: tritron_launcher/launcher.py:9951 tritron_launcher/utils.py:2880
+msgid "Path"
+msgstr "ბილიკი"
+
+#: tritron_launcher/backup.py:640
+msgid "Backup Destination"
+msgstr "სარეზერვო ასლის დანიშნულება"
+
+#: tritron_launcher/backup.py:653
+msgid "Backup destination path"
+msgstr "სარეზერვო ასლის დანიშნულების ბილიკი"
+
+#: tritron_launcher/backup.py:666
+msgid "No backup yet"
+msgstr "სარეზერვო ასლი ჯერჯერობით არ არის"
+
+#: tritron_launcher/backup.py:667 tritron_launcher/backup.py:1019
+msgid "Last backup:"
+msgstr "ბოლო სარეზერვო ასლი:"
+
+#: tritron_launcher/backup.py:671 tritron_launcher/backup.py:937
+msgid "Backup now"
+msgstr "სარეზერვო ასლის შექმნა ახლავე"
+
+#: tritron_launcher/backup.py:682
+msgid "Automatic Backup"
+msgstr "აუტომატური სარეზერვო ასლის შექმნა"
+
+#: tritron_launcher/backup.py:688
+msgid "Monday"
+msgstr "ორშაბათი"
+
+#: tritron_launcher/backup.py:689
+msgid "Tuesday"
+msgstr "სამშაბათი"
+
+#: tritron_launcher/backup.py:690
+msgid "Wednesday"
+msgstr "ოთხშაბათი"
+
+#: tritron_launcher/backup.py:691
+msgid "Thursday"
+msgstr "ხუთშაბათი"
+
+#: tritron_launcher/backup.py:692
+msgid "Friday"
+msgstr "პარასკევი"
+
+#: tritron_launcher/backup.py:693
+msgid "Saturday"
+msgstr "შაბათი"
+
+#: tritron_launcher/backup.py:694
+msgid "Sunday"
+msgstr "კვირა"
+
+#: tritron_launcher/backup.py:779 tritron_launcher/backup.py:1114 tritron_launcher/launcher.py:3375
+#: tritron_launcher/launcher.py:8210 tritron_launcher/launcher.py:8937 tritron_launcher/launcher.py:9068
+#: tritron_launcher/launcher.py:9598 tritron_launcher/launcher.py:9654 tritron_launcher/launcher.py:10076
+#: tritron_launcher/launcher.py:10610 tritron_launcher/proton_manager.py:401
+#: tritron_launcher/proton_manager.py:490 tritron_launcher/shortcut.py:76 tritron_launcher/utils.py:1270
+#: tritron_launcher/utils.py:1281
+msgid "Cancel"
+msgstr "გაუქმება"
+
+#: tritron_launcher/backup.py:783 tritron_launcher/backup.py:1118 tritron_launcher/backup.py:1306
+#: tritron_launcher/launcher.py:8214 tritron_launcher/launcher.py:8734 tritron_launcher/launcher.py:8941
+#: tritron_launcher/launcher.py:10080 tritron_launcher/launcher.py:10606 tritron_launcher/shortcut.py:80
+#: tritron_launcher/utils.py:1623
+msgid "Ok"
+msgstr "დიახ"
+
+#: tritron_launcher/backup.py:825 tritron_launcher/backup.py:856 tritron_launcher/utils.py:2274
+msgid "Disabled"
+msgstr "გათიშულია"
+
+#: tritron_launcher/backup.py:826 tritron_launcher/backup.py:858
+msgid "Daily"
+msgstr "დღიურად"
+
+#: tritron_launcher/backup.py:831 tritron_launcher/backup.py:852
+msgid "Weekly"
+msgstr "კვირეულად"
+
+#: tritron_launcher/backup.py:837 tritron_launcher/backup.py:854
+msgid "Monthly"
+msgstr "თვიურად"
+
+#: tritron_launcher/backup.py:854
+msgid "Day"
+msgstr "დღე"
+
+#: tritron_launcher/backup.py:900
+msgid "Select the backup destination"
+msgstr "აირჩიეთ სარეზერვო ასლის მდებარეობა"
+
+#: tritron_launcher/backup.py:943
+msgid "Cancelling..."
+msgstr "გაუქმება..."
+
+#: tritron_launcher/backup.py:960
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to save the backup settings?"
+msgstr "გნებავთ ცვლილებების შენახვა?"
+
+#: tritron_launcher/backup.py:962 tritron_launcher/backup.py:1320 tritron_launcher/launcher.py:1532
+#: tritron_launcher/launcher.py:3079 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5387
+#: tritron_launcher/launcher.py:7372 tritron_launcher/launcher.py:8734
+msgid "Yes"
+msgstr "დიახ"
+
+#: tritron_launcher/backup.py:963 tritron_launcher/backup.py:1321 tritron_launcher/launcher.py:1533
+#: tritron_launcher/launcher.py:3080 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5388
+#: tritron_launcher/launcher.py:7373 tritron_launcher/launcher.py:8735
+msgid "No"
+msgstr "არა"
+
+#: tritron_launcher/backup.py:975 tritron_launcher/backup_daemon.py:566
+msgid "Backup failed: not enough disk space ({} needed, {} available)."
+msgstr ""
+"სარეზერვო ასლის შექმნა წარუმატებლად დასრულდა: არასაკმარისი სივრცე დისკზე ({} "
+"საჭირიო, {} ხელმისაწვდომია)."
+
+#: tritron_launcher/backup.py:985 tritron_launcher/backup.py:1027
+msgid "Cancel backup"
+msgstr "სარეზერვო ასლის გაუქმება"
+
+#: tritron_launcher/backup.py:1104
+msgid "Extracting backup..."
+msgstr "სარეზერვო ასლის ამოღება..."
+
+#: tritron_launcher/backup.py:1261
+msgid "Restoring backup..."
+msgstr "სარეზერვო ასლის აღდგენა..."
+
+#: tritron_launcher/backup.py:1303
+msgid "Failed to restore backup:"
+msgstr "სარეზერვო ასლის აღდგენა წარუმატებლობით დასრულდა:"
+
+#: tritron_launcher/backup.py:1304 tritron_launcher/backup.py:1318 tritron_launcher/launcher.py:8675
+msgid "Restore Backup"
+msgstr "სარეზერვო ასლის აღდგენა"
+
+#: tritron_launcher/backup.py:1317 tritron_launcher/launcher.py:8721
+msgid "Are you sure you want to overwrite the settings?"
+msgstr "მართლა გნებავთ, თავზე გადააწეროთ პარამეტრები?"
+
+#: tritron_launcher/backup_daemon.py:158
+msgid "Default Prefix"
+msgstr "ნაგულისხმევი პრეფიქსი"
+
+#: tritron_launcher/backup_daemon.py:517
+msgid "Backup started"
+msgstr "სარეზერვო ასლის შექმნა დაიწყო"
+
+#: tritron_launcher/backup_daemon.py:529
+msgid "Backup cancelled"
+msgstr "სარეზერვო ასლის შექმნა გაუქმნდა"
+
+#: tritron_launcher/backup_daemon.py:531
+msgid "Backup completed"
+msgstr "სარეზერვო ასლის შექმნა დასრულდა"
+
+#: tritron_launcher/backup_daemon.py:589 tritron_launcher/backup_daemon.py:784
+msgid "Backup failed."
+msgstr "სარეზერვო ასლის შექმნა წარუმატებლად დასრულდა."
+
+#: tritron_launcher/keyboard.py:34
+msgid "Virtual Keyboard"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1511 tritron_launcher/launcher.py:1750 tritron_launcher/launcher.py:2124
+#: tritron_launcher/launcher.py:2145 tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3062 tritron_launcher/launcher.py:3125
+msgid "All"
+msgstr "ყველა"
+
+#: tritron_launcher/launcher.py:1513 tritron_launcher/launcher.py:1752 tritron_launcher/launcher.py:2138
+#: tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+msgid "Uncategorized"
+msgstr "არაკატეგორირებული"
+
+#: tritron_launcher/launcher.py:1530
+#, fuzzy
+#| msgid "Are you sure you want to delete %s?"
+msgid "Are you sure you want to quit?"
+msgstr "მართლა გნებავთ, წაშალოთ %s?"
+
+#: tritron_launcher/launcher.py:1539
+msgid "An installation is in progress."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1542
+msgid "A backup is in progress."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1721
+msgid "Kill all running games"
+msgstr "მოკალი ყველა გაშვებული თამაში"
+
+#: tritron_launcher/launcher.py:1727
+msgid "Filter..."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1737
+msgid "Alphabetical"
+msgstr "ანბანის მიხედვით"
+
+#: tritron_launcher/launcher.py:1738 tritron_launcher/launcher.py:4477
+msgid "Playtime"
+msgstr "თამაშის დროის ოდენობა"
+
+#: tritron_launcher/launcher.py:1739 tritron_launcher/launcher.py:5337
+msgid "Last played"
+msgstr "ბოლოს ითამაშა"
+
+#: tritron_launcher/launcher.py:1740 tritron_launcher/launcher.py:3255
+msgid "Custom"
+msgstr "სპეციალური"
+
+#: tritron_launcher/launcher.py:2139 tritron_launcher/launcher.py:2140 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3061 tritron_launcher/launcher.py:4133 tritron_launcher/launcher.py:4144
+#: tritron_launcher/launcher.py:5459
+msgid "None"
+msgstr "არცერთი"
+
+#: tritron_launcher/launcher.py:2986
+#, fuzzy
+#| msgid "Manage Categories"
+msgid "Manage categories"
+msgstr "კატეგორიების მენეჯმენტი"
+
+#: tritron_launcher/launcher.py:3020
+msgid "Manage Categories"
+msgstr "კატეგორიების მენეჯმენტი"
+
+#: tritron_launcher/launcher.py:3076 tritron_launcher/launcher.py:3947
+#, fuzzy
+#| msgid "Are you sure you want to delete %s?"
+msgid "Are you sure you want to delete?"
+msgstr "მართლა გნებავთ, წაშალოთ %s?"
+
+#: tritron_launcher/launcher.py:3077 tritron_launcher/launcher.py:4184
+msgid "Delete"
+msgstr "წაშლა"
+
+#: tritron_launcher/launcher.py:3252 tritron_launcher/launcher.py:3265 tritron_launcher/launcher.py:3272
+#: tritron_launcher/launcher.py:8062 tritron_launcher/launcher.py:8123 tritron_launcher/launcher.py:10013
+#: tritron_launcher/shortcut.py:51 tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2270
+#: tritron_launcher/utils.py:3054
+msgid "Default"
+msgstr "ნაგულისხმევი"
+
+#: tritron_launcher/launcher.py:3253
+msgid "Accent color"
+msgstr "აქცენტის ფერი"
+
+#: tritron_launcher/launcher.py:3254
+msgid "Dominant color"
+msgstr "დომინანტი ფერი"
+
+#: tritron_launcher/launcher.py:3257
+#, fuzzy
+#| msgid "Background Color"
+msgid "Background color"
+msgstr "ფონის ფერი"
+
+#: tritron_launcher/launcher.py:3266
+msgid "Light"
+msgstr "ნათელი"
+
+#: tritron_launcher/launcher.py:3267
+msgid "Dark"
+msgstr "ბნელი"
+
+#: tritron_launcher/launcher.py:3269
+msgid "Color Scheme"
+msgstr "ფერის სქემა"
+
+#: tritron_launcher/launcher.py:3272
+msgid "Accent Color"
+msgstr "აქცენტის ფერი"
+
+#: tritron_launcher/launcher.py:3273 tritron_launcher/launcher.py:3274
+#, fuzzy
+#| msgid "Background Color"
+msgid "Background"
+msgstr "ფონის ფერი"
+
+#: tritron_launcher/launcher.py:3274
+#, fuzzy
+#| msgid "Widget Color"
+msgid "Widgets"
+msgstr "ვიჯეტის ფერი"
+
+#: tritron_launcher/launcher.py:3274
+msgid "Text/Icon"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3275 tritron_launcher/launcher.py:3340
+msgid "Overview"
+msgstr "მიმოხილვა"
+
+#: tritron_launcher/launcher.py:3276 tritron_launcher/launcher.py:8930 tritron_launcher/launcher.py:9871
+#: tritron_launcher/launcher.py:9897 tritron_launcher/launcher.py:9929 tritron_launcher/shortcut.py:41
+msgid "Title"
+msgstr "სათაური"
+
+#: tritron_launcher/launcher.py:3277
+msgid "Title outline"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3278
+msgid "Details text"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3279
+#, fuzzy
+#| msgid "Background Color"
+msgid "Details background"
+msgstr "ფონის ფერი"
+
+#: tritron_launcher/launcher.py:3280
+msgid "Details border"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3292
+msgid "Above"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3293
+msgid "Below"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3296 tritron_launcher/launcher.py:3324
+msgid "Position"
+msgstr "პოზიცია"
+
+#: tritron_launcher/launcher.py:3302
+msgid "Top"
+msgstr "ზემოთ"
+
+#: tritron_launcher/launcher.py:3302
+msgid "Middle"
+msgstr "შუაში"
+
+#: tritron_launcher/launcher.py:3302
+msgid "Bottom"
+msgstr "ქვემოთ"
+
+#: tritron_launcher/launcher.py:3304
+msgid "Sets how games are positioned on the screen"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3306
+msgid "Vertical"
+msgstr "ვერტიკალური"
+
+#: tritron_launcher/launcher.py:3307
+msgid "Horizontal"
+msgstr "ჰორიზონტალური"
+
+#: tritron_launcher/launcher.py:3308
+msgid "Sets how games are scrolled through"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3310
+#, fuzzy
+#| msgid "Carrousel"
+msgid "Carousel"
+msgstr "კარუსელი"
+
+#: tritron_launcher/launcher.py:3311
+msgid "Shelf"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3325
+msgid "Orientation"
+msgstr "ორიენტაცია"
+
+#: tritron_launcher/launcher.py:3327
+msgid "Style"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3331
+msgid "Layout"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3337
+msgid "Labels"
+msgstr "იარლიყები"
+
+#: tritron_launcher/launcher.py:3337
+msgid "Displays the game title below the cover"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3338
+msgid "Platform icons"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3338
+msgid "Displays the platform icon on each game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3339
+msgid "Banner"
+msgstr "ბანერები"
+
+#: tritron_launcher/launcher.py:3339 tritron_launcher/launcher.py:3668
+msgid "Displays a banner for the currently selected game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3340
+msgid ""
+"Displays a panel with the game title, categories, playtime, and last played "
+"date"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3341
+msgid "Hidden games"
+msgstr "დამალული თამაშები"
+
+#: tritron_launcher/launcher.py:3341
+#, fuzzy
+#| msgid "Hidden games"
+msgid "Displays hidden games"
+msgstr "დამალული თამაშები"
+
+#: tritron_launcher/launcher.py:3341
+msgid "Ctrl+H toggles hidden games"
+msgstr "Ctrl+H გადართავს დამალულ თამაშებს"
+
+#: tritron_launcher/launcher.py:3342
+msgid "Auto-hide"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3342
+msgid "Automatically hides widgets"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3343
+msgid "Filter"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3343
+#, fuzzy
+#| msgid "Kill all running games"
+msgid "Displays a button to filter games"
+msgstr "მოკალი ყველა გაშვებული თამაში"
+
+#: tritron_launcher/launcher.py:3343
+msgid "Ctrl+F opens the filter"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3344 tritron_launcher/launcher.py:5321
+msgid "Categories"
+msgstr "კატეგორიები"
+
+#: tritron_launcher/launcher.py:3344
+msgid "Displays a button to manage game categories"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3345
+#, fuzzy
+#| msgid "Blocks"
+msgid "Clock"
+msgstr "ბლოკები"
+
+#: tritron_launcher/launcher.py:3345
+#, fuzzy
+#| msgid "Display"
+msgid "Displays a clock"
+msgstr "ეკრანი"
+
+#: tritron_launcher/launcher.py:3346
+msgid "Sort"
+msgstr "დახარისხება"
+
+#: tritron_launcher/launcher.py:3346
+msgid "Displays a button to change the game sorting order"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3347
+msgid "Kill"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3347
+#, fuzzy
+#| msgid "Kill all running games"
+msgid "Displays a button to kill all running games"
+msgstr "მოკალი ყველა გაშვებული თამაში"
+
+#: tritron_launcher/launcher.py:3353
+msgid "Display"
+msgstr "ეკრანი"
+
+#: tritron_launcher/launcher.py:3378
+msgid "Done"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3390
+#, fuzzy
+#| msgid "Restore Backup"
+msgid "Restore Defaults"
+msgstr "სარეზერვო ასლის აღდგენა"
+
+#: tritron_launcher/launcher.py:3531
+msgid "Opacity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3669
+#, fuzzy
+#| msgid "Covers or Carrousel mode with SteamGridDB"
+msgid "Covers or Showcase mode with SteamGridDB"
+msgstr "ყდების ან კარუსელის რეჟიმი SteamGridDB-ით"
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Rows"
+msgstr "მაქსიმალური რიგები"
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Columns"
+msgstr "მაქსიმალური სვეტები"
+
+#: tritron_launcher/launcher.py:3832
+msgid "Shut down"
+msgstr "გამორთვა"
+
+#: tritron_launcher/launcher.py:3833
+msgid "Reboot"
+msgstr "გადატვირთვა"
+
+#: tritron_launcher/launcher.py:3834
+#, fuzzy
+#| msgid "Open Tritron Launcher"
+msgid "Close Tritron Launcher"
+msgstr "Tritron Launcher-ის გახსნა"
+
+#: tritron_launcher/launcher.py:3949
+#, fuzzy
+#| msgid "Run an installer"
+msgid "Uninstall the game"
+msgstr "დამყენებლის გაშვება"
+
+#: tritron_launcher/launcher.py:3954
+#, fuzzy
+#| msgid "Also remove the prefix:"
+msgid "Delete the prefix:"
+msgstr "ასევე წაიშალოს პრეფიქსი:"
+
+#: tritron_launcher/launcher.py:3961
+#, python-format
+msgid "WARNING: This prefix is used by %d other games."
+msgstr "გაფრთხილება: ეს პრეფიქსი გამოყენებულია %d სხვა თამაშების მიერ."
+
+#: tritron_launcher/launcher.py:3963
+msgid "WARNING: This prefix is used by 1 other game."
+msgstr "გაფრთხილება: ეს პრეფიქსი გამოიყენება კიდევ ერთი თამაშის მიერ."
+
+#: tritron_launcher/launcher.py:4080
+msgid "Playtime: {}"
+msgstr "თამაშის დროის ოდენობა: {}"
+
+#: tritron_launcher/launcher.py:4088
+msgid "Playing for: {}"
+msgstr "თამაშობს: {}"
+
+#: tritron_launcher/launcher.py:4093
+msgid "Last played: {}"
+msgstr "ბოლოს ითამაშა: {}"
+
+#: tritron_launcher/launcher.py:4094 tritron_launcher/launcher.py:5338
+msgid "Never played"
+msgstr "არასდროს უთამაშია"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Remove from hidden"
+msgstr "მოაშორე დამალულიდან"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Hide"
+msgstr "დამალვა"
+
+#: tritron_launcher/launcher.py:4125 tritron_launcher/utils.py:3880
+msgid "Stop"
+msgstr "გაჩერება"
+
+#: tritron_launcher/launcher.py:4127
+msgid "Play with logs"
+msgstr "ითამაშე ლოგირებასთან ერთად"
+
+#: tritron_launcher/launcher.py:4129
+msgid "Play"
+msgstr "დაკვრა"
+
+#: tritron_launcher/launcher.py:4183
+msgid "Edit"
+msgstr "ჩასწორება"
+
+#: tritron_launcher/launcher.py:4187
+msgid "Repair"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4188 tritron_launcher/launcher.py:5385
+#, fuzzy
+#| msgid "Run an installer"
+msgid "Uninstall"
+msgstr "დამყენებლის გაშვება"
+
+#: tritron_launcher/launcher.py:4191
+msgid "Duplicate"
+msgstr "დუბლირება"
+
+#: tritron_launcher/launcher.py:4194 tritron_launcher/launcher.py:5321
+msgid "Category"
+msgstr "კატეგორია"
+
+#: tritron_launcher/launcher.py:4196
+msgid "Open game location"
+msgstr "თამაშის მდებარეობის გახსნა"
+
+#: tritron_launcher/launcher.py:4199
+msgid "Open prefix location"
+msgstr "პრეფიქსის მდებარეობის გახსნა"
+
+#: tritron_launcher/launcher.py:4202
+msgid "Show logs"
+msgstr "ლოგების ჩვენება"
+
+#: tritron_launcher/launcher.py:4209
+msgid "Run file in the prefix"
+msgstr "ფაილის გაშვება პრეფიქსში"
+
+#: tritron_launcher/launcher.py:4223
+msgid "Clear recent"
+msgstr "ბოლოდროინდელების გასუფთავება"
+
+#: tritron_launcher/launcher.py:4226 tritron_launcher/launcher.py:4274
+msgid "Recent"
+msgstr "ბოლოდროინდელი"
+
+#: tritron_launcher/launcher.py:4344
+msgid "{} hour"
+msgstr "{} საათი"
+
+#: tritron_launcher/launcher.py:4344
+msgid "{} hours"
+msgstr "{} საათები"
+
+#: tritron_launcher/launcher.py:4347
+msgid "{} minute"
+msgstr "{} წუთი"
+
+#: tritron_launcher/launcher.py:4347
+msgid "{} minutes"
+msgstr "{} წუთები"
+
+#: tritron_launcher/launcher.py:4354 tritron_launcher/launcher.py:4371
+msgid "Less than a minute"
+msgstr "წუთზე ნაკლები"
+
+#: tritron_launcher/launcher.py:4403
+msgid "Just now"
+msgstr "ახლახანს"
+
+#: tritron_launcher/launcher.py:4408
+msgid "A minute ago"
+msgstr "წუთის წინ"
+
+#: tritron_launcher/launcher.py:4409
+msgid "{} minutes ago"
+msgstr "{} წუთების წინ"
+
+#: tritron_launcher/launcher.py:4414
+msgid "An hour ago"
+msgstr "საათის წინ"
+
+#: tritron_launcher/launcher.py:4415
+msgid "{} hours ago"
+msgstr "{} საათების წინ"
+
+#: tritron_launcher/launcher.py:4420
+msgid "Yesterday"
+msgstr "გუშინ"
+
+#: tritron_launcher/launcher.py:4421
+msgid "{} days ago"
+msgstr "{} დღეების წინ"
+
+#: tritron_launcher/launcher.py:4426
+msgid "A week ago"
+msgstr "კვირის წინ"
+
+#: tritron_launcher/launcher.py:4427
+msgid "{} weeks ago"
+msgstr "{} კვირების წინ"
+
+#: tritron_launcher/launcher.py:4432
+msgid "A month ago"
+msgstr "თვის წინ"
+
+#: tritron_launcher/launcher.py:4433
+msgid "{} months ago"
+msgstr "{} თვეების წინ"
+
+#: tritron_launcher/launcher.py:4437
+msgid "A year ago"
+msgstr "წლის წინ"
+
+#: tritron_launcher/launcher.py:4438
+msgid "{} years ago"
+msgstr "{} წლების წინ"
+
+#: tritron_launcher/launcher.py:5326
+#, fuzzy
+#| msgid "Playing for: {}"
+msgid "Playing for"
+msgstr "თამაშობს: {}"
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d, %Y"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5384
+#, fuzzy, python-format
+#| msgid "Installing %s..."
+msgid "Uninstall %s?"
+msgstr "მიმდინარეობს %s-ის დაყენება..."
+
+#: tritron_launcher/launcher.py:5396
+#, python-format
+msgid "Failed to uninstall %s"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5555
+msgid "Select a file to run in the prefix"
+msgstr "აირჩიეთ ფაილი პრეფისში გასაშვებად"
+
+#: tritron_launcher/launcher.py:5598
+#, python-format
+msgid "%s Logs"
+msgstr "%s-ის ლოგები"
+
+#: tritron_launcher/launcher.py:5635 tritron_launcher/utils.py:1617
+msgid "Copy to clipboard"
+msgstr "ბუფერში კოპირება"
+
+#: tritron_launcher/launcher.py:5639
+msgid "Open file location"
+msgstr "ფაილის მდებარეობის გახსნა"
+
+#: tritron_launcher/launcher.py:5689 tritron_launcher/launcher.py:7183
+#, python-format
+msgid "%s already exists"
+msgstr "%s უკვე არსებობს"
+
+#: tritron_launcher/launcher.py:5828 tritron_launcher/launcher.py:7026
+#, python-format
+msgid "%s is running"
+msgstr "%s გაშვებულია"
+
+#: tritron_launcher/launcher.py:6320 tritron_launcher/launcher.py:8732
+msgid "Settings"
+msgstr "პარამეტრები"
+
+#: tritron_launcher/launcher.py:6709
+#, fuzzy
+#| msgid "GameMode not found"
+msgid "Steam games can't run"
+msgstr "GameMode არ მოიძებნა"
+
+#: tritron_launcher/launcher.py:6710
+msgid "To run Steam games, Tritron Launcher needs access to the host system."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6710 tritron_launcher/utils.py:1754
+msgid "Run the command below in a terminal, then restart Tritron Launcher."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6958
+#, python-format
+msgid "Edit %s"
+msgstr "%s-ის ჩასწორება"
+
+#: tritron_launcher/launcher.py:7083
+msgid "Failed to remove prefix"
+msgstr "პრეფიქსის წაშლა წარუმატებლობით დასრულდა"
+
+#: tritron_launcher/launcher.py:7324
+msgid "No internet connection"
+msgstr "ინტერნეტთან კავშირი არ არის"
+
+#: tritron_launcher/launcher.py:7358
+msgid "Do you want to discard these prefixes?"
+msgstr "გნებავთ ამ პრეფიქსების მოშორება?"
+
+#: tritron_launcher/launcher.py:7359
+msgid "Do you want to discard this prefix?"
+msgstr "გნებავთ ამ პრეფიქსის მოშორება?"
+
+#: tritron_launcher/launcher.py:7420 tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1330
+#, fuzzy
+#| msgid "Downloading %s..."
+msgid "Downloading {}..."
+msgstr "%s-ის გადმოწერა..."
+
+#: tritron_launcher/launcher.py:7479
+#, python-format
+msgid "%s was not installed!"
+msgstr "%s არ იყო დაყენებული!"
+
+#: tritron_launcher/launcher.py:7526
+msgid "Download complete"
+msgstr "გადმოწერა დასრულებულია"
+
+#: tritron_launcher/launcher.py:7533
+#, python-format
+msgid "Error during download: %s"
+msgstr "შეცდომა გადმოწერისას: %s"
+
+#: tritron_launcher/launcher.py:7538
+#, python-format
+msgid "Installing %s..."
+msgstr "მიმდინარეობს %s-ის დაყენება..."
+
+#: tritron_launcher/launcher.py:7540 tritron_launcher/launcher.py:7543 tritron_launcher/launcher.py:7546
+#: tritron_launcher/launcher.py:7550
+msgid "Please close the login window and wait."
+msgstr "გთხოვთ დახურეთ შესვლის ფანჯარა და მოიცადეთ."
+
+#: tritron_launcher/launcher.py:7549
+msgid "Please don't change the installation path."
+msgstr "გთხოვთ ნუ შეცვლით დაყენების ბილიკს."
+
+#: tritron_launcher/launcher.py:7556
+msgid "Please close Wargaming to finish the installation."
+msgstr "გთხოვთ დაყენების დასასრულებლად დახურეთ Wargaming."
+
+#: tritron_launcher/launcher.py:8043
+msgid "Language"
+msgstr "ენა"
+
+#: tritron_launcher/launcher.py:8047
+msgid "Interface Mode"
+msgstr "ინტერფეისის რეჟიმი"
+
+#: tritron_launcher/launcher.py:8051
+msgid "List"
+msgstr "სია"
+
+#: tritron_launcher/launcher.py:8052
+msgid "Grid"
+msgstr "გრიდი"
+
+#: tritron_launcher/launcher.py:8053
+msgid "Covers"
+msgstr "ყდები"
+
+#: tritron_launcher/launcher.py:8054
+#, fuzzy
+#| msgid "Show labels"
+msgid "Showcase"
+msgstr "ჭდეების ჩვენება"
+
+#: tritron_launcher/launcher.py:8056
+#, fuzzy
+#| msgid "Custom"
+msgid "Customize"
+msgstr "სპეციალური"
+
+#: tritron_launcher/launcher.py:8059
+msgid "Theme"
+msgstr "თემა"
+
+#: tritron_launcher/launcher.py:8063
+msgid "System Theme"
+msgstr "სისტემის თემა"
+
+#: tritron_launcher/launcher.py:8067
+msgid "Startup Window Size"
+msgstr "საწყისი ფანჯრის ზომა"
+
+#: tritron_launcher/launcher.py:8071
+msgid "Default size"
+msgstr "ნაგულისხმევი ზომა"
+
+#: tritron_launcher/launcher.py:8072
+msgid "Remember size"
+msgstr "დაიმახსოვრე ზომა"
+
+#: tritron_launcher/launcher.py:8073
+msgid "Maximized"
+msgstr "გაშლილად გაშვება"
+
+#: tritron_launcher/launcher.py:8074
+msgid "Fullscreen"
+msgstr "სრული ეკრანი"
+
+#: tritron_launcher/launcher.py:8075 tritron_launcher/launcher.py:8488
+msgid "Alt+Enter toggles fullscreen"
+msgstr "Alt+Enter გადართავს სრულეკრანიან რეჟიმს"
+
+#: tritron_launcher/launcher.py:8077
+msgid "SteamGridDB"
+msgstr "SteamGridDB"
+
+#: tritron_launcher/launcher.py:8078
+msgid "Automatically fetches game icons, covers, and banners from SteamGridDB"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8082
+msgid "API Key"
+msgstr "API გასაღები"
+
+#: tritron_launcher/launcher.py:8089
+#, fuzzy
+#| msgid "Default Prefixes Location"
+msgid "Prefixes Location"
+msgstr "ნაგულისხმევი პრეფიქსების მდებარეობა"
+
+#: tritron_launcher/launcher.py:8093
+msgid "The location where prefixes are created"
+msgstr "პრეფიქსების შექმნის ლოკაცია"
+
+#: tritron_launcher/launcher.py:8102 tritron_launcher/launcher.py:10093
+msgid "Tools"
+msgstr "ხელსაწყოები"
+
+#: tritron_launcher/launcher.py:8109
+msgid "Runtime"
+msgstr "რანთაიმი"
+
+#: tritron_launcher/launcher.py:8114 tritron_launcher/launcher.py:8561
+msgid "Proton Manager"
+msgstr "Proton-ის მენეჯერი"
+
+#: tritron_launcher/launcher.py:8117
+msgid "Miscellaneous"
+msgstr "სხვადასხვა"
+
+#: tritron_launcher/launcher.py:8120 tritron_launcher/launcher.py:10010 tritron_launcher/shortcut.py:48
+msgid "GPU"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8129
+#, fuzzy
+#| msgid "Auto-close on launch"
+msgid "Auto-close"
+msgstr "აუტომატურად დახურე ჩართვისას"
+
+#: tritron_launcher/launcher.py:8130
+msgid "Automatically closes the application when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8132
+msgid "Autostart"
+msgstr "აუტომატურად დაიწყე"
+
+#: tritron_launcher/launcher.py:8133
+msgid "Automatically starts the application with the system"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8135
+msgid "System tray icon"
+msgstr "სისტემური პანელის ხატულა"
+
+#: tritron_launcher/launcher.py:8136
+msgid "Displays the application icon in the system tray"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8139
+msgid "Minimized startup"
+msgstr "ჩაკეცილი დაწყება"
+
+#: tritron_launcher/launcher.py:8140
+#, fuzzy
+msgid "Starts the application minimized to the system tray"
+msgstr "გაშლილად გაშვება"
+
+#: tritron_launcher/launcher.py:8143
+msgid "Monochrome icon"
+msgstr "მონოქრომული ხატულა"
+
+#: tritron_launcher/launcher.py:8144
+msgid "Displays a monochrome application icon in the system tray"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8147
+msgid "Splash window"
+msgstr "გაშვების ფანჯარა"
+
+#: tritron_launcher/launcher.py:8148
+msgid ""
+"Displays a splash window with information about Proton, Steam Linux Runtime, "
+"and other required components when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8151
+msgid "Automatic updates"
+msgstr "ავტომატური განახლებები"
+
+#: tritron_launcher/launcher.py:8152
+msgid ""
+"Checks for and updates Proton, Steam Linux Runtime, and other required "
+"components when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8155 tritron_launcher/launcher.py:9464
+msgid "What's new"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8156
+msgid "Displays the release notes when the application starts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8159
+#, fuzzy
+#| msgid "Automatic updates"
+msgid "AppImage update"
+msgstr "ავტომატური განახლებები"
+
+#: tritron_launcher/launcher.py:8160
+msgid "Checks for a new version of the AppImage when the application starts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8164
+msgid "Auto-create shortcuts"
+msgstr "აუტომატურად შექმენი მალსახმობები"
+
+#: tritron_launcher/launcher.py:8166
+msgid ""
+"Automatically creates shortcuts when installing something through the file "
+"manager"
+msgstr ""
+"ფაილების მენეჯერის მეშვეობით რაიმეს დაყენებისას ავტომატურად ქმნის "
+"მალსახმობებს"
+
+#: tritron_launcher/launcher.py:8169
+#, fuzzy
+#| msgid "Title"
+msgid "Title Bar"
+msgstr "სათაური"
+
+#: tritron_launcher/launcher.py:8172 tritron_launcher/utils.py:2233
+msgid "System"
+msgstr "სისტემა"
+
+#: tritron_launcher/launcher.py:8174
+#, fuzzy
+#| msgid "Hidden games"
+msgid "Hidden"
+msgstr "დამალული თამაშები"
+
+#: tritron_launcher/launcher.py:8176
+msgid "System: title bar drawn by the window manager"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8176
+msgid "GTK: default GTK header bar"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8176
+msgid ""
+"Hidden: hides the title bar of the main window, keeping only the window "
+"buttons"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8178
+msgid "Gamepad navigation"
+msgstr "გეიმპედით ნავიგაცია"
+
+#: tritron_launcher/launcher.py:8179
+msgid "Allows navigation through the application using a gamepad"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8181 tritron_launcher/launcher.py:10032 tritron_launcher/shortcut.py:71
+#, fuzzy
+#| msgid "Wayland driver (experimental)"
+msgid "Wayland driver"
+msgstr "Wayland დრაივერი (ექსპერიმენტული)"
+
+#: tritron_launcher/launcher.py:8182 tritron_launcher/launcher.py:10033 tritron_launcher/shortcut.py:72
+msgid "Runs games using the Wine Wayland driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8185 tritron_launcher/launcher.py:10035 tritron_launcher/shortcut.py:74
+msgid "Runs 32-bit games using the 64-bit driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8195 tritron_launcher/launcher.py:10022
+msgid "Cloud Sync"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8196 tritron_launcher/launcher.py:10023
+msgid ""
+"Syncs the saves and playtime of Steam, GOG and Epic Games with the cloud"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8199 tritron_launcher/launcher.py:10027 tritron_launcher/shortcut.py:66
+msgid "May fix gamepad issues with some games"
+msgstr "შეიძლება გამოასწოროს გეიმპედის პრობლემები ზოგიერთი თამაშისთვის"
+
+#: tritron_launcher/launcher.py:8200 tritron_launcher/launcher.py:10028 tritron_launcher/shortcut.py:67
+msgid "No Sleep"
+msgstr "ძილის გარეშე"
+
+#: tritron_launcher/launcher.py:8201 tritron_launcher/launcher.py:10029 tritron_launcher/shortcut.py:68
+msgid "Prevents the system from suspending while gaming"
+msgstr "თამაშის დროს სისტემის ლოდინის რეჟიმში გადასვლის თავიდან აცილება"
+
+#: tritron_launcher/launcher.py:8203 tritron_launcher/launcher.py:10031 tritron_launcher/shortcut.py:70
+msgid "Shows the running game as your Discord activity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8205
+msgid "Support the Project"
+msgstr "პროექტის მხარდაჭერა"
+
+#: tritron_launcher/launcher.py:8223
+msgid "Global Environment Variables"
+msgstr "გლობალური გარემოს ცვლადები"
+
+#: tritron_launcher/launcher.py:8259
+msgid "Version"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8302
+msgid "Default Prefix Tools"
+msgstr "ნაგულისხმევი პრეფიქსის ხელსაწყოები"
+
+#: tritron_launcher/launcher.py:8332
+msgid "A lightweight and minimalist game launcher"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8341
+msgid "Report a Bug"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8354 tritron_launcher/launcher.py:10092 tritron_launcher/launcher.py:10239
+#: tritron_launcher/shortcut.py:151
+msgid "General"
+msgstr "ზოგადი"
+
+#: tritron_launcher/launcher.py:8355
+#, fuzzy
+#| msgid "Default"
+msgid "Defaults"
+msgstr "ნაგულისხმევი"
+
+#: tritron_launcher/launcher.py:8356
+msgid "Interface"
+msgstr "ინტერფეისი"
+
+#: tritron_launcher/launcher.py:8357
+msgid "About"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8365
+msgid "Backup"
+msgstr "სარეზერვო ასლის შექმნა"
+
+#: tritron_launcher/launcher.py:8365
+msgid "Restore"
+msgstr "აღდგენა"
+
+#: tritron_launcher/launcher.py:8439
+#, python-format
+msgid "Clear Logs (%s)"
+msgstr "ლოგების გასუფთავება (%s)"
+
+#: tritron_launcher/launcher.py:8442
+msgid "Clear Logs"
+msgstr "ლოგების გასუფთავება"
+
+#: tritron_launcher/launcher.py:8488
+#, fuzzy
+#| msgid "Grid, Covers or Carrousel mode"
+msgid "Grid, Covers or Showcase mode"
+msgstr "გრიდი, ყდები ან კარუსელის რეჟიმი"
+
+#: tritron_launcher/launcher.py:8606
+msgid "Do you want to save the changes?"
+msgstr "გნებავთ ცვლილებების შენახვა?"
+
+#: tritron_launcher/launcher.py:8636
+msgid "Backup Settings"
+msgstr "სარეზერვო ასლის პარამეტრები"
+
+#: tritron_launcher/launcher.py:8643
+msgid "Select a backup file to restore"
+msgstr "აღსადგენად აირჩიეთ სარეზერვო ასლის ფაილი"
+
+#: tritron_launcher/launcher.py:8649
+msgid "Tritron Launcher Backup files"
+msgstr "Tritron Launcher-ის სარეზერვო ასლის ფაილები"
+
+#: tritron_launcher/launcher.py:8664 tritron_launcher/launcher.py:8698
+msgid "This is not a valid Tritron Launcher backup file."
+msgstr "ეს არ არის Tritron Launcher-ის სარეზერვო ასლის ვალიდური ფაილი."
+
+#: tritron_launcher/launcher.py:8742 tritron_launcher/launcher.py:11649
+msgid "Select a prefix location"
+msgstr "პრეფიქსის მდებარეობის არჩევა"
+
+#: tritron_launcher/launcher.py:8928
+#, python-format
+msgid "Duplicate %s"
+msgstr "%s-ის დუბლირება"
+
+#: tritron_launcher/launcher.py:8989
+msgid "Sign in to Steam"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9014
+msgid "Username"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9014
+msgid "Password"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9070 tritron_launcher/launcher.py:9893 tritron_launcher/launcher.py:11130
+msgid "Sign in"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9084 tritron_launcher/launcher.py:9892 tritron_launcher/launcher.py:11127
+#: tritron_launcher/launcher.py:11139
+#, fuzzy
+#| msgid "Downloading..."
+msgid "Loading..."
+msgstr "გადმოწერა..."
+
+#: tritron_launcher/launcher.py:9090
+#, fuzzy
+#| msgid "Failed to remove prefix"
+msgid "Failed to download Aurelia"
+msgstr "პრეფიქსის წაშლა წარუმატებლობით დასრულდა"
+
+#: tritron_launcher/launcher.py:9142 tritron_launcher/launcher.py:9221
+msgid "Approve this sign-in in your Steam Mobile app."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9157
+msgid "QR sign-in is unavailable"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9183 tritron_launcher/launcher.py:9194 tritron_launcher/launcher.py:9378
+msgid "Signing in..."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9224
+msgid "Steam Guard code sent to your email"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9226
+msgid "Steam Guard code from your Steam Mobile app"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9236
+msgid "Approve this sign-in in your Steam Mobile app, then sign in again."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9256 tritron_launcher/utils.py:2307 tritron_launcher/utils.py:2371
+#: tritron_launcher/utils.py:2378 tritron_launcher/utils.py:2470
+msgid "Sign-in failed"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9277
+msgid "Sign in to Epic Games"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9403
+msgid "Sign in to GOG"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9422
+msgid "Sign in to Battle.net"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9478
+msgid "Don't show this next time"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9592
+msgid "Blizzard does not allow third-party apps to connect to Battle.net."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9593
+msgid ""
+"Use it at your own risk: your account could be suspended or banned.\n"
+"If you prefer a safe option, install the official Battle.net client."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9596 tritron_launcher/utils.py:1561
+msgid "Warning"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9597 tritron_launcher/utils.py:3992
+msgid "Continue"
+msgstr "გაგრძელება"
+
+#: tritron_launcher/launcher.py:9600
+msgid "Install Battle.net"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9611
+#, python-brace-format
+msgid "Tritron Launcher {0} is available."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9612
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to install it?"
+msgstr "გნებავთ ცვლილებების შენახვა?"
+
+#: tritron_launcher/launcher.py:9614
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Install"
+msgstr "მიმდინარეობს %s-ის დაყენება..."
+
+#: tritron_launcher/launcher.py:9615
+#, fuzzy
+#| msgid "Latest"
+msgid "Later"
+msgstr "უახლესი"
+
+#: tritron_launcher/launcher.py:9617 tritron_launcher/launcher.py:9623
+msgid "Update"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9649
+#, fuzzy, python-brace-format
+#| msgid "Downloading %s..."
+msgid "Downloading Tritron Launcher {0}..."
+msgstr "%s-ის გადმოწერა..."
+
+#: tritron_launcher/launcher.py:9680
+msgid "Failed to install the update."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9745
+msgid "New"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Pre-launch"
+msgstr "გაშვებამდე"
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Command or script to run before the game"
+msgstr "თამაშის გაშვებამდე შესასრულებელი ბრძანება ან სკრიპტი"
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Post-launch"
+msgstr "გაშვების შემდეგ"
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Command or script to run after the game"
+msgstr "თამაშის შემდეგ გასაშვები ბრძანება ან სკრიპტი"
+
+#: tritron_launcher/launcher.py:9851
+msgid "Steam User"
+msgstr "Steam-ის მომხმარებელი"
+
+#: tritron_launcher/launcher.py:9868 tritron_launcher/launcher.py:10413 tritron_launcher/launcher.py:10415
+msgid "No Steam users found"
+msgstr "Steam-ის მომხმარებლები ვერ მოიძებნა"
+
+#: tritron_launcher/launcher.py:9884
+msgid "User"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9910
+msgid "Account"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9955
+msgid "Path to the game executable"
+msgstr "ბილიკი თამაშის გამშვებ ფაილამდე"
+
+#: tritron_launcher/launcher.py:9972
+msgid "Select an executable"
+msgstr "აირჩიეთ გამშვები ფაილი"
+
+#: tritron_launcher/launcher.py:9973
+msgid "Run an installer"
+msgstr "დამყენებლის გაშვება"
+
+#: tritron_launcher/launcher.py:9990
+#, fuzzy
+#| msgid "Specific Proton"
+msgid "Specific Runtime"
+msgstr "კონკრეტული პროტონი"
+
+#: tritron_launcher/launcher.py:9998
+msgid "Path to the prefix"
+msgstr "ბილიკი პრეფიქსამდე"
+
+#: tritron_launcher/launcher.py:10006
+msgid "Specific Proton"
+msgstr "კონკრეტული პროტონი"
+
+#: tritron_launcher/launcher.py:10017 tritron_launcher/shortcut.py:55
+msgid "Game Arguments"
+msgstr "თამაშის არგუმენტები"
+
+#: tritron_launcher/launcher.py:10045
+msgid "Shortcut"
+msgstr "მალსახმობი"
+
+#: tritron_launcher/launcher.py:10050
+msgid "Desktop"
+msgstr "სამუშაო მაგიდა"
+
+#: tritron_launcher/launcher.py:10051
+msgid "App Menu"
+msgstr "აპის მენიუ"
+
+#: tritron_launcher/launcher.py:10052
+msgid "Steam"
+msgstr "Steam"
+
+#: tritron_launcher/launcher.py:10094 tritron_launcher/shortcut.py:152 tritron_launcher/utils.py:2710
+msgid "Launch Arguments"
+msgstr "გაშვების არგუმენტები"
+
+#: tritron_launcher/launcher.py:10095 tritron_launcher/shortcut.py:153
+msgid "Additional Application"
+msgstr "დამატებითი აპლიკაცია"
+
+#: tritron_launcher/launcher.py:10219
+msgid "Refresh"
+msgstr "განახლება"
+
+#: tritron_launcher/launcher.py:10222
+msgid "Load from file"
+msgstr "ფაილიდან ჩატვირთვა"
+
+#: tritron_launcher/launcher.py:10225
+msgid "Load from URL"
+msgstr "ჩატვირთვა URL-დან"
+
+#: tritron_launcher/launcher.py:10228 tritron_launcher/proton_manager.py:334
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:426 tritron_launcher/proton_manager.py:453
+#: tritron_launcher/proton_manager.py:521
+msgid "Remove"
+msgstr "მოშორება"
+
+#: tritron_launcher/launcher.py:10409
+#, fuzzy
+#| msgid "GameMode not found"
+msgid "Steam not found"
+msgstr "GameMode არ მოიძებნა"
+
+#: tritron_launcher/launcher.py:10410
+msgid "To add Steam shortcuts, Tritron Launcher needs access to Steam."
+msgstr ""
+
+#: tritron_launcher/launcher.py:10410
+msgid "Run the commands below in a terminal, then restart Tritron Launcher."
+msgstr ""
+
+#: tritron_launcher/launcher.py:10419 tritron_launcher/shortcut.py:169
+msgid "Vulkan Layer not found"
+msgstr "Vulkan-ის ფენა ვერ მოიძებნა"
+
+#: tritron_launcher/launcher.py:10570
+msgid "Select an image for the cover"
+msgstr "აირჩიეთ სურათი ყდისთვის"
+
+#: tritron_launcher/launcher.py:10571
+msgid "Select an image for the banner"
+msgstr "აირჩიეთ სურათი ბანერისთვის"
+
+#: tritron_launcher/launcher.py:10572
+msgid "Select an image for the icon"
+msgstr "აირჩიეთ სურათი ხატულისთვის"
+
+#: tritron_launcher/launcher.py:10602
+msgid "Enter the image URL"
+msgstr "შეიყვანეთ სურათის URL"
+
+#: tritron_launcher/launcher.py:11129
+msgid "Not logged in"
+msgstr ""
+
+#: tritron_launcher/launcher.py:11130
+#, fuzzy
+#| msgid "Steam User"
+msgid "Switch User"
+msgstr "Steam-ის მომხმარებელი"
+
+#: tritron_launcher/launcher.py:11333
+#, fuzzy
+#| msgid "Select a prefix location"
+msgid "Select an install location"
+msgstr "პრეფიქსის მდებარეობის არჩევა"
+
+#: tritron_launcher/launcher.py:11349
+#, fuzzy
+#| msgid "Steam Game"
+msgid "Add a game"
+msgstr "Steam-ის თამაში"
+
+#: tritron_launcher/launcher.py:11356
+msgid "Install a launcher"
+msgstr ""
+
+#: tritron_launcher/launcher.py:11364
+#, fuzzy
+#| msgid "WOW64 (experimental)"
+msgid "Experimental"
+msgstr "WOW64 (ექსპერიმენტული)"
+
+#: tritron_launcher/launcher.py:11418
+msgid "Select the game installer"
+msgstr "აირჩიეთ თამაშის დამყენებელი"
+
+#: tritron_launcher/launcher.py:11626
+msgid "Select the game executable"
+msgstr "აირჩიეთ თამაშის გამშვები"
+
+#: tritron_launcher/proton_manager.py:161
+msgid "Retry"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:203
+#, python-format
+msgid "GitHub rate limit reached until %s"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:205
+msgid "GitHub rate limit reached"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:207
+msgid "Set the GITHUB_TOKEN environment variable to raise the limit"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:209
+msgid "Could not reach the server"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:235
+msgid "Could not load releases"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:393 tritron_launcher/proton_manager.py:426
+#: tritron_launcher/proton_manager.py:527 tritron_launcher/proton_manager.py:531
+#: tritron_launcher/proton_manager.py:541
+msgid "Download"
+msgstr "გადმოწერა"
+
+#: tritron_launcher/proton_manager.py:425
+#, fuzzy
+#| msgid "Download"
+msgid "Download failed"
+msgstr "გადმოწერა"
+
+#: tritron_launcher/runner.py:298
+msgid "Starting Steam game..."
+msgstr "Steam-ის თამაშის გაშვება..."
+
+#: tritron_launcher/runner.py:609 tritron_launcher/runner.py:946
+#, python-format
+msgid "Failed to install %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:612 tritron_launcher/runner.py:615
+#, fuzzy, python-format
+#| msgid "Do you want to save the changes?"
+msgid "Not enough space to install %s"
+msgstr "გნებავთ ცვლილებების შენახვა?"
+
+#: tritron_launcher/runner.py:613
+#, python-format
+msgid "It needs %s, but only %s is free."
+msgstr ""
+
+#: tritron_launcher/runner.py:629
+#, fuzzy, python-format
+#| msgid "Failed to remove prefix"
+msgid "Failed to repair %s"
+msgstr "პრეფიქსის წაშლა წარუმატებლობით დასრულდა"
+
+#: tritron_launcher/runner.py:631
+#, python-format
+msgid "%s was repaired"
+msgstr ""
+
+#: tritron_launcher/runner.py:656 tritron_launcher/runner.py:795 tritron_launcher/runner.py:882
+#: tritron_launcher/runner.py:955 tritron_launcher/runner.py:1267
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installing"
+msgstr "მიმდინარეობს %s-ის დაყენება..."
+
+#: tritron_launcher/runner.py:673 tritron_launcher/runner.py:813 tritron_launcher/runner.py:900
+#: tritron_launcher/runner.py:972
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installed"
+msgstr "მიმდინარეობს %s-ის დაყენება..."
+
+#: tritron_launcher/runner.py:680 tritron_launcher/runner.py:903 tritron_launcher/runner.py:993
+msgid "Syncing saves"
+msgstr ""
+
+#: tritron_launcher/runner.py:697 tritron_launcher/runner.py:838 tritron_launcher/runner.py:980
+#, python-format
+msgid "Failed to launch %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:723
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installing prerequisites"
+msgstr "მიმდინარეობს %s-ის დაყენება..."
+
+#: tritron_launcher/runner.py:798 tritron_launcher/runner.py:885 tritron_launcher/runner.py:958
+#: tritron_launcher/runner.py:1200 tritron_launcher/runner.py:1267
+msgid "Verifying"
+msgstr ""
+
+#: tritron_launcher/runner.py:1077
+#, python-format
+msgid "%s was not found"
+msgstr "%s არ მოიძებნა"
+
+#: tritron_launcher/runner.py:1078
+msgid "Please install it or use another Proton version."
+msgstr "გთხოვთ დააყენოთ ან გამოიყენოთ სხვა პროტონის ვერსია."
+
+#: tritron_launcher/runner.py:1236 tritron_launcher/runner.py:1273
+#, python-format
+msgid "Time remaining: %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:1240 tritron_launcher/runner.py:1267 tritron_launcher/runner.py:1269
+#: tritron_launcher/runner.py:1271
+msgid "Downloading"
+msgstr "მიმდინარეობს გადმოწერა"
+
+#: tritron_launcher/runner.py:1320 tritron_launcher/runner.py:1339
+#, fuzzy
+#| msgid "is up to date"
+msgid "{} is up to date"
+msgstr "განახლებულია"
+
+#: tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1328
+#, fuzzy
+#| msgid "Updating"
+msgid "Updating {}..."
+msgstr "ნახლდება"
+
+#: tritron_launcher/runner.py:1332
+#, fuzzy
+#| msgid "is up to date"
+msgid "{} are up to date"
+msgstr "განახლებულია"
+
+#: tritron_launcher/runner.py:1394
+msgid "The keys and values were successfully added to the registry."
+msgstr "გასაღებები და მნიშვნელობები წარმატებით დაემატა რეესტრს."
+
+#: tritron_launcher/tray_sni.py:264
+msgid "Open Tritron Launcher"
+msgstr "Tritron Launcher-ის გახსნა"
+
+#: tritron_launcher/tray_sni.py:265
+msgid "Quit"
+msgstr "გასვლა"
+
+#: tritron_launcher/utils.py:1269 tritron_launcher/utils.py:1282
+msgid "Open"
+msgstr "გახსნა"
+
+#: tritron_launcher/utils.py:1332
+msgid "Windows files"
+msgstr "Windows-ის ფაილები"
+
+#: tritron_launcher/utils.py:1340
+msgid "All files"
+msgstr "ყველა ფაილი"
+
+#: tritron_launcher/utils.py:1519
+msgid "Image files"
+msgstr "სურათის ფაილები"
+
+#: tritron_launcher/utils.py:1561
+#, fuzzy
+#| msgid "Position"
+msgid "Confirmation"
+msgstr "პოზიცია"
+
+#: tritron_launcher/utils.py:1646
+msgid "The selected file is not a valid image."
+msgstr "არჩეული ფაილი სწორი სურათი არაა."
+
+#: tritron_launcher/utils.py:1647
+msgid "Please choose another one."
+msgstr "გთხოვთ აირჩიეთ სხვა."
+
+#: tritron_launcher/utils.py:1753 tritron_launcher/utils.py:1761
+msgid "MangoHud not found"
+msgstr "MangoHud ვერ მოიძებნა"
+
+#: tritron_launcher/utils.py:1754
+msgid "To use MangoHud, Tritron Launcher needs the MangoHud extension."
+msgstr ""
+
+#: tritron_launcher/utils.py:1760 tritron_launcher/utils.py:1774
+msgid ""
+"Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more"
+msgstr ""
+"აჩვენებს ზედდებას FPS-ს, ტემპერატურას, CPU/GPU-ის დატვირთვას და ა.შ. "
+"მონიტორინგისთვის"
+
+#: tritron_launcher/utils.py:1768 tritron_launcher/utils.py:1776
+msgid "Tweaks your system to improve performance"
+msgstr "ასწორებს თქვენს სისტემას მუშაობის გასაუმჯობესებლად"
+
+#: tritron_launcher/utils.py:1768
+msgid "GameMode not found"
+msgstr "GameMode არ მოიძებნა"
+
+#: tritron_launcher/utils.py:1782
+msgid "Select an icon for the shortcut"
+msgstr "ხატულას არჩევა მალსახმობისთვის"
+
+#: tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2228 tritron_launcher/utils.py:2229
+#: tritron_launcher/utils.py:2230
+msgid "Latest"
+msgstr "უახლესი"
+
+#: tritron_launcher/utils.py:2254 tritron_launcher/utils.py:2260
+msgid "Flatpak"
+msgstr ""
+
+#: tritron_launcher/utils.py:2304
+msgid "Failed to download Legendary"
+msgstr ""
+
+#: tritron_launcher/utils.py:2368
+msgid "Failed to download GOGDL"
+msgstr ""
+
+#: tritron_launcher/utils.py:2417
+#, python-format
+msgid "Could not remove %s"
+msgstr ""
+
+#: tritron_launcher/utils.py:2429 tritron_launcher/utils.py:2506 tritron_launcher/utils.py:2555
+#, fuzzy
+#| msgid "Run an installer"
+msgid "Uninstall failed"
+msgstr "დამყენებლის გაშვება"
+
+#: tritron_launcher/utils.py:2467
+msgid "Failed to download Battle.net"
+msgstr ""
+
+#: tritron_launcher/utils.py:2659
+msgid "Select a command or script"
+msgstr "აირჩიეთ ბრძანება ან სკრიპტი"
+
+#: tritron_launcher/utils.py:2708
+msgid "Presets"
+msgstr "წინასწარი პარამეტრები"
+
+#: tritron_launcher/utils.py:2877 tritron_launcher/utils.py:3022
+msgid "Enable"
+msgstr "ჩართვა"
+
+#: tritron_launcher/utils.py:2884
+msgid "Path to the application"
+msgstr "ბილიკი აპლიკაციამდე"
+
+#: tritron_launcher/utils.py:2896
+msgid "Select an additional application"
+msgstr "აირჩიეთ დამატებითი აპლიკაცია"
+
+#: tritron_launcher/utils.py:2914
+msgid "Delay (seconds)"
+msgstr "დაყოვნება (წამები)"
+
+#: tritron_launcher/utils.py:2923
+msgid "Run the application first"
+msgstr "ჯერ აპლიკაციის გაშვება"
+
+#: tritron_launcher/utils.py:2979
+msgid "Lossless Scaling Location"
+msgstr "Lossless Scaling მდებარეობა"
+
+#: tritron_launcher/utils.py:2985
+msgid "Lossless.dll location"
+msgstr "Lossless.dll მდებარეობა"
+
+#: tritron_launcher/utils.py:2997
+msgid "Select the Lossless.dll file"
+msgstr "აირჩიეთ Lossless.dll ფაილი"
+
+#: tritron_launcher/utils.py:3025
+msgid "Multiplier"
+msgstr "მამრავლი"
+
+#: tritron_launcher/utils.py:3030
+msgid "Multiply the FPS"
+msgstr "FPS-ის მამრავლი"
+
+#: tritron_launcher/utils.py:3032
+msgid "Flow Scale"
+msgstr "დინების მასშტაბი"
+
+#: tritron_launcher/utils.py:3041
+msgid "Lower the internal motion estimation resolution"
+msgstr "შიდა მოძრაობის დადგენის გარჩევადობის დაწევა"
+
+#: tritron_launcher/utils.py:3043
+msgid "Performance Mode"
+msgstr "წარმადობის რეჟიმი"
+
+#: tritron_launcher/utils.py:3044
+msgid "Massively improve performance at the cost of quality"
+msgstr "წარმადობის საგრძნობი გაზრდა ხარისხის ხარჯზე"
+
+#: tritron_launcher/utils.py:3046
+msgid "HDR Mode"
+msgstr "HDR რეჟიმი"
+
+#: tritron_launcher/utils.py:3047
+msgid "Enable special HDR-only behavior"
+msgstr "სპეციალური, მხოლოდ-HDR ქცევის ჩართვა"
+
+#: tritron_launcher/utils.py:3049
+msgid "Present Mode (Experimental)"
+msgstr "პრეზენტაციის რეჟიმი (ექსპერიმენტული)"
+
+#: tritron_launcher/utils.py:3053
+msgid "Override the present mode"
+msgstr "პრეზენტაციის რეჟიმის გადაფარვა"
+
+#: tritron_launcher/utils.py:3464
+msgid "No SteamGridDB API key configured."
+msgstr "SteamGridDB-ის API-ის გასაღები არ არის კონფიგურირებული."
+
+#: tritron_launcher/utils.py:3465
+msgid "Add your API key in Settings first."
+msgstr "ჯერ „პარამეტრებში“ დაამატეთ თქვენი API გასაღები."
+
+#: tritron_launcher/utils.py:3478
+msgid "Choose a cover"
+msgstr "აირჩიე ყდა"
+
+#: tritron_launcher/utils.py:3479
+msgid "Choose a banner"
+msgstr "აირჩიე ბანერი"
+
+#: tritron_launcher/utils.py:3480
+msgid "Choose an icon"
+msgstr "აირჩიეთ ხატულა"
+
+#: tritron_launcher/utils.py:3614
+msgid "No results found"
+msgstr "შედეგები ვერ მოიძებნა"
+
+#: tritron_launcher/utils.py:3972
+msgid "Are you enjoying Tritron Launcher?"
+msgstr "მოგწონთ Tritron Launcher?"
+
+#: tritron_launcher/utils.py:3976
+msgid "Please consider donating"
+msgstr "გთხოვთ, განიხილოთ შემოწირულობის გაღება"
+
+#: tritron_launcher/utils.py:3982
+msgid "Never show this message again"
+msgstr "აღარ მაჩვენო ეს შეტყობინება"
+
+#: tritron_launcher/utils.py:4024
+#, python-format
+msgid "The local saves of %s are different from the cloud saves."
+msgstr ""
+
+#: tritron_launcher/utils.py:4025
+msgid "Which saves do you want to keep?"
+msgstr ""
+
+#: tritron_launcher/utils.py:4026
+msgid "Keep cloud saves"
+msgstr ""
+
+#: tritron_launcher/utils.py:4027
+msgid "Keep local saves"
+msgstr ""
+
+#: tritron_launcher/utils.py:4029
+msgid "Save conflict"
+msgstr ""
+
+#, fuzzy
+#~| msgid "Present Mode (Experimental)"
+#~ msgid "Battle.net (Experimental)"
+#~ msgstr "პრეზენტაციის რეჟიმი (ექსპერიმენტული)"
+
+#~ msgid "Zoom"
+#~ msgstr "გადიდება"
+
+#~ msgid "Search..."
+#~ msgstr "ძებნა..."
+
+#, fuzzy
+#~| msgid "Search..."
+#~ msgid "Search"
+#~ msgstr "ძებნა..."
+
+#~ msgid "Windows Game"
+#~ msgstr "Windows-ის თამაში"
+
+#~ msgid "Linux Game"
+#~ msgstr "Linux-ის თამაში"
+
+#~ msgid "Run"
+#~ msgstr "გაშვება"
+
+#~ msgid "Run a file in the prefix"
+#~ msgstr "ფაილის გაშვება პრეფიქსში"
+
+#~ msgid "Add"
+#~ msgstr "დამატება"
+
+#~ msgid "Manage categories..."
+#~ msgstr "კატეგორიების მენეჯმენტი..."
+
+#~ msgid "New Game/App"
+#~ msgstr "ახალი თამაში/აპი"
+
+#~ msgid "Lossless Scaling Frame Generation"
+#~ msgstr "Lossless Scaling კადრის გენერაცია"
+
+#~ msgid "Overview Color"
+#~ msgstr "მიმოხილვის ფერი"
+
+#~ msgid "Solid color"
+#~ msgstr "მყარი ფერი"
+
+#~ msgid "Default Proton"
+#~ msgstr "ნაგულისხმევი Proton"
+
+#~ msgid "Covers or Carrousel mode"
+#~ msgstr "ყდების ან კარუსელის რეჟიმი"
+
+#~ msgid "Grid or Covers mode"
+#~ msgstr "გრიდის ან ყდების რეჟიმი"
+
+#~ msgid "Adwaita theme"
+#~ msgstr "Adwaita თემა"
+
+#, python-format
+#~ msgid "Delete %s"
+#~ msgstr "%s: წაშლა"
+
+#~ msgid "Header bar"
+#~ msgstr "ზედა პანელი"
+
+#~ msgid "Components are up to date"
+#~ msgstr "კომპონენტები განახლებულია"
+
+#~ msgid "Close"
+#~ msgstr "დახურვა"
+
+#~ msgid "Backup/Restore Settings"
+#~ msgstr "სარეზერვო ასლის \"შექმნა/აღდგენის\" პარამეტრები"
+
+#, fuzzy
+#~| msgid "Interface Mode"
+#~ msgid "Interface Sounds"
+#~ msgstr "ინტერფეისის რეჟიმი"
+
+#, fuzzy
+#~| msgid "Windows files"
+#~ msgid "Sound file"
+#~ msgstr "Windows-ის ფაილები"
+
+#, fuzzy
+#~| msgid "Overview"
+#~ msgid "Preview"
+#~ msgstr "მიმოხილვა"
+
+#, fuzzy
+#~| msgid "Select the Lossless.dll file"
+#~ msgid "Select a sound file"
+#~ msgstr "აირჩიეთ Lossless.dll ფაილი"
+
+#, fuzzy
+#~| msgid "All files"
+#~ msgid "Audio files"
+#~ msgstr "ყველა ფაილი"
+
+#~ msgid "Launch Settings"
+#~ msgstr "გაშვების პარამეტრები"
+
+#~ msgid "Additional application to run with the game"
+#~ msgstr "დამატებითი აპლიკაცია თამაშთან ერთად გასაშვებად"
+
+#~ msgid "Extracting"
+#~ msgstr "ამოღება"
+
+#~ msgid "Discrete GPU"
+#~ msgstr "დისკრეტული GPU"
+
+#~ msgid "Internet connection error"
+#~ msgstr "ინტერნეტთან დაკავშირების შეცდომა"
+
+#, fuzzy
+#~ msgid "Automatic backup failed."
+#~ msgstr "ავტომატური განახლებების გათიშვა"
+
+#, fuzzy
+#~| msgid "Backup"
+#~ msgid "Backing up..."
+#~ msgstr "მარქაფი"
+
+#~ msgid "Proton may generate huge log files."
+#~ msgstr "Proton-მა, შეიძლება, უზარმაზარი ჟურნალის ფაილები შექმნას."
+
+#~ msgid "Enable logging only when debugging a problem."
+#~ msgstr "ჩართეთ ჟურნალი, მხოლოდ, პრობლემის გამართვის დროს."
+
+#, fuzzy
+#~ msgid "Playtime: —"
+#~ msgstr "დაკვრა"
+
+#, fuzzy
+#~| msgid "Daily"
+#~ msgid "day"
+#~ msgstr "დღიური"
+
+#, fuzzy
+#~| msgid "Backup"
+#~ msgid "Tritron Launcher Backup"
+#~ msgstr "მარქაფი"
+
+#, fuzzy
+#~ msgid "Backup now ({})"
+#~ msgstr "მარქაფი"
+
+#, fuzzy
+#~ msgid "Prefixes and Protons will not be backed up!"
+#~ msgstr "პრეფიქსებისა და გამშვებების მარქაფი არ მოხდება!"
+
+#~ msgid "ZIP files"
+#~ msgstr "Zip ფაილები"
+
+#, fuzzy
+#~ msgid "Select an installer to run in the prefix"
+#~ msgstr "აირჩიეთ ფაილი პრეფისში გასაშვებად"
+
+#, fuzzy
+#~| msgid "Steam"
+#~ msgid "SteamRT4"
+#~ msgstr "ნაკადი"
+
+#, fuzzy
+#~ msgid "SteamGridDB API Key"
+#~ msgstr "ნაკადი"
+
+#~ msgid "Tritron Launcher Proton Manager"
+#~ msgstr "Tritron Launcher Proton Manager"
+
+#~ msgid "Error during download"
+#~ msgstr "შეცდომა გადმოწერისას"
+
+#~ msgid "Mode"
+#~ msgstr "რეჟიმი"
+
+#, fuzzy
+#~ msgid ""
+#~ "Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more\n"
+#~ "MangoHud not found"
+#~ msgstr "აჩვენებს ზემოდან FPS-ს, ტემპერატურას, CPU/GPU-ის დატვირთვას და ა.შ."
+
+#, fuzzy
+#~ msgid ""
+#~ "Tweaks your system to improve performance\n"
+#~ "GameMode not found"
+#~ msgstr "ცვლის თქვენს სისტემას წარმადობის გასაზრდელად."
+
+#~ msgid "-d3d11 -fullscreen"
+#~ msgstr "მაგ: -d3d11 -fullscreen"
+
+#~ msgid "Run file inside the prefix"
+#~ msgstr "ფაილის გაშვება პრეფიქსში"
+
+#, python-format
+#~ msgid "%s is already running."
+#~ msgstr "%s უკვე გაშვებულია."
+
+#, fuzzy
+#~ msgid "Show hero"
+#~ msgstr "ჟურნალის ჩვენება"
+
+#~ msgid "Start in fullscreen"
+#~ msgstr "სრულ ეკრანზე გაშვება"
+
+#~ msgid "Close when running a game/app"
+#~ msgstr "დახურვა თამაშის/აპის გაშვებისას"
+
+#~ msgid "Start on boot"
+#~ msgstr "გაშვება ჩატვირთვისას"
+
+#~ msgid "Enable logging"
+#~ msgstr "ჟურნალის ჩანაწერების ჩართვა"
+
+#~ msgid "Prevent Sleep"
+#~ msgstr "ძილის თავიდან აცილება"
+
+#, fuzzy
+#~ msgid "Lossless.dll not found"
+#~ msgstr "%s აღმოჩენილი არაა."
+
+#, fuzzy
+#~ msgid ""
+#~ "Lossless.dll NOT FOUND. If it's installed, go to Tritron Launcher's settings and "
+#~ "set the location."
+#~ msgstr ""
+#~ "Lossless.dll აღმოჩენილი არაა. თუ ის დაყენებულია, გადადით Tritron Launcher-"
+#~ "ის მორგების ფანჯარაში და დააყენეთ მდებარეობა."
+
+#~ msgid "Lossless Scaling Vulkan Layer NOT INSTALLED."
+#~ msgstr "უდანაკარგო მასშტაბის Vulkan-ის ფენა *დაყენებული არაა*."
+
+#~ msgid ""
+#~ "Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more. "
+#~ "NOT INSTALLED."
+#~ msgstr ""
+#~ "აჩვენებს ზემოდან FPS-ს, ტემპერატურას, CPU/GPU-ის დატვირთვას და ა.შ. "
+#~ "*დაყენებული არაა*."
+
+#~ msgid "Tweaks your system to improve performance. NOT INSTALLED."
+#~ msgstr "ცვლის თქვენს სისტემას წარმადობის გასაზრდელად. *დაყენებული არაა*."
+
+#~ msgid "Add to favorites"
+#~ msgstr "რჩეულებში დამატება"
+
+#~ msgid "Remove from favorites"
+#~ msgstr "რჩეულებიდან წაშლა"
+
+#~ msgid ""
+#~ "Add or remove a shortcut from Steam. Steam needs to be restarted. NO "
+#~ "STEAM USERS FOUND."
+#~ msgstr ""
+#~ "მალსახმობის დამატება და წაშლა Steam-დან. Steam-ს გადატვირთვა სჭირდება. "
+#~ "Steam-ის მომხმარებლები აღმოჩენილი არაა."
+
+#, python-format
+#~ msgid "%s is running. Please close it first."
+#~ msgstr "%s გაშვებულია. ჯერ ის დახურეთ."
+
+#~ msgid "Finish installation"
+#~ msgstr "დაყენების დასრულება"
+
+#~ msgid "Smaller banners"
+#~ msgstr "უფრო პატარა ბანერები"
+
+#~ msgid "/path/to/Lossless.dll"
+#~ msgstr "/ბილიკი/ფაილამდე/Lossless.dll"
+
+#~ msgid "Only works with GE-Proton10 or Proton-EM-10."
+#~ msgstr "მუშაობს, მხოლოდ, GE-Proton10-ისთან, ან Proton-EM-10-ისთან."
+
+#~ msgid "Enable HDR (experimental)"
+#~ msgstr "HDR-ის ჩართვა (ექსპერიმენტული)"
+
+#~ msgid ""
+#~ "Only works with GE-Proton10-9 or superior and Proton-EM-10-24 or superior."
+#~ msgstr ""
+#~ "მუშაობს, მხოლოდ, GE-Proton10-9-ისთან ან ზემოთ და Proton-EM-10-24-ისთან, "
+#~ "ან ზემოთ."
+
+#~ msgid ""
+#~ "May fix controller issues with some games. Only works with GE-Proton10 or "
+#~ "Proton-EM-10."
+#~ msgstr ""
+#~ "შეიძლება, გაასწოროს კონტროლერის პრობლემები ზოგიერთ თამაშში. მუშაობს, "
+#~ "მხოლოდ, GE-Proton10-თან, ან Proton-EM-10-თან."
+
+#~ msgid "Save the backup file as..."
+#~ msgstr "მარქაფი ფაილის შენახვა, როგორც..."
+
+#~ msgid "Save"
+#~ msgstr "შენახვა"
+
+#~ msgid "Game Title"
+#~ msgstr "თამაშის სახელი"
+
+#~ msgid "/path/to/the/exe"
+#~ msgstr "/ბილიკი/exe/ფაილამდე"
+
+#~ msgid "e.g.: PROTON_USE_WINED3D=1 gamescope -W 2560 -H 1440"
+#~ msgstr "მაგ: PROTON_USE_WINED3D=1 gamescope -W 2560 -H 1440"
+
+#~ msgid "Add or remove a shortcut from the Desktop."
+#~ msgstr "მალსახმობის დამატება, ან წაშლა სამუშაო მაგიდიდან."
+
+#~ msgid "Add or remove a shortcut from the Application Menu."
+#~ msgstr "მალსახმობის დამატება, ან წაშლა აპლიკაციის მენიუდან."
+
+#~ msgid "Add or remove a shortcut from Steam. Steam needs to be restarted."
+#~ msgstr ""
+#~ "მალსახმობის დამატება, ან წაშლა Steam-დან. Steam-ს გადატვირთვა სჭირდება."
+
+#~ msgid "/path/to/the/app"
+#~ msgstr "ბილიკი/აპამდე"
+
+#~ msgid "Error during extraction"
+#~ msgstr "შეცდომა გაშლისას"
+
+#~ msgid "Updating UMU-Launcher..."
+#~ msgstr "UMU-Launcher-ის განახლება..."
+
+#~ msgid "UMU-Launcher is up to date"
+#~ msgstr "UMU-Launcher განახლებულია"
+
+#~ msgid "Updating BattlEye..."
+#~ msgstr "BattlEye-ის განახლება..."
+
+#~ msgid "Updating Easy Anti-Cheat..."
+#~ msgstr "Easy Anti-Cheat-ის განახლება..."
+
+#~ msgid "Downloading UMU-Proton..."
+#~ msgstr "UMU-Proton-ის გადმოწერა..."
+
+#~ msgid "Downloading Steam Runtime..."
+#~ msgstr "Steam-ის გაშვების გარემოს გადმოწერა..."
+
+#~ msgid "Extracting Steam Runtime..."
+#~ msgstr "Steam-ის გაშვების გარემოს გაშლა..."
+
+#~ msgid "Extracting UMU-Proton..."
+#~ msgstr "UMU-Proton-ის გაშლა..."
+
+#~ msgid "UMU-Proton is up to date"
+#~ msgstr "UMU-Proton განახლებულია"
+
+#~ msgid "Steam Runtime is up to date"
+#~ msgstr "Steam-ის გაშვების გარემო განახლებულია"
+
+#~ msgid "Downloading GE-Proton..."
+#~ msgstr "GE-Proton-ის გადმოწერა..."
+
+#~ msgid "Extracting GE-Proton..."
+#~ msgstr "GE-Proton-ის გაშლა..."
+
+#~ msgid "Downloading Proton-EM..."
+#~ msgstr "Proton-EM-ის გადმოწერა..."
+
+#~ msgid "Extracting Proton-EM..."
+#~ msgstr "Proton-EM-ის გაშლა..."
+
+#~ msgid "Proton-EM is up to date"
+#~ msgstr "Proton-EM განახლებულია"

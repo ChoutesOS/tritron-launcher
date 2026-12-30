@@ -1,0 +1,32 @@
+#!/bin/sh
+
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+export PYTHONPATH="$SCRIPT_DIR${PYTHONPATH:+:$PYTHONPATH}"
+if [ -d "$SCRIPT_DIR/assets/icons" ]; then
+	export XDG_DATA_DIRS="$SCRIPT_DIR/assets:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+fi
+
+# Tritron Launcher is made for ChoutesOS only.
+os_id=$(. /etc/os-release 2>/dev/null; echo "$ID")
+if [ "$os_id" != choutes ]; then
+	echo "Tritron Launcher runs only on ChoutesOS." >&2
+	exit 1
+fi
+
+# Move an existing Faugus Launcher or Choutes Play install over once (see tritron_launcher/migrate.py).
+marker="${XDG_STATE_HOME:-$HOME/.local/state}/tritron-launcher/migrated"
+if [ "$(cat "$marker" 2>/dev/null)" != done ]; then
+	/usr/bin/python3 -m tritron_launcher.migrate
+fi
+
+case "$1" in
+	--migrate)  exit 0;;
+	--shortcut) exec /usr/bin/python3 -m tritron_launcher.shortcut "$2";;
+	--game)     exec /usr/bin/python3 -m tritron_launcher.runner --game "$2";;
+	--run)      msg="$2"; shift 2; exec /usr/bin/python3 -m tritron_launcher.runner "$msg" "$@";;
+	--daemon)   exec /usr/bin/python3 -m tritron_launcher.backup_daemon --daemon;;
+	--settings-get|--settings-set|--clear-logs)
+	            exec /usr/bin/python3 -m tritron_launcher.settings_cli "$@";;
+	--open)     exec /usr/bin/python3 -m tritron_launcher.launcher --open "$2";;
+	*)          exec /usr/bin/python3 -m tritron_launcher.tray_only "$@";;
+esac

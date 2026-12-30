@@ -1,0 +1,1868 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the tritron-launcher package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tritron-launcher\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 22:58+0000\n"
+"PO-Revision-Date: 2026-12-23 23:26+0000\n"
+"Last-Translator: gilpra <gilpra@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Indonesian <https://hosted.weblate.org/projects/tritron-launcher-"
+"launcher/tritron-launcher/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+#: tritron_launcher/backup.py:177 tritron_launcher/backup.py:326
+msgid "Calculating..."
+msgstr "Menghitung..."
+
+#: tritron_launcher/backup.py:199
+msgid "Game"
+msgstr "Game"
+
+#: tritron_launcher/backup.py:204 tritron_launcher/backup.py:368 tritron_launcher/launcher.py:9994
+msgid "Prefix"
+msgstr "Prefix"
+
+#: tritron_launcher/backup.py:209 tritron_launcher/backup.py:393 tritron_launcher/launcher.py:3297
+#: tritron_launcher/launcher.py:3326
+msgid "Size"
+msgstr "Ukuran"
+
+#: tritron_launcher/backup.py:221 tritron_launcher/backup.py:284 tritron_launcher/backup.py:405
+#: tritron_launcher/backup.py:534
+msgid "Total:"
+msgstr "Total:"
+
+#: tritron_launcher/backup.py:347
+msgid "Game/App"
+msgstr "Game/Aplikasi"
+
+#: tritron_launcher/backup.py:389
+msgid "Shortcuts"
+msgstr "Pintasan"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:8105
+msgid "Proton"
+msgstr "Proton"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:9915
+#: tritron_launcher/launcher.py:9951 tritron_launcher/utils.py:2880
+msgid "Path"
+msgstr "Lokasi"
+
+#: tritron_launcher/backup.py:640
+msgid "Backup Destination"
+msgstr "Tujuan Cadangan"
+
+#: tritron_launcher/backup.py:653
+msgid "Backup destination path"
+msgstr "Lokasi folder cadangan"
+
+#: tritron_launcher/backup.py:666
+msgid "No backup yet"
+msgstr "Belum ada cadangan"
+
+#: tritron_launcher/backup.py:667 tritron_launcher/backup.py:1019
+msgid "Last backup:"
+msgstr "Cadangan terakhir:"
+
+#: tritron_launcher/backup.py:671 tritron_launcher/backup.py:937
+msgid "Backup now"
+msgstr "Cadangkan sekarang"
+
+#: tritron_launcher/backup.py:682
+msgid "Automatic Backup"
+msgstr "Pencadangan Otomatis"
+
+#: tritron_launcher/backup.py:688
+msgid "Monday"
+msgstr "Senin"
+
+#: tritron_launcher/backup.py:689
+msgid "Tuesday"
+msgstr "Selasa"
+
+#: tritron_launcher/backup.py:690
+msgid "Wednesday"
+msgstr "Rabu"
+
+#: tritron_launcher/backup.py:691
+msgid "Thursday"
+msgstr "Kamis"
+
+#: tritron_launcher/backup.py:692
+msgid "Friday"
+msgstr "Jumat"
+
+#: tritron_launcher/backup.py:693
+msgid "Saturday"
+msgstr "Sabtu"
+
+#: tritron_launcher/backup.py:694
+msgid "Sunday"
+msgstr "Minggu"
+
+#: tritron_launcher/backup.py:779 tritron_launcher/backup.py:1114 tritron_launcher/launcher.py:3375
+#: tritron_launcher/launcher.py:8210 tritron_launcher/launcher.py:8937 tritron_launcher/launcher.py:9068
+#: tritron_launcher/launcher.py:9598 tritron_launcher/launcher.py:9654 tritron_launcher/launcher.py:10076
+#: tritron_launcher/launcher.py:10610 tritron_launcher/proton_manager.py:401
+#: tritron_launcher/proton_manager.py:490 tritron_launcher/shortcut.py:76 tritron_launcher/utils.py:1270
+#: tritron_launcher/utils.py:1281
+msgid "Cancel"
+msgstr "Batal"
+
+#: tritron_launcher/backup.py:783 tritron_launcher/backup.py:1118 tritron_launcher/backup.py:1306
+#: tritron_launcher/launcher.py:8214 tritron_launcher/launcher.py:8734 tritron_launcher/launcher.py:8941
+#: tritron_launcher/launcher.py:10080 tritron_launcher/launcher.py:10606 tritron_launcher/shortcut.py:80
+#: tritron_launcher/utils.py:1623
+msgid "Ok"
+msgstr "Oke"
+
+#: tritron_launcher/backup.py:825 tritron_launcher/backup.py:856 tritron_launcher/utils.py:2274
+msgid "Disabled"
+msgstr "Nonaktifkan"
+
+#: tritron_launcher/backup.py:826 tritron_launcher/backup.py:858
+msgid "Daily"
+msgstr "Harian"
+
+#: tritron_launcher/backup.py:831 tritron_launcher/backup.py:852
+msgid "Weekly"
+msgstr "Mingguan"
+
+#: tritron_launcher/backup.py:837 tritron_launcher/backup.py:854
+msgid "Monthly"
+msgstr "Bulanan"
+
+#: tritron_launcher/backup.py:854
+msgid "Day"
+msgstr "Hari"
+
+#: tritron_launcher/backup.py:900
+msgid "Select the backup destination"
+msgstr "Pilih lokasi penyimpanan cadangan"
+
+#: tritron_launcher/backup.py:943
+msgid "Cancelling..."
+msgstr "Membatalkan..."
+
+#: tritron_launcher/backup.py:960
+msgid "Do you want to save the backup settings?"
+msgstr "Apakah anda ingin menyimpan pengaturan cadangan?"
+
+#: tritron_launcher/backup.py:962 tritron_launcher/backup.py:1320 tritron_launcher/launcher.py:1532
+#: tritron_launcher/launcher.py:3079 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5387
+#: tritron_launcher/launcher.py:7372 tritron_launcher/launcher.py:8734
+msgid "Yes"
+msgstr "Ya"
+
+#: tritron_launcher/backup.py:963 tritron_launcher/backup.py:1321 tritron_launcher/launcher.py:1533
+#: tritron_launcher/launcher.py:3080 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5388
+#: tritron_launcher/launcher.py:7373 tritron_launcher/launcher.py:8735
+msgid "No"
+msgstr "Tidak"
+
+#: tritron_launcher/backup.py:975 tritron_launcher/backup_daemon.py:566
+msgid "Backup failed: not enough disk space ({} needed, {} available)."
+msgstr ""
+"Pencadangan gagal: ruang disk tidak cukup (diperlukan {}, tersedia {})."
+
+#: tritron_launcher/backup.py:985 tritron_launcher/backup.py:1027
+msgid "Cancel backup"
+msgstr "Batalkan pencadangan"
+
+#: tritron_launcher/backup.py:1104
+msgid "Extracting backup..."
+msgstr "Mengekstrak cadangan..."
+
+#: tritron_launcher/backup.py:1261
+msgid "Restoring backup..."
+msgstr "Memulihkan cadangan..."
+
+#: tritron_launcher/backup.py:1303
+msgid "Failed to restore backup:"
+msgstr "Gagal memulihkan cadangan:"
+
+#: tritron_launcher/backup.py:1304 tritron_launcher/backup.py:1318 tritron_launcher/launcher.py:8675
+msgid "Restore Backup"
+msgstr "Memulihkan cadangan"
+
+#: tritron_launcher/backup.py:1317 tritron_launcher/launcher.py:8721
+msgid "Are you sure you want to overwrite the settings?"
+msgstr "Apakah anda yakin ingin menimpa pengaturan ini?"
+
+#: tritron_launcher/backup_daemon.py:158
+msgid "Default Prefix"
+msgstr "Prefix Bawaan"
+
+#: tritron_launcher/backup_daemon.py:517
+msgid "Backup started"
+msgstr "Pencadangan dimulai"
+
+#: tritron_launcher/backup_daemon.py:529
+msgid "Backup cancelled"
+msgstr "Pencadangan dibatalkan"
+
+#: tritron_launcher/backup_daemon.py:531
+msgid "Backup completed"
+msgstr "Pencadangan selesai"
+
+#: tritron_launcher/backup_daemon.py:589 tritron_launcher/backup_daemon.py:784
+msgid "Backup failed."
+msgstr "Pencadangan gagal."
+
+#: tritron_launcher/keyboard.py:34
+msgid "Virtual Keyboard"
+msgstr "Keyboard Virtual"
+
+#: tritron_launcher/launcher.py:1511 tritron_launcher/launcher.py:1750 tritron_launcher/launcher.py:2124
+#: tritron_launcher/launcher.py:2145 tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3062 tritron_launcher/launcher.py:3125
+msgid "All"
+msgstr "Semua"
+
+#: tritron_launcher/launcher.py:1513 tritron_launcher/launcher.py:1752 tritron_launcher/launcher.py:2138
+#: tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+msgid "Uncategorized"
+msgstr "Tanpa Kategori"
+
+#: tritron_launcher/launcher.py:1530
+msgid "Are you sure you want to quit?"
+msgstr "Apakah anda yakin ingin keluar?"
+
+#: tritron_launcher/launcher.py:1539
+msgid "An installation is in progress."
+msgstr "Instalasi sedang berlangsung."
+
+#: tritron_launcher/launcher.py:1542
+msgid "A backup is in progress."
+msgstr "Proses pencadangan sedang berlangsung."
+
+#: tritron_launcher/launcher.py:1721
+msgid "Kill all running games"
+msgstr "Hentikan semua game yang sedang berjalan"
+
+#: tritron_launcher/launcher.py:1727
+msgid "Filter..."
+msgstr "Filter..."
+
+#: tritron_launcher/launcher.py:1737
+msgid "Alphabetical"
+msgstr "Menurut abjad"
+
+#: tritron_launcher/launcher.py:1738 tritron_launcher/launcher.py:4477
+msgid "Playtime"
+msgstr "Waktu bermain"
+
+#: tritron_launcher/launcher.py:1739 tritron_launcher/launcher.py:5337
+msgid "Last played"
+msgstr "Terakhir dimainkan"
+
+#: tritron_launcher/launcher.py:1740 tritron_launcher/launcher.py:3255
+msgid "Custom"
+msgstr "Kustom"
+
+#: tritron_launcher/launcher.py:2139 tritron_launcher/launcher.py:2140 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3061 tritron_launcher/launcher.py:4133 tritron_launcher/launcher.py:4144
+#: tritron_launcher/launcher.py:5459
+msgid "None"
+msgstr "Tidak ada"
+
+#: tritron_launcher/launcher.py:2986
+msgid "Manage categories"
+msgstr "Kelola kategori"
+
+#: tritron_launcher/launcher.py:3020
+msgid "Manage Categories"
+msgstr "Kelola Kategori"
+
+#: tritron_launcher/launcher.py:3076 tritron_launcher/launcher.py:3947
+msgid "Are you sure you want to delete?"
+msgstr "Apakah anda yakin ingin menghapusnya?"
+
+#: tritron_launcher/launcher.py:3077 tritron_launcher/launcher.py:4184
+msgid "Delete"
+msgstr "Hapus"
+
+#: tritron_launcher/launcher.py:3252 tritron_launcher/launcher.py:3265 tritron_launcher/launcher.py:3272
+#: tritron_launcher/launcher.py:8062 tritron_launcher/launcher.py:8123 tritron_launcher/launcher.py:10013
+#: tritron_launcher/shortcut.py:51 tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2270
+#: tritron_launcher/utils.py:3054
+msgid "Default"
+msgstr "Bawaan"
+
+#: tritron_launcher/launcher.py:3253
+msgid "Accent color"
+msgstr "Warna aksen"
+
+#: tritron_launcher/launcher.py:3254
+msgid "Dominant color"
+msgstr "Warna Dominan"
+
+#: tritron_launcher/launcher.py:3257
+msgid "Background color"
+msgstr "Warna latar"
+
+#: tritron_launcher/launcher.py:3266
+msgid "Light"
+msgstr "Terang"
+
+#: tritron_launcher/launcher.py:3267
+msgid "Dark"
+msgstr "Gelap"
+
+#: tritron_launcher/launcher.py:3269
+msgid "Color Scheme"
+msgstr "Skema Warna"
+
+#: tritron_launcher/launcher.py:3272
+msgid "Accent Color"
+msgstr "Warna Aksen"
+
+#: tritron_launcher/launcher.py:3273 tritron_launcher/launcher.py:3274
+msgid "Background"
+msgstr "Latar"
+
+#: tritron_launcher/launcher.py:3274
+msgid "Widgets"
+msgstr "Widget"
+
+#: tritron_launcher/launcher.py:3274
+msgid "Text/Icon"
+msgstr "Teks/Ikon"
+
+#: tritron_launcher/launcher.py:3275 tritron_launcher/launcher.py:3340
+msgid "Overview"
+msgstr "Ringkasan"
+
+#: tritron_launcher/launcher.py:3276 tritron_launcher/launcher.py:8930 tritron_launcher/launcher.py:9871
+#: tritron_launcher/launcher.py:9897 tritron_launcher/launcher.py:9929 tritron_launcher/shortcut.py:41
+msgid "Title"
+msgstr "Judul"
+
+#: tritron_launcher/launcher.py:3277
+msgid "Title outline"
+msgstr "Garis tepi judul"
+
+#: tritron_launcher/launcher.py:3278
+msgid "Details text"
+msgstr "Teks detail"
+
+#: tritron_launcher/launcher.py:3279
+msgid "Details background"
+msgstr "Latar belakang detail"
+
+#: tritron_launcher/launcher.py:3280
+msgid "Details border"
+msgstr "Garis tepi detail"
+
+#: tritron_launcher/launcher.py:3292
+msgid "Above"
+msgstr "Di atas"
+
+#: tritron_launcher/launcher.py:3293
+msgid "Below"
+msgstr "Di bawah"
+
+#: tritron_launcher/launcher.py:3296 tritron_launcher/launcher.py:3324
+msgid "Position"
+msgstr "Posisi"
+
+#: tritron_launcher/launcher.py:3302
+msgid "Top"
+msgstr "Atas"
+
+#: tritron_launcher/launcher.py:3302
+msgid "Middle"
+msgstr "Tengah"
+
+#: tritron_launcher/launcher.py:3302
+msgid "Bottom"
+msgstr "Bawah"
+
+#: tritron_launcher/launcher.py:3304
+msgid "Sets how games are positioned on the screen"
+msgstr "Mengatur posisi game di layar"
+
+#: tritron_launcher/launcher.py:3306
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: tritron_launcher/launcher.py:3307
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: tritron_launcher/launcher.py:3308
+msgid "Sets how games are scrolled through"
+msgstr "Mengatur cara daftra game digulir"
+
+#: tritron_launcher/launcher.py:3310
+msgid "Carousel"
+msgstr "Karosel"
+
+#: tritron_launcher/launcher.py:3311
+msgid "Shelf"
+msgstr "Rak"
+
+#: tritron_launcher/launcher.py:3325
+msgid "Orientation"
+msgstr "Orientasi"
+
+#: tritron_launcher/launcher.py:3327
+msgid "Style"
+msgstr "Gaya"
+
+#: tritron_launcher/launcher.py:3331
+msgid "Layout"
+msgstr "Tata letak"
+
+#: tritron_launcher/launcher.py:3337
+msgid "Labels"
+msgstr "Label"
+
+#: tritron_launcher/launcher.py:3337
+msgid "Displays the game title below the cover"
+msgstr "Menampilkan judul game di bawah sampul"
+
+#: tritron_launcher/launcher.py:3338
+msgid "Platform icons"
+msgstr "Ikon platform"
+
+#: tritron_launcher/launcher.py:3338
+msgid "Displays the platform icon on each game"
+msgstr "Menampilkan ikon platform pada setiap game"
+
+#: tritron_launcher/launcher.py:3339
+msgid "Banner"
+msgstr "Banner"
+
+#: tritron_launcher/launcher.py:3339 tritron_launcher/launcher.py:3668
+msgid "Displays a banner for the currently selected game"
+msgstr "Menampilkan banner untuk game yang dipilih"
+
+#: tritron_launcher/launcher.py:3340
+msgid ""
+"Displays a panel with the game title, categories, playtime, and last played "
+"date"
+msgstr ""
+"Menampilkan panel berisi judul game, kategori, waktu bermain, dan tanggal "
+"terakhir dimainkan"
+
+#: tritron_launcher/launcher.py:3341
+msgid "Hidden games"
+msgstr "Game tersembunyi"
+
+#: tritron_launcher/launcher.py:3341
+msgid "Displays hidden games"
+msgstr "Menampilkan game tersembuyi"
+
+#: tritron_launcher/launcher.py:3341
+msgid "Ctrl+H toggles hidden games"
+msgstr "Ctrl+H untuk menampilkan/menyembunyikan game tersembunyi"
+
+#: tritron_launcher/launcher.py:3342
+msgid "Auto-hide"
+msgstr "Sembunyikan otomatis"
+
+#: tritron_launcher/launcher.py:3342
+msgid "Automatically hides widgets"
+msgstr "Menyembunyikan widget secara otomatis"
+
+#: tritron_launcher/launcher.py:3343
+msgid "Filter"
+msgstr "Filter"
+
+#: tritron_launcher/launcher.py:3343
+msgid "Displays a button to filter games"
+msgstr "Menampilkan tombol untuk memfilter game"
+
+#: tritron_launcher/launcher.py:3343
+msgid "Ctrl+F opens the filter"
+msgstr "Ctrl+F untuk membuka filter"
+
+#: tritron_launcher/launcher.py:3344 tritron_launcher/launcher.py:5321
+msgid "Categories"
+msgstr "Kategori"
+
+#: tritron_launcher/launcher.py:3344
+msgid "Displays a button to manage game categories"
+msgstr "Menampilkan tombol untuk mengelola kategori game"
+
+#: tritron_launcher/launcher.py:3345
+msgid "Clock"
+msgstr "Jam"
+
+#: tritron_launcher/launcher.py:3345
+msgid "Displays a clock"
+msgstr "Menampilkan jam"
+
+#: tritron_launcher/launcher.py:3346
+msgid "Sort"
+msgstr "Urutkan"
+
+#: tritron_launcher/launcher.py:3346
+msgid "Displays a button to change the game sorting order"
+msgstr "Menampilkan tombol untuk mengubah cara game diurutkan"
+
+#: tritron_launcher/launcher.py:3347
+msgid "Kill"
+msgstr "Hentikan Semua"
+
+#: tritron_launcher/launcher.py:3347
+msgid "Displays a button to kill all running games"
+msgstr "Menampilkan tombol untuk menghentikan semua game yang sedang berjalan"
+
+#: tritron_launcher/launcher.py:3353
+msgid "Display"
+msgstr "Tampilan"
+
+#: tritron_launcher/launcher.py:3378
+msgid "Done"
+msgstr "Selesai"
+
+#: tritron_launcher/launcher.py:3390
+msgid "Restore Defaults"
+msgstr "Reset ke bawaan"
+
+#: tritron_launcher/launcher.py:3531
+msgid "Opacity"
+msgstr "Opasitas"
+
+#: tritron_launcher/launcher.py:3669
+msgid "Covers or Showcase mode with SteamGridDB"
+msgstr "Mode Sampul atau Showcase dengan SteamGridDB"
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Rows"
+msgstr "Jumlah Baris Maksimal"
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Columns"
+msgstr "Jumlah Kolom Maksimal"
+
+#: tritron_launcher/launcher.py:3832
+msgid "Shut down"
+msgstr "Matikan"
+
+#: tritron_launcher/launcher.py:3833
+msgid "Reboot"
+msgstr "Boot Ulang"
+
+#: tritron_launcher/launcher.py:3834
+msgid "Close Tritron Launcher"
+msgstr "Tutup Tritron Launcher"
+
+#: tritron_launcher/launcher.py:3949
+msgid "Uninstall the game"
+msgstr "Uninstal game"
+
+#: tritron_launcher/launcher.py:3954
+msgid "Delete the prefix:"
+msgstr "Hapus prefix:"
+
+#: tritron_launcher/launcher.py:3961
+#, python-format
+msgid "WARNING: This prefix is used by %d other games."
+msgstr "PERINGATAN: Prefix ini juga digunakan oleh %d game lain."
+
+#: tritron_launcher/launcher.py:3963
+msgid "WARNING: This prefix is used by 1 other game."
+msgstr "PERINGATAN: Prefix ini juga digunakan oleh 1 game lain."
+
+#: tritron_launcher/launcher.py:4080
+msgid "Playtime: {}"
+msgstr "Waktu bermain: {}"
+
+#: tritron_launcher/launcher.py:4088
+msgid "Playing for: {}"
+msgstr "Telah berjalan selama: {}"
+
+#: tritron_launcher/launcher.py:4093
+msgid "Last played: {}"
+msgstr "Terakhir dimainkan: {}"
+
+#: tritron_launcher/launcher.py:4094 tritron_launcher/launcher.py:5338
+msgid "Never played"
+msgstr "Belum pernah dimainkan"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Remove from hidden"
+msgstr "Tampilkan kembali"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Hide"
+msgstr "Sembunyikan"
+
+#: tritron_launcher/launcher.py:4125 tritron_launcher/utils.py:3880
+msgid "Stop"
+msgstr "Hentikan"
+
+#: tritron_launcher/launcher.py:4127
+msgid "Play with logs"
+msgstr "Mainkan dengan log"
+
+#: tritron_launcher/launcher.py:4129
+msgid "Play"
+msgstr "Mainkan"
+
+#: tritron_launcher/launcher.py:4183
+msgid "Edit"
+msgstr "Ubah"
+
+#: tritron_launcher/launcher.py:4187
+msgid "Repair"
+msgstr "Perbaiki"
+
+#: tritron_launcher/launcher.py:4188 tritron_launcher/launcher.py:5385
+msgid "Uninstall"
+msgstr "Uninstal"
+
+#: tritron_launcher/launcher.py:4191
+msgid "Duplicate"
+msgstr "Gandakan"
+
+#: tritron_launcher/launcher.py:4194 tritron_launcher/launcher.py:5321
+msgid "Category"
+msgstr "Kategori"
+
+#: tritron_launcher/launcher.py:4196
+msgid "Open game location"
+msgstr "Buka folder game"
+
+#: tritron_launcher/launcher.py:4199
+msgid "Open prefix location"
+msgstr "Buka folder prefix"
+
+#: tritron_launcher/launcher.py:4202
+msgid "Show logs"
+msgstr "Tampilkan log"
+
+#: tritron_launcher/launcher.py:4209
+msgid "Run file in the prefix"
+msgstr "Jalankan file di dalam prefix"
+
+#: tritron_launcher/launcher.py:4223
+msgid "Clear recent"
+msgstr "Hapus riwayat terbaru"
+
+#: tritron_launcher/launcher.py:4226 tritron_launcher/launcher.py:4274
+msgid "Recent"
+msgstr "Terbaru"
+
+#: tritron_launcher/launcher.py:4344
+msgid "{} hour"
+msgstr "{} jam"
+
+#: tritron_launcher/launcher.py:4344
+msgid "{} hours"
+msgstr "{} jam"
+
+#: tritron_launcher/launcher.py:4347
+msgid "{} minute"
+msgstr "{} menit"
+
+#: tritron_launcher/launcher.py:4347
+msgid "{} minutes"
+msgstr "{} menit"
+
+#: tritron_launcher/launcher.py:4354 tritron_launcher/launcher.py:4371
+msgid "Less than a minute"
+msgstr "Kurang dari satu menit"
+
+#: tritron_launcher/launcher.py:4403
+msgid "Just now"
+msgstr "Baru saja"
+
+#: tritron_launcher/launcher.py:4408
+msgid "A minute ago"
+msgstr "Satu menit yang lalu"
+
+#: tritron_launcher/launcher.py:4409
+msgid "{} minutes ago"
+msgstr "{} menit yang lalu"
+
+#: tritron_launcher/launcher.py:4414
+msgid "An hour ago"
+msgstr "Satu jam yang lalu"
+
+#: tritron_launcher/launcher.py:4415
+msgid "{} hours ago"
+msgstr "{} jam yang lalu"
+
+#: tritron_launcher/launcher.py:4420
+msgid "Yesterday"
+msgstr "Kemarin"
+
+#: tritron_launcher/launcher.py:4421
+msgid "{} days ago"
+msgstr "{} hari yang lalu"
+
+#: tritron_launcher/launcher.py:4426
+msgid "A week ago"
+msgstr "Satu minggu yang lalu"
+
+#: tritron_launcher/launcher.py:4427
+msgid "{} weeks ago"
+msgstr "{} minggu yang lalu"
+
+#: tritron_launcher/launcher.py:4432
+msgid "A month ago"
+msgstr "Satu bulan yang lalu"
+
+#: tritron_launcher/launcher.py:4433
+msgid "{} months ago"
+msgstr "{} bulan yang lalu"
+
+#: tritron_launcher/launcher.py:4437
+msgid "A year ago"
+msgstr "Satu tahu yang lalu"
+
+#: tritron_launcher/launcher.py:4438
+msgid "{} years ago"
+msgstr "{} tahun yang lalu"
+
+#: tritron_launcher/launcher.py:5326
+msgid "Playing for"
+msgstr "Dimainkan selama"
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d"
+msgstr "%-d %B"
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d, %Y"
+msgstr "%-d %B %Y"
+
+#: tritron_launcher/launcher.py:5384
+#, python-format
+msgid "Uninstall %s?"
+msgstr "Uninstal %s?"
+
+#: tritron_launcher/launcher.py:5396
+#, python-format
+msgid "Failed to uninstall %s"
+msgstr "Gagal menguninstal %s"
+
+#: tritron_launcher/launcher.py:5555
+msgid "Select a file to run in the prefix"
+msgstr "Pilih file untuk dijalankan di dalam prefix"
+
+#: tritron_launcher/launcher.py:5598
+#, python-format
+msgid "%s Logs"
+msgstr "%s Log"
+
+#: tritron_launcher/launcher.py:5635 tritron_launcher/utils.py:1617
+msgid "Copy to clipboard"
+msgstr "Salin ke papan klip"
+
+#: tritron_launcher/launcher.py:5639
+msgid "Open file location"
+msgstr "Buka lokasi file"
+
+#: tritron_launcher/launcher.py:5689 tritron_launcher/launcher.py:7183
+#, python-format
+msgid "%s already exists"
+msgstr "%s sudah ada"
+
+#: tritron_launcher/launcher.py:5828 tritron_launcher/launcher.py:7026
+#, python-format
+msgid "%s is running"
+msgstr "%s sedang berjalan"
+
+#: tritron_launcher/launcher.py:6320 tritron_launcher/launcher.py:8732
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: tritron_launcher/launcher.py:6709
+msgid "Steam games can't run"
+msgstr "Game Steam tidak bisa dijalankan"
+
+#: tritron_launcher/launcher.py:6710
+msgid "To run Steam games, Tritron Launcher needs access to the host system."
+msgstr "Untuk menjalankan game Steam, Tritron Launcher memerlukan akses ke sistem host."
+
+#: tritron_launcher/launcher.py:6710 tritron_launcher/utils.py:1754
+msgid "Run the command below in a terminal, then restart Tritron Launcher."
+msgstr "Jalankan perintah di bawah ini di terminal, lalu mulai ulang Tritron Launcher."
+
+#: tritron_launcher/launcher.py:6958
+#, python-format
+msgid "Edit %s"
+msgstr "Ubah %s"
+
+#: tritron_launcher/launcher.py:7083
+msgid "Failed to remove prefix"
+msgstr "Gagal menghapus prefix"
+
+#: tritron_launcher/launcher.py:7324
+msgid "No internet connection"
+msgstr "Tidak ada koneksi internet"
+
+#: tritron_launcher/launcher.py:7358
+msgid "Do you want to discard these prefixes?"
+msgstr "Yakin ingin membuang prefix yang dipilih?"
+
+#: tritron_launcher/launcher.py:7359
+msgid "Do you want to discard this prefix?"
+msgstr "Yakin ingin membuang prefix ini?"
+
+#: tritron_launcher/launcher.py:7420 tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1330
+msgid "Downloading {}..."
+msgstr "Sedang mengunduh {}..."
+
+#: tritron_launcher/launcher.py:7479
+#, python-format
+msgid "%s was not installed!"
+msgstr "%s gagal terinstal!"
+
+#: tritron_launcher/launcher.py:7526
+msgid "Download complete"
+msgstr "Unduhan selesai"
+
+#: tritron_launcher/launcher.py:7533
+#, python-format
+msgid "Error during download: %s"
+msgstr "Terjadi kesalahan saat mengunduh: %s"
+
+#: tritron_launcher/launcher.py:7538
+#, python-format
+msgid "Installing %s..."
+msgstr "Sedang menginstal %s..."
+
+#: tritron_launcher/launcher.py:7540 tritron_launcher/launcher.py:7543 tritron_launcher/launcher.py:7546
+#: tritron_launcher/launcher.py:7550
+msgid "Please close the login window and wait."
+msgstr "Silahkan tutup jendela login dan tunggu."
+
+#: tritron_launcher/launcher.py:7549
+msgid "Please don't change the installation path."
+msgstr "Jangan ubah lokasi instalasi."
+
+#: tritron_launcher/launcher.py:7556
+msgid "Please close Wargaming to finish the installation."
+msgstr "Tutup Wargaming untuk menyelesaikan instalasi."
+
+#: tritron_launcher/launcher.py:8043
+msgid "Language"
+msgstr "Bahasa"
+
+#: tritron_launcher/launcher.py:8047
+msgid "Interface Mode"
+msgstr "Mode antarmuka"
+
+#: tritron_launcher/launcher.py:8051
+msgid "List"
+msgstr "Daftar"
+
+#: tritron_launcher/launcher.py:8052
+msgid "Grid"
+msgstr "Kisi"
+
+#: tritron_launcher/launcher.py:8053
+msgid "Covers"
+msgstr "Sampul"
+
+#: tritron_launcher/launcher.py:8054
+msgid "Showcase"
+msgstr "Showcase"
+
+#: tritron_launcher/launcher.py:8056
+msgid "Customize"
+msgstr "Sesuaikan"
+
+#: tritron_launcher/launcher.py:8059
+msgid "Theme"
+msgstr "Tema"
+
+#: tritron_launcher/launcher.py:8063
+msgid "System Theme"
+msgstr "Tema Sistem"
+
+#: tritron_launcher/launcher.py:8067
+msgid "Startup Window Size"
+msgstr "Ukuran Awal Jendela"
+
+#: tritron_launcher/launcher.py:8071
+msgid "Default size"
+msgstr "Ukuran bawaan"
+
+#: tritron_launcher/launcher.py:8072
+msgid "Remember size"
+msgstr "Ingat ukuran"
+
+#: tritron_launcher/launcher.py:8073
+msgid "Maximized"
+msgstr "Dimaksimalkan"
+
+#: tritron_launcher/launcher.py:8074
+msgid "Fullscreen"
+msgstr "Layar Penuh"
+
+#: tritron_launcher/launcher.py:8075 tritron_launcher/launcher.py:8488
+msgid "Alt+Enter toggles fullscreen"
+msgstr "Alt+Enter untuk beralih ke layar penuh"
+
+#: tritron_launcher/launcher.py:8077
+msgid "SteamGridDB"
+msgstr "SteamGridDB"
+
+#: tritron_launcher/launcher.py:8078
+msgid "Automatically fetches game icons, covers, and banners from SteamGridDB"
+msgstr ""
+"Mengambil ikon, sampul, dan banner game secara otomatis dari SteamGridDB"
+
+#: tritron_launcher/launcher.py:8082
+msgid "API Key"
+msgstr "Kunci API"
+
+#: tritron_launcher/launcher.py:8089
+msgid "Prefixes Location"
+msgstr "Lokasi Prefix"
+
+#: tritron_launcher/launcher.py:8093
+msgid "The location where prefixes are created"
+msgstr "Lokasi tempat prefix dibuat"
+
+#: tritron_launcher/launcher.py:8102 tritron_launcher/launcher.py:10093
+msgid "Tools"
+msgstr "Alat"
+
+#: tritron_launcher/launcher.py:8109
+msgid "Runtime"
+msgstr "Runtime"
+
+#: tritron_launcher/launcher.py:8114 tritron_launcher/launcher.py:8561
+msgid "Proton Manager"
+msgstr "Pengelola Proton"
+
+#: tritron_launcher/launcher.py:8117
+msgid "Miscellaneous"
+msgstr "Lain-lain"
+
+#: tritron_launcher/launcher.py:8120 tritron_launcher/launcher.py:10010 tritron_launcher/shortcut.py:48
+msgid "GPU"
+msgstr "GPU"
+
+#: tritron_launcher/launcher.py:8129
+msgid "Auto-close"
+msgstr "Tutup otomatis"
+
+#: tritron_launcher/launcher.py:8130
+msgid "Automatically closes the application when launching a game"
+msgstr "Menutup aplikasi secara otomatis saat menjalankan game"
+
+#: tritron_launcher/launcher.py:8132
+msgid "Autostart"
+msgstr "Mulai otomatis"
+
+#: tritron_launcher/launcher.py:8133
+msgid "Automatically starts the application with the system"
+msgstr "Menjalankan aplikasi secara otomatis saat sistem dimulai"
+
+#: tritron_launcher/launcher.py:8135
+msgid "System tray icon"
+msgstr "Ikon system tray"
+
+#: tritron_launcher/launcher.py:8136
+msgid "Displays the application icon in the system tray"
+msgstr "Menampilkan ikon aplikasi di system tray"
+
+#: tritron_launcher/launcher.py:8139
+msgid "Minimized startup"
+msgstr "Minimalkan saat mulai"
+
+#: tritron_launcher/launcher.py:8140
+msgid "Starts the application minimized to the system tray"
+msgstr "Memulai aplikasi dalam keadaan diminimalkan ke system tray"
+
+#: tritron_launcher/launcher.py:8143
+msgid "Monochrome icon"
+msgstr "Ikon monokrom"
+
+#: tritron_launcher/launcher.py:8144
+msgid "Displays a monochrome application icon in the system tray"
+msgstr "Menampilkan ikon aplikasi monokrom di system tray"
+
+#: tritron_launcher/launcher.py:8147
+msgid "Splash window"
+msgstr "Jendela pembuka"
+
+#: tritron_launcher/launcher.py:8148
+msgid ""
+"Displays a splash window with information about Proton, Steam Linux Runtime, "
+"and other required components when launching a game"
+msgstr ""
+"Menampilkan jendela pembuka berisi info tentang Proton, Steam Linux Runtime, "
+"dan komponen lain yang diperlukan saat menjalankan game"
+
+#: tritron_launcher/launcher.py:8151
+msgid "Automatic updates"
+msgstr "Pembaruan otomatis"
+
+#: tritron_launcher/launcher.py:8152
+msgid ""
+"Checks for and updates Proton, Steam Linux Runtime, and other required "
+"components when launching a game"
+msgstr ""
+"Memerikan dan memperbarui Proton, Steam Linux Runtime, dan komponen lain "
+"yang diperlukan saat menjalankan game"
+
+#: tritron_launcher/launcher.py:8155 tritron_launcher/launcher.py:9464
+msgid "What's new"
+msgstr "Apa yang baru"
+
+#: tritron_launcher/launcher.py:8156
+msgid "Displays the release notes when the application starts"
+msgstr "Menampilkan catatan rilis saat aplikasi dimulai"
+
+#: tritron_launcher/launcher.py:8159
+msgid "AppImage update"
+msgstr "Pembaruan AppImage"
+
+#: tritron_launcher/launcher.py:8160
+msgid "Checks for a new version of the AppImage when the application starts"
+msgstr "Memerikan versi terbaru AppImage saat aplikasi dimulai"
+
+#: tritron_launcher/launcher.py:8164
+msgid "Auto-create shortcuts"
+msgstr "Buat pintasan otomatis"
+
+#: tritron_launcher/launcher.py:8166
+msgid ""
+"Automatically creates shortcuts when installing something through the file "
+"manager"
+msgstr ""
+"Membuat pintasan secara otomatis saat memasang sesuatu melalui pengelola "
+"berkas"
+
+#: tritron_launcher/launcher.py:8169
+msgid "Title Bar"
+msgstr "Bilah Judul"
+
+#: tritron_launcher/launcher.py:8172 tritron_launcher/utils.py:2233
+msgid "System"
+msgstr "Sistem"
+
+#: tritron_launcher/launcher.py:8174
+msgid "Hidden"
+msgstr "Tersembunyi"
+
+#: tritron_launcher/launcher.py:8176
+msgid "System: title bar drawn by the window manager"
+msgstr "Sistem: bilah judul ditampilkan oleh pengelola jendela"
+
+#: tritron_launcher/launcher.py:8176
+msgid "GTK: default GTK header bar"
+msgstr "GTK: bilah header GTK bawaan"
+
+#: tritron_launcher/launcher.py:8176
+msgid ""
+"Hidden: hides the title bar of the main window, keeping only the window "
+"buttons"
+msgstr ""
+"Tersembunyi: menyembunyikan bilah judul jendela utama dan menyisakan tombol "
+"jendela"
+
+#: tritron_launcher/launcher.py:8178
+msgid "Gamepad navigation"
+msgstr "Navigasi gamepad"
+
+#: tritron_launcher/launcher.py:8179
+msgid "Allows navigation through the application using a gamepad"
+msgstr "Memungkinkan navigasi aplikasi dengan gamepad"
+
+#: tritron_launcher/launcher.py:8181 tritron_launcher/launcher.py:10032 tritron_launcher/shortcut.py:71
+msgid "Wayland driver"
+msgstr "Driver Wayland"
+
+#: tritron_launcher/launcher.py:8182 tritron_launcher/launcher.py:10033 tritron_launcher/shortcut.py:72
+msgid "Runs games using the Wine Wayland driver"
+msgstr "Menjalankan game dengan driver Wine Wayland"
+
+#: tritron_launcher/launcher.py:8185 tritron_launcher/launcher.py:10035 tritron_launcher/shortcut.py:74
+msgid "Runs 32-bit games using the 64-bit driver"
+msgstr "Menjalankan game 32-bit menggunakan driver 64-bit"
+
+#: tritron_launcher/launcher.py:8195 tritron_launcher/launcher.py:10022
+msgid "Cloud Sync"
+msgstr "Sinkronisasi Cloud"
+
+#: tritron_launcher/launcher.py:8196 tritron_launcher/launcher.py:10023
+msgid ""
+"Syncs the saves and playtime of Steam, GOG and Epic Games with the cloud"
+msgstr ""
+"Menyinkronkan data save dan waktu bermain dari Steam, GOG, dan Epic Games ke "
+"cloud"
+
+#: tritron_launcher/launcher.py:8199 tritron_launcher/launcher.py:10027 tritron_launcher/shortcut.py:66
+msgid "May fix gamepad issues with some games"
+msgstr "Dapat membantu mengatasi masalah gamepad pada beberapa game"
+
+#: tritron_launcher/launcher.py:8200 tritron_launcher/launcher.py:10028 tritron_launcher/shortcut.py:67
+msgid "No Sleep"
+msgstr "Cegah Mode Tidur"
+
+#: tritron_launcher/launcher.py:8201 tritron_launcher/launcher.py:10029 tritron_launcher/shortcut.py:68
+msgid "Prevents the system from suspending while gaming"
+msgstr "Mencegah sistem memasuki mode tidur saat bermain game"
+
+#: tritron_launcher/launcher.py:8203 tritron_launcher/launcher.py:10031 tritron_launcher/shortcut.py:70
+msgid "Shows the running game as your Discord activity"
+msgstr "Menampilkan game yang sedang berjalan sebagai aktivitas Discord"
+
+#: tritron_launcher/launcher.py:8205
+msgid "Support the Project"
+msgstr "Dukung Proyek ini"
+
+#: tritron_launcher/launcher.py:8223
+msgid "Global Environment Variables"
+msgstr "Variabel Lingkungan Global"
+
+#: tritron_launcher/launcher.py:8259
+msgid "Version"
+msgstr "Versi"
+
+#: tritron_launcher/launcher.py:8302
+msgid "Default Prefix Tools"
+msgstr "Alat Prefix Bawaan"
+
+#: tritron_launcher/launcher.py:8332
+msgid "A lightweight and minimalist game launcher"
+msgstr "Launcher game yang ringan dan minimalis"
+
+#: tritron_launcher/launcher.py:8341
+msgid "Report a Bug"
+msgstr "Laporkan Bug"
+
+#: tritron_launcher/launcher.py:8354 tritron_launcher/launcher.py:10092 tritron_launcher/launcher.py:10239
+#: tritron_launcher/shortcut.py:151
+msgid "General"
+msgstr "Umum"
+
+#: tritron_launcher/launcher.py:8355
+msgid "Defaults"
+msgstr "Bawaan"
+
+#: tritron_launcher/launcher.py:8356
+msgid "Interface"
+msgstr "Antarmuka"
+
+#: tritron_launcher/launcher.py:8357
+msgid "About"
+msgstr "Tentang"
+
+#: tritron_launcher/launcher.py:8365
+msgid "Backup"
+msgstr "Cadangkan"
+
+#: tritron_launcher/launcher.py:8365
+msgid "Restore"
+msgstr "Pulihkan"
+
+#: tritron_launcher/launcher.py:8439
+#, python-format
+msgid "Clear Logs (%s)"
+msgstr "Hapus Log (%s)"
+
+#: tritron_launcher/launcher.py:8442
+msgid "Clear Logs"
+msgstr "Hapus Log"
+
+#: tritron_launcher/launcher.py:8488
+msgid "Grid, Covers or Showcase mode"
+msgstr "Mode Kisi, Sampul, atau Showcase"
+
+#: tritron_launcher/launcher.py:8606
+msgid "Do you want to save the changes?"
+msgstr "Apakah anda ingin menyimpan perubahan?"
+
+#: tritron_launcher/launcher.py:8636
+msgid "Backup Settings"
+msgstr "Pengaturan Pencadangan"
+
+#: tritron_launcher/launcher.py:8643
+msgid "Select a backup file to restore"
+msgstr "Pilih file cadangan untuk dipulihkan"
+
+#: tritron_launcher/launcher.py:8649
+msgid "Tritron Launcher Backup files"
+msgstr "File Cadangan Tritron Launcher"
+
+#: tritron_launcher/launcher.py:8664 tritron_launcher/launcher.py:8698
+msgid "This is not a valid Tritron Launcher backup file."
+msgstr "Ini bukan file cadangan Tritron Launcher yang valid."
+
+#: tritron_launcher/launcher.py:8742 tritron_launcher/launcher.py:11649
+msgid "Select a prefix location"
+msgstr "Pilih lokasi prefix"
+
+#: tritron_launcher/launcher.py:8928
+#, python-format
+msgid "Duplicate %s"
+msgstr "Gandakan %s"
+
+#: tritron_launcher/launcher.py:8989
+msgid "Sign in to Steam"
+msgstr "Masuk ke Steam"
+
+#: tritron_launcher/launcher.py:9014
+msgid "Username"
+msgstr "Nama pengguna"
+
+#: tritron_launcher/launcher.py:9014
+msgid "Password"
+msgstr "Kata sandi"
+
+#: tritron_launcher/launcher.py:9070 tritron_launcher/launcher.py:9893 tritron_launcher/launcher.py:11130
+msgid "Sign in"
+msgstr "Masuk"
+
+#: tritron_launcher/launcher.py:9084 tritron_launcher/launcher.py:9892 tritron_launcher/launcher.py:11127
+#: tritron_launcher/launcher.py:11139
+msgid "Loading..."
+msgstr "Memuat..."
+
+#: tritron_launcher/launcher.py:9090
+msgid "Failed to download Aurelia"
+msgstr "Gagal mengunduh Aurelia"
+
+#: tritron_launcher/launcher.py:9142 tritron_launcher/launcher.py:9221
+msgid "Approve this sign-in in your Steam Mobile app."
+msgstr "Setujui proses masuk ini melalui aplikasi Steam Mobile anda."
+
+#: tritron_launcher/launcher.py:9157
+msgid "QR sign-in is unavailable"
+msgstr "Masuk dengan kode QR tidak tersedia"
+
+#: tritron_launcher/launcher.py:9183 tritron_launcher/launcher.py:9194 tritron_launcher/launcher.py:9378
+msgid "Signing in..."
+msgstr "Sedang masuk..."
+
+#: tritron_launcher/launcher.py:9224
+msgid "Steam Guard code sent to your email"
+msgstr "Kode Steam Guard telah dikirim ke email anda"
+
+#: tritron_launcher/launcher.py:9226
+msgid "Steam Guard code from your Steam Mobile app"
+msgstr "Kode Steam Guard dari aplikasi Steam Mobile anda"
+
+#: tritron_launcher/launcher.py:9236
+msgid "Approve this sign-in in your Steam Mobile app, then sign in again."
+msgstr ""
+"Setujui proses masuk ini melalui aplikasi Steam Mobile anda, lalu coba masuk "
+"kembali."
+
+#: tritron_launcher/launcher.py:9256 tritron_launcher/utils.py:2307 tritron_launcher/utils.py:2371
+#: tritron_launcher/utils.py:2378 tritron_launcher/utils.py:2470
+msgid "Sign-in failed"
+msgstr "Gagal masuk"
+
+#: tritron_launcher/launcher.py:9277
+msgid "Sign in to Epic Games"
+msgstr "Masuk ke Epic Games"
+
+#: tritron_launcher/launcher.py:9403
+msgid "Sign in to GOG"
+msgstr "Masuk ke GOG"
+
+#: tritron_launcher/launcher.py:9422
+msgid "Sign in to Battle.net"
+msgstr "Masuk ke Battle.net"
+
+#: tritron_launcher/launcher.py:9478
+msgid "Don't show this next time"
+msgstr "Jangan tampilkan lagi"
+
+#: tritron_launcher/launcher.py:9592
+msgid "Blizzard does not allow third-party apps to connect to Battle.net."
+msgstr ""
+"Blizzard tidak mengizinkan aplikasi pihak ketiga untuk terhubung ke "
+"Battle.net."
+
+#: tritron_launcher/launcher.py:9593
+msgid ""
+"Use it at your own risk: your account could be suspended or banned.\n"
+"If you prefer a safe option, install the official Battle.net client."
+msgstr ""
+"Gunakan dengan risiko sendiri: akun anda dapat ditangguhkan atau diblokir.\n"
+"Jika menginginkan opsi yang lebih aman, instal klien resmi Battle.net."
+
+#: tritron_launcher/launcher.py:9596 tritron_launcher/utils.py:1561
+msgid "Warning"
+msgstr "Peringatan"
+
+#: tritron_launcher/launcher.py:9597 tritron_launcher/utils.py:3992
+msgid "Continue"
+msgstr "Lanjutkan"
+
+#: tritron_launcher/launcher.py:9600
+msgid "Install Battle.net"
+msgstr "Instal Battle.net"
+
+#: tritron_launcher/launcher.py:9611
+#, python-brace-format
+msgid "Tritron Launcher {0} is available."
+msgstr "Tritron Launcher {0} tersedia."
+
+#: tritron_launcher/launcher.py:9612
+msgid "Do you want to install it?"
+msgstr "Apakah anda ingin menginstalnya?"
+
+#: tritron_launcher/launcher.py:9614
+msgid "Install"
+msgstr "Instal"
+
+#: tritron_launcher/launcher.py:9615
+msgid "Later"
+msgstr "Nanti"
+
+#: tritron_launcher/launcher.py:9617 tritron_launcher/launcher.py:9623
+msgid "Update"
+msgstr "Pembaruan"
+
+#: tritron_launcher/launcher.py:9649
+#, python-brace-format
+msgid "Downloading Tritron Launcher {0}..."
+msgstr "Sedang mengunduh Tritron Launcher {0}..."
+
+#: tritron_launcher/launcher.py:9680
+msgid "Failed to install the update."
+msgstr "Gagal untuk menginstal pembaruan."
+
+#: tritron_launcher/launcher.py:9745
+msgid "New"
+msgstr "Baru"
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Pre-launch"
+msgstr "Pra-peluncuran"
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Command or script to run before the game"
+msgstr "Perintah atau skrip yang dijalankan sebelum game"
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Post-launch"
+msgstr "Pasca-peluncuran"
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Command or script to run after the game"
+msgstr "Perintah atau skrip yang dijalankan setelah game"
+
+#: tritron_launcher/launcher.py:9851
+msgid "Steam User"
+msgstr "Pengguna Steam"
+
+#: tritron_launcher/launcher.py:9868 tritron_launcher/launcher.py:10413 tritron_launcher/launcher.py:10415
+msgid "No Steam users found"
+msgstr "Pengguna Steam tidak ditemukan"
+
+#: tritron_launcher/launcher.py:9884
+msgid "User"
+msgstr "Pengguna"
+
+#: tritron_launcher/launcher.py:9910
+msgid "Account"
+msgstr "Akun"
+
+#: tritron_launcher/launcher.py:9955
+msgid "Path to the game executable"
+msgstr "Lokasi file eksekusi game"
+
+#: tritron_launcher/launcher.py:9972
+msgid "Select an executable"
+msgstr "Pilih file eksekusi"
+
+#: tritron_launcher/launcher.py:9973
+msgid "Run an installer"
+msgstr "Jalankan installer"
+
+#: tritron_launcher/launcher.py:9990
+msgid "Specific Runtime"
+msgstr "Runtime spesifik"
+
+#: tritron_launcher/launcher.py:9998
+msgid "Path to the prefix"
+msgstr "Lokasi prefix"
+
+#: tritron_launcher/launcher.py:10006
+msgid "Specific Proton"
+msgstr "Proton spesifik"
+
+#: tritron_launcher/launcher.py:10017 tritron_launcher/shortcut.py:55
+msgid "Game Arguments"
+msgstr "Argumen Game"
+
+#: tritron_launcher/launcher.py:10045
+msgid "Shortcut"
+msgstr "Pintasan"
+
+#: tritron_launcher/launcher.py:10050
+msgid "Desktop"
+msgstr "Desktop"
+
+#: tritron_launcher/launcher.py:10051
+msgid "App Menu"
+msgstr "Menu Aplikasi"
+
+#: tritron_launcher/launcher.py:10052
+msgid "Steam"
+msgstr "Steam"
+
+#: tritron_launcher/launcher.py:10094 tritron_launcher/shortcut.py:152 tritron_launcher/utils.py:2710
+msgid "Launch Arguments"
+msgstr "Argumen Peluncuran"
+
+#: tritron_launcher/launcher.py:10095 tritron_launcher/shortcut.py:153
+msgid "Additional Application"
+msgstr "Aplikasi Tambahan"
+
+#: tritron_launcher/launcher.py:10219
+msgid "Refresh"
+msgstr "Muat ulang"
+
+#: tritron_launcher/launcher.py:10222
+msgid "Load from file"
+msgstr "Muat dari file"
+
+#: tritron_launcher/launcher.py:10225
+msgid "Load from URL"
+msgstr "Muat dari URL"
+
+#: tritron_launcher/launcher.py:10228 tritron_launcher/proton_manager.py:334
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:426 tritron_launcher/proton_manager.py:453
+#: tritron_launcher/proton_manager.py:521
+msgid "Remove"
+msgstr "Hapus"
+
+#: tritron_launcher/launcher.py:10409
+msgid "Steam not found"
+msgstr "Steam tidak ditemukan"
+
+#: tritron_launcher/launcher.py:10410
+msgid "To add Steam shortcuts, Tritron Launcher needs access to Steam."
+msgstr "Untuk menambahkan pintasan Steam, Tritron Launcher memerlukan akses ke Steam."
+
+#: tritron_launcher/launcher.py:10410
+msgid "Run the commands below in a terminal, then restart Tritron Launcher."
+msgstr "Jalankan perintah di bawah ini di terminal, lalu mulai ulang Tritron Launcher."
+
+#: tritron_launcher/launcher.py:10419 tritron_launcher/shortcut.py:169
+msgid "Vulkan Layer not found"
+msgstr "Vulkan Layer tidak ditemukan"
+
+#: tritron_launcher/launcher.py:10570
+msgid "Select an image for the cover"
+msgstr "Pilih gambar untuk sampul"
+
+#: tritron_launcher/launcher.py:10571
+msgid "Select an image for the banner"
+msgstr "Pilih gambar untuk banner"
+
+#: tritron_launcher/launcher.py:10572
+msgid "Select an image for the icon"
+msgstr "Pilih gambar untuk ikon"
+
+#: tritron_launcher/launcher.py:10602
+msgid "Enter the image URL"
+msgstr "Masukkan URL gambar"
+
+#: tritron_launcher/launcher.py:11129
+msgid "Not logged in"
+msgstr "Belum masuk"
+
+#: tritron_launcher/launcher.py:11130
+msgid "Switch User"
+msgstr "Ganti Pengguna"
+
+#: tritron_launcher/launcher.py:11333
+msgid "Select an install location"
+msgstr "Pilih lokasi instal"
+
+#: tritron_launcher/launcher.py:11349
+msgid "Add a game"
+msgstr "Tambahkan game"
+
+#: tritron_launcher/launcher.py:11356
+msgid "Install a launcher"
+msgstr "Instal launcher"
+
+#: tritron_launcher/launcher.py:11364
+msgid "Experimental"
+msgstr "Eksperimental"
+
+#: tritron_launcher/launcher.py:11418
+msgid "Select the game installer"
+msgstr "Pilih installer game"
+
+#: tritron_launcher/launcher.py:11626
+msgid "Select the game executable"
+msgstr "Pilih file eksekusi game"
+
+#: tritron_launcher/proton_manager.py:161
+msgid "Retry"
+msgstr "Coba lagi"
+
+#: tritron_launcher/proton_manager.py:203
+#, python-format
+msgid "GitHub rate limit reached until %s"
+msgstr "Kuota permintaan Github habis hingga %s"
+
+#: tritron_launcher/proton_manager.py:205
+msgid "GitHub rate limit reached"
+msgstr "Kuota permintaan Github habis"
+
+#: tritron_launcher/proton_manager.py:207
+msgid "Set the GITHUB_TOKEN environment variable to raise the limit"
+msgstr "Atur variabel lingkungan GITHUB_TOKEN untuk meningkatkan batas kuota"
+
+#: tritron_launcher/proton_manager.py:209
+msgid "Could not reach the server"
+msgstr "Tidak dapat terhubung ke server"
+
+#: tritron_launcher/proton_manager.py:235
+msgid "Could not load releases"
+msgstr "Tidak dapat memuat daftar rilis"
+
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:393 tritron_launcher/proton_manager.py:426
+#: tritron_launcher/proton_manager.py:527 tritron_launcher/proton_manager.py:531
+#: tritron_launcher/proton_manager.py:541
+msgid "Download"
+msgstr "Unduh"
+
+#: tritron_launcher/proton_manager.py:425
+msgid "Download failed"
+msgstr "Unduhan gagal"
+
+#: tritron_launcher/runner.py:298
+msgid "Starting Steam game..."
+msgstr "Memulai game Steam..."
+
+#: tritron_launcher/runner.py:609 tritron_launcher/runner.py:946
+#, python-format
+msgid "Failed to install %s"
+msgstr "Gagal menginstal %s"
+
+#: tritron_launcher/runner.py:612 tritron_launcher/runner.py:615
+#, python-format
+msgid "Not enough space to install %s"
+msgstr "Tidak cukup ruang untuk menginstal %s"
+
+#: tritron_launcher/runner.py:613
+#, python-format
+msgid "It needs %s, but only %s is free."
+msgstr "Membutuhkan %s, tetapi ruang kosong hanya %s."
+
+#: tritron_launcher/runner.py:629
+#, python-format
+msgid "Failed to repair %s"
+msgstr "Gagal memperbaiki %s"
+
+#: tritron_launcher/runner.py:631
+#, python-format
+msgid "%s was repaired"
+msgstr "%s telah diperbaiki"
+
+#: tritron_launcher/runner.py:656 tritron_launcher/runner.py:795 tritron_launcher/runner.py:882
+#: tritron_launcher/runner.py:955 tritron_launcher/runner.py:1267
+msgid "Installing"
+msgstr "Menginstal"
+
+#: tritron_launcher/runner.py:673 tritron_launcher/runner.py:813 tritron_launcher/runner.py:900
+#: tritron_launcher/runner.py:972
+msgid "Installed"
+msgstr "Terinstal"
+
+#: tritron_launcher/runner.py:680 tritron_launcher/runner.py:903 tritron_launcher/runner.py:993
+msgid "Syncing saves"
+msgstr "Menyinkronkan data save"
+
+#: tritron_launcher/runner.py:697 tritron_launcher/runner.py:838 tritron_launcher/runner.py:980
+#, python-format
+msgid "Failed to launch %s"
+msgstr "Gagal menjalankan %s"
+
+#: tritron_launcher/runner.py:723
+msgid "Installing prerequisites"
+msgstr "Menginstal prasyarat"
+
+#: tritron_launcher/runner.py:798 tritron_launcher/runner.py:885 tritron_launcher/runner.py:958
+#: tritron_launcher/runner.py:1200 tritron_launcher/runner.py:1267
+msgid "Verifying"
+msgstr "Memverifikasi"
+
+#: tritron_launcher/runner.py:1077
+#, python-format
+msgid "%s was not found"
+msgstr "%s tidak ditemukan"
+
+#: tritron_launcher/runner.py:1078
+msgid "Please install it or use another Proton version."
+msgstr "Silahkan instal terlebih dahulu atau gunakan versi Proton lain."
+
+#: tritron_launcher/runner.py:1236 tritron_launcher/runner.py:1273
+#, python-format
+msgid "Time remaining: %s"
+msgstr "Waktu tersisa: %s"
+
+#: tritron_launcher/runner.py:1240 tritron_launcher/runner.py:1267 tritron_launcher/runner.py:1269
+#: tritron_launcher/runner.py:1271
+msgid "Downloading"
+msgstr "Sedang mengunduh"
+
+#: tritron_launcher/runner.py:1320 tritron_launcher/runner.py:1339
+msgid "{} is up to date"
+msgstr "{} sudah diperbarui"
+
+#: tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1328
+msgid "Updating {}..."
+msgstr "Sedang memperbarui {}..."
+
+#: tritron_launcher/runner.py:1332
+msgid "{} are up to date"
+msgstr "{} sudah diperbarui"
+
+#: tritron_launcher/runner.py:1394
+msgid "The keys and values were successfully added to the registry."
+msgstr "Kunci dan nilai berhasil ditambahkan ke registri."
+
+#: tritron_launcher/tray_sni.py:264
+msgid "Open Tritron Launcher"
+msgstr "Buka Tritron Launcher"
+
+#: tritron_launcher/tray_sni.py:265
+msgid "Quit"
+msgstr "Keluar"
+
+#: tritron_launcher/utils.py:1269 tritron_launcher/utils.py:1282
+msgid "Open"
+msgstr "Buka"
+
+#: tritron_launcher/utils.py:1332
+msgid "Windows files"
+msgstr "File Windows"
+
+#: tritron_launcher/utils.py:1340
+msgid "All files"
+msgstr "Semua file"
+
+#: tritron_launcher/utils.py:1519
+msgid "Image files"
+msgstr "File gambar"
+
+#: tritron_launcher/utils.py:1561
+msgid "Confirmation"
+msgstr "Konfirmasi"
+
+#: tritron_launcher/utils.py:1646
+msgid "The selected file is not a valid image."
+msgstr "File yang dipilih bukan gambar valid."
+
+#: tritron_launcher/utils.py:1647
+msgid "Please choose another one."
+msgstr "Silahkan pilih yang lain."
+
+#: tritron_launcher/utils.py:1753 tritron_launcher/utils.py:1761
+msgid "MangoHud not found"
+msgstr "MangoHud tidak ditemukan"
+
+#: tritron_launcher/utils.py:1754
+msgid "To use MangoHud, Tritron Launcher needs the MangoHud extension."
+msgstr "Untuk menggunakan MangoHud, Tritron Launcher memerlukan ekstensi MangoHud."
+
+#: tritron_launcher/utils.py:1760 tritron_launcher/utils.py:1774
+msgid ""
+"Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more"
+msgstr ""
+"Menampilkan overlay untuk menampilkan FPS, temperatur, beban CPU/GPU dan "
+"lainnya"
+
+#: tritron_launcher/utils.py:1768 tritron_launcher/utils.py:1776
+msgid "Tweaks your system to improve performance"
+msgstr "Menyesuaikan sistem untuk meningkatkan performa"
+
+#: tritron_launcher/utils.py:1768
+msgid "GameMode not found"
+msgstr "GameMode tidak ditemukan"
+
+#: tritron_launcher/utils.py:1782
+msgid "Select an icon for the shortcut"
+msgstr "Pilih ikon untuk pintasan"
+
+#: tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2228 tritron_launcher/utils.py:2229
+#: tritron_launcher/utils.py:2230
+msgid "Latest"
+msgstr "Terbaru"
+
+#: tritron_launcher/utils.py:2254 tritron_launcher/utils.py:2260
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: tritron_launcher/utils.py:2304
+msgid "Failed to download Legendary"
+msgstr "Gagal mengunduh Legendary"
+
+#: tritron_launcher/utils.py:2368
+msgid "Failed to download GOGDL"
+msgstr "Gagal mengunduh GOGDL"
+
+#: tritron_launcher/utils.py:2417
+#, python-format
+msgid "Could not remove %s"
+msgstr "Tidak dapat menghapus %s"
+
+#: tritron_launcher/utils.py:2429 tritron_launcher/utils.py:2506 tritron_launcher/utils.py:2555
+msgid "Uninstall failed"
+msgstr "Gagal menguninstal"
+
+#: tritron_launcher/utils.py:2467
+msgid "Failed to download Battle.net"
+msgstr "Gagal mengunduh Battle.net"
+
+#: tritron_launcher/utils.py:2659
+msgid "Select a command or script"
+msgstr "Pilih perintah atau skrip"
+
+#: tritron_launcher/utils.py:2708
+msgid "Presets"
+msgstr "Preset"
+
+#: tritron_launcher/utils.py:2877 tritron_launcher/utils.py:3022
+msgid "Enable"
+msgstr "Aktifkan"
+
+#: tritron_launcher/utils.py:2884
+msgid "Path to the application"
+msgstr "Lokasi aplikasi"
+
+#: tritron_launcher/utils.py:2896
+msgid "Select an additional application"
+msgstr "Pilih aplikasi tambahan"
+
+#: tritron_launcher/utils.py:2914
+msgid "Delay (seconds)"
+msgstr "Jeda (detik)"
+
+#: tritron_launcher/utils.py:2923
+msgid "Run the application first"
+msgstr "Jalankan aplikasi terlebih dahulu"
+
+#: tritron_launcher/utils.py:2979
+msgid "Lossless Scaling Location"
+msgstr "Lokasi Lossless Scaling"
+
+#: tritron_launcher/utils.py:2985
+msgid "Lossless.dll location"
+msgstr "Lokasi Lossless.dll"
+
+#: tritron_launcher/utils.py:2997
+msgid "Select the Lossless.dll file"
+msgstr "Pilih file Lossless.dll"
+
+#: tritron_launcher/utils.py:3025
+msgid "Multiplier"
+msgstr "Pengali"
+
+#: tritron_launcher/utils.py:3030
+msgid "Multiply the FPS"
+msgstr "Kalikan FPS"
+
+#: tritron_launcher/utils.py:3032
+msgid "Flow Scale"
+msgstr "Skala flow"
+
+#: tritron_launcher/utils.py:3041
+msgid "Lower the internal motion estimation resolution"
+msgstr "Kurangi resolusi estimasi gerakan internal"
+
+#: tritron_launcher/utils.py:3043
+msgid "Performance Mode"
+msgstr "Mode Performa"
+
+#: tritron_launcher/utils.py:3044
+msgid "Massively improve performance at the cost of quality"
+msgstr "Meningkatkan performa secara drastis dengan mengorbankan kualitas"
+
+#: tritron_launcher/utils.py:3046
+msgid "HDR Mode"
+msgstr "Mode HDR"
+
+#: tritron_launcher/utils.py:3047
+msgid "Enable special HDR-only behavior"
+msgstr "Aktifkan perilaku khusus yang hanya berlaku untuk HDR"
+
+#: tritron_launcher/utils.py:3049
+msgid "Present Mode (Experimental)"
+msgstr "Mode Present (Eksperimental)"
+
+#: tritron_launcher/utils.py:3053
+msgid "Override the present mode"
+msgstr "Paksa mode present"
+
+#: tritron_launcher/utils.py:3464
+msgid "No SteamGridDB API key configured."
+msgstr "Kunci API SteamGridDB belum dikonfigurasi."
+
+#: tritron_launcher/utils.py:3465
+msgid "Add your API key in Settings first."
+msgstr "Tambahkan kunci API anda terlebih dahulu di Pengaturan."
+
+#: tritron_launcher/utils.py:3478
+msgid "Choose a cover"
+msgstr "Pilih sampul"
+
+#: tritron_launcher/utils.py:3479
+msgid "Choose a banner"
+msgstr "Pilih banner"
+
+#: tritron_launcher/utils.py:3480
+msgid "Choose an icon"
+msgstr "Pilih ikon"
+
+#: tritron_launcher/utils.py:3614
+msgid "No results found"
+msgstr "Tidak ada hasil ditemukan"
+
+#: tritron_launcher/utils.py:3972
+msgid "Are you enjoying Tritron Launcher?"
+msgstr "Apakah anda senang menggunakan Tritron Launcher?"
+
+#: tritron_launcher/utils.py:3976
+msgid "Please consider donating"
+msgstr "Pertimbangkan untuk berdonasi"
+
+#: tritron_launcher/utils.py:3982
+msgid "Never show this message again"
+msgstr "Jangan tampilkan pesan ini lagi"
+
+#: tritron_launcher/utils.py:4024
+#, python-format
+msgid "The local saves of %s are different from the cloud saves."
+msgstr "Data save lokal untuk %s berbeda dengan data save di cloud."
+
+#: tritron_launcher/utils.py:4025
+msgid "Which saves do you want to keep?"
+msgstr "Data save mana yang ingin anda pertahankan?"
+
+#: tritron_launcher/utils.py:4026
+msgid "Keep cloud saves"
+msgstr "Pertahankan data save cloud"
+
+#: tritron_launcher/utils.py:4027
+msgid "Keep local saves"
+msgstr "Pertahankan data save lokal"
+
+#: tritron_launcher/utils.py:4029
+msgid "Save conflict"
+msgstr "Konflik data save"

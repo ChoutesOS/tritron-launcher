@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.choutes.TritronLauncher</id>
+  <name>Tritron Launcher</name>
+  <developer id="com.choutes">
+    <name>ChoutesOS</name>
+  </developer>
+  <summary>The game launcher of ChoutesOS</summary>
+  <url type="homepage">https://choutes.com</url>
+  <url type="bugtracker">https://github.com/ChoutesOS/tritron-launcher/issues</url>
+  <url type="vcs-browser">https://github.com/ChoutesOS/tritron-launcher</url>
+  <project_license>MIT</project_license>
+  <metadata_license>CC0-1.0</metadata_license>
+  <branding>
+    <color type="primary" scheme_preference="light">#FFB347</color>
+    <color type="primary" scheme_preference="dark">#14B8A6</color>
+  </branding>
+  <description>
+    <p>Tritron Launcher is the game launcher of ChoutesOS, made for ChoutesOS only. It is based on Faugus Launcher (MIT). Its settings are a page of the ChoutesOS Settings app.</p>
+    <p>Main Features:</p>
+    <ul>
+      <li>Play Windows games using Proton</li>
+      <li>Play Linux native games</li>
+      <li>Run Windows games directly from the .exe file</li>
+      <li>Prefix management</li>
+      <li>Shortcut and Steam shortcut management</li>
+    </ul>
+    <p>Integrated tools:</p>
+    <ul>
+      <li>Winetricks: A helper tool to easily install dependencies, fonts, DLLs, and tweaks for Wine.</li>
+      <li>Winecfg: Wine's graphical interface to configure Windows versions, libraries, drivers, and integrations.</li>
+      <li>MangoHud: Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more.</li>
+      <li>Feral GameMode: Tweaks your system to improve performance.</li>
+      <li>Prefer SDL: May fix controller issues in some games.</li>
+      <li>Additional Application: An additional application to run with the game, like Cheat Engine, Trainers, Mods...</li>
+      <li>Lossless Scaling Frame Generation: Create fake frames to increase the framerate.</li>
+      <li>Proton Manager: search every Proton build at once, download or remove them, install one from a file, see the size of each installed build and the games using it, and pick the default.</li>
+      <li>Wine Wayland Driver support (Experimental).</li>
+      <li>HDR Support (Experimental).</li>
+    </ul>
+  </description>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">none</content_attribute>
+    <content_attribute id="violence-fantasy">none</content_attribute>
+    <content_attribute id="drugs-alcohol">none</content_attribute>
+    <content_attribute id="language-profanity">none</content_attribute>
+  </content_rating>
+  <launchable type="desktop-id">com.choutes.TritronLauncher.desktop</launchable>
+  <releases>
+    <release version="2.0.0" date="2026-12-30">
+      <description>
+        <p>Choutes Play is now Tritron Launcher, with its own icon. Games, prefixes and settings move over by themselves, and the games folder becomes ~/TritronLauncher. Proton Manager can search every Proton build at once, has Proton-EM, Proton-Sarek and Luxtorpeda as new sources, shows the date and size of each build, installs a build from a file, and lists the installed builds with their size, the games that use each one and a button to make one the default. Tritron Launcher runs on ChoutesOS only.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-12-29">
+      <description>
+        <p>The settings of Choutes Play are now a page of Settings (Gaming &gt; Choutes Play); the Settings button opens it. Covers of games that only have an icon are no longer stretched, the game at the top of Home is not shown again in the shelves, and the mouse wheel over a shelf scrolls the page. The backgrounds are black, with purple only as the accent. Add game has folder buttons to browse, and a click on the cover chooses the art.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-26">
+      <description>
+        <p>A new look that matches the other ChoutesOS apps: a sidebar with Home and Library, search at the top, a Home page with the game to continue and shelves of games, a Library with categories and sorting, and a page for each game with its stats. Rust-glass follows the Rust-glass effect switch in Settings. The donate buttons are removed.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-25">
+      <description>
+        <p>First release of Choutes Play, with Choutes Proton as the default runner. Games and settings from Faugus Launcher move over automatically.</p>
+      </description>
+    </release>
+  </releases>
+</component>

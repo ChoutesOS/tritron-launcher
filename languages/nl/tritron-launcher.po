@@ -1,0 +1,2547 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 22:58+0000\n"
+"PO-Revision-Date: 2026-08-29 01:19+0000\n"
+"Last-Translator: GitHub webhook <noreply-webhook-github-"
+"integration@weblate.org>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/tritron-launcher/"
+"tritron-launcher/nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Weblate 2026.9.dev0\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: tritron_launcher/backup.py:177 tritron_launcher/backup.py:326
+#, fuzzy
+#| msgid "Extracting..."
+msgid "Calculating..."
+msgstr "Bezig met uitpakken…"
+
+#: tritron_launcher/backup.py:199
+#, fuzzy
+#| msgid "Game/App"
+msgid "Game"
+msgstr "Game/Programma"
+
+#: tritron_launcher/backup.py:204 tritron_launcher/backup.py:368 tritron_launcher/launcher.py:9994
+msgid "Prefix"
+msgstr "Profielmap"
+
+#: tritron_launcher/backup.py:209 tritron_launcher/backup.py:393 tritron_launcher/launcher.py:3297
+#: tritron_launcher/launcher.py:3326
+msgid "Size"
+msgstr ""
+
+#: tritron_launcher/backup.py:221 tritron_launcher/backup.py:284 tritron_launcher/backup.py:405
+#: tritron_launcher/backup.py:534
+msgid "Total:"
+msgstr ""
+
+#: tritron_launcher/backup.py:347
+msgid "Game/App"
+msgstr "Game/Programma"
+
+#: tritron_launcher/backup.py:389
+#, fuzzy
+#| msgid "Shortcut"
+msgid "Shortcuts"
+msgstr "Snelkoppeling"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:8105
+msgid "Proton"
+msgstr "Proton"
+
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:9915
+#: tritron_launcher/launcher.py:9951 tritron_launcher/utils.py:2880
+msgid "Path"
+msgstr "Locatie"
+
+#: tritron_launcher/backup.py:640
+msgid "Backup Destination"
+msgstr "Reservekopielocatie"
+
+#: tritron_launcher/backup.py:653
+msgid "Backup destination path"
+msgstr "Reservekopielocatie"
+
+#: tritron_launcher/backup.py:666
+msgid "No backup yet"
+msgstr "Er is nog geen reservekopie gemaakt"
+
+#: tritron_launcher/backup.py:667 tritron_launcher/backup.py:1019
+msgid "Last backup:"
+msgstr ""
+
+#: tritron_launcher/backup.py:671 tritron_launcher/backup.py:937
+msgid "Backup now"
+msgstr "Reservekopie maken"
+
+#: tritron_launcher/backup.py:682
+msgid "Automatic Backup"
+msgstr "Automatische reservekopieën"
+
+#: tritron_launcher/backup.py:688
+msgid "Monday"
+msgstr "Maandag"
+
+#: tritron_launcher/backup.py:689
+msgid "Tuesday"
+msgstr "Dinsdag"
+
+#: tritron_launcher/backup.py:690
+msgid "Wednesday"
+msgstr "Woensdag"
+
+#: tritron_launcher/backup.py:691
+msgid "Thursday"
+msgstr "Donderdag"
+
+#: tritron_launcher/backup.py:692
+msgid "Friday"
+msgstr "Vrijdag"
+
+#: tritron_launcher/backup.py:693
+msgid "Saturday"
+msgstr "Zaterdag"
+
+#: tritron_launcher/backup.py:694
+msgid "Sunday"
+msgstr "Zondag"
+
+#: tritron_launcher/backup.py:779 tritron_launcher/backup.py:1114 tritron_launcher/launcher.py:3375
+#: tritron_launcher/launcher.py:8210 tritron_launcher/launcher.py:8937 tritron_launcher/launcher.py:9068
+#: tritron_launcher/launcher.py:9598 tritron_launcher/launcher.py:9654 tritron_launcher/launcher.py:10076
+#: tritron_launcher/launcher.py:10610 tritron_launcher/proton_manager.py:401
+#: tritron_launcher/proton_manager.py:490 tritron_launcher/shortcut.py:76 tritron_launcher/utils.py:1270
+#: tritron_launcher/utils.py:1281
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: tritron_launcher/backup.py:783 tritron_launcher/backup.py:1118 tritron_launcher/backup.py:1306
+#: tritron_launcher/launcher.py:8214 tritron_launcher/launcher.py:8734 tritron_launcher/launcher.py:8941
+#: tritron_launcher/launcher.py:10080 tritron_launcher/launcher.py:10606 tritron_launcher/shortcut.py:80
+#: tritron_launcher/utils.py:1623
+msgid "Ok"
+msgstr "Oké"
+
+#: tritron_launcher/backup.py:825 tritron_launcher/backup.py:856 tritron_launcher/utils.py:2274
+#, fuzzy
+#| msgid "Disable Hidraw"
+msgid "Disabled"
+msgstr "Hidraw uitschakelen"
+
+#: tritron_launcher/backup.py:826 tritron_launcher/backup.py:858
+msgid "Daily"
+msgstr "Iedere dag"
+
+#: tritron_launcher/backup.py:831 tritron_launcher/backup.py:852
+msgid "Weekly"
+msgstr "Iedere week"
+
+#: tritron_launcher/backup.py:837 tritron_launcher/backup.py:854
+msgid "Monthly"
+msgstr "Iedere maand"
+
+#: tritron_launcher/backup.py:854
+#, fuzzy
+#| msgid "Daily"
+msgid "Day"
+msgstr "Iedere dag"
+
+#: tritron_launcher/backup.py:900
+msgid "Select the backup destination"
+msgstr "Kies de reservekopielocatie"
+
+#: tritron_launcher/backup.py:943
+#, fuzzy
+#| msgid "Extracting..."
+msgid "Cancelling..."
+msgstr "Bezig met uitpakken…"
+
+#: tritron_launcher/backup.py:960
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to save the backup settings?"
+msgstr "Wil je de wijzigingen opslaan?"
+
+#: tritron_launcher/backup.py:962 tritron_launcher/backup.py:1320 tritron_launcher/launcher.py:1532
+#: tritron_launcher/launcher.py:3079 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5387
+#: tritron_launcher/launcher.py:7372 tritron_launcher/launcher.py:8734
+msgid "Yes"
+msgstr "Ja"
+
+#: tritron_launcher/backup.py:963 tritron_launcher/backup.py:1321 tritron_launcher/launcher.py:1533
+#: tritron_launcher/launcher.py:3080 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5388
+#: tritron_launcher/launcher.py:7373 tritron_launcher/launcher.py:8735
+msgid "No"
+msgstr "Nee"
+
+#: tritron_launcher/backup.py:975 tritron_launcher/backup_daemon.py:566
+msgid "Backup failed: not enough disk space ({} needed, {} available)."
+msgstr ""
+
+#: tritron_launcher/backup.py:985 tritron_launcher/backup.py:1027
+#, fuzzy
+#| msgid "Cancel"
+msgid "Cancel backup"
+msgstr "Annuleren"
+
+#: tritron_launcher/backup.py:1104
+#, fuzzy
+#| msgid "Extracting..."
+msgid "Extracting backup..."
+msgstr "Bezig met uitpakken…"
+
+#: tritron_launcher/backup.py:1261
+msgid "Restoring backup..."
+msgstr ""
+
+#: tritron_launcher/backup.py:1303
+#, fuzzy
+#| msgid "Failed to remove prefix"
+msgid "Failed to restore backup:"
+msgstr "De profielmap kan niet worden verwijderd"
+
+#: tritron_launcher/backup.py:1304 tritron_launcher/backup.py:1318 tritron_launcher/launcher.py:8675
+#, fuzzy
+#| msgid "Restore"
+msgid "Restore Backup"
+msgstr "Herstellen"
+
+#: tritron_launcher/backup.py:1317 tritron_launcher/launcher.py:8721
+msgid "Are you sure you want to overwrite the settings?"
+msgstr "Weet je zeker dat je de instellingen wilt overschrijven?"
+
+#: tritron_launcher/backup_daemon.py:158
+#, fuzzy
+#| msgid "Default Prefix Tools"
+msgid "Default Prefix"
+msgstr "Standaard profielhulpmiddelen"
+
+#: tritron_launcher/backup_daemon.py:517
+#, fuzzy
+#| msgid "Backup Destination"
+msgid "Backup started"
+msgstr "Reservekopielocatie"
+
+#: tritron_launcher/backup_daemon.py:529
+#, fuzzy
+#| msgid "Extraction complete"
+msgid "Backup cancelled"
+msgstr "Uitpakken voltooid"
+
+#: tritron_launcher/backup_daemon.py:531
+#, fuzzy
+#| msgid "Extraction complete"
+msgid "Backup completed"
+msgstr "Uitpakken voltooid"
+
+#: tritron_launcher/backup_daemon.py:589 tritron_launcher/backup_daemon.py:784
+#, fuzzy
+#| msgid "Extraction complete"
+msgid "Backup failed."
+msgstr "Uitpakken voltooid"
+
+#: tritron_launcher/keyboard.py:34
+msgid "Virtual Keyboard"
+msgstr ""
+
+#: tritron_launcher/launcher.py:1511 tritron_launcher/launcher.py:1750 tritron_launcher/launcher.py:2124
+#: tritron_launcher/launcher.py:2145 tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3062 tritron_launcher/launcher.py:3125
+msgid "All"
+msgstr "Alles"
+
+#: tritron_launcher/launcher.py:1513 tritron_launcher/launcher.py:1752 tritron_launcher/launcher.py:2138
+#: tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+msgid "Uncategorized"
+msgstr "Ongecategoriseerd"
+
+#: tritron_launcher/launcher.py:1530
+#, fuzzy
+#| msgid "Are you sure you want to delete %s?"
+msgid "Are you sure you want to quit?"
+msgstr "Weet je zeker dat je ‘%s’ wilt verwijderen?"
+
+#: tritron_launcher/launcher.py:1539
+msgid "An installation is in progress."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1542
+msgid "A backup is in progress."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1721
+msgid "Kill all running games"
+msgstr "Alle games gedwongen afsluiten"
+
+#: tritron_launcher/launcher.py:1727
+msgid "Filter..."
+msgstr ""
+
+#: tritron_launcher/launcher.py:1737
+msgid "Alphabetical"
+msgstr "Alfabetische volgorde"
+
+#: tritron_launcher/launcher.py:1738 tritron_launcher/launcher.py:4477
+msgid "Playtime"
+msgstr "Speelduur"
+
+#: tritron_launcher/launcher.py:1739 tritron_launcher/launcher.py:5337
+msgid "Last played"
+msgstr "Laatst gespeeld"
+
+#: tritron_launcher/launcher.py:1740 tritron_launcher/launcher.py:3255
+msgid "Custom"
+msgstr "Aangepast"
+
+#: tritron_launcher/launcher.py:2139 tritron_launcher/launcher.py:2140 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:3061 tritron_launcher/launcher.py:4133 tritron_launcher/launcher.py:4144
+#: tritron_launcher/launcher.py:5459
+msgid "None"
+msgstr "Geen"
+
+#: tritron_launcher/launcher.py:2986
+#, fuzzy
+#| msgid "Manage Categories"
+msgid "Manage categories"
+msgstr "Categorieën beheren"
+
+#: tritron_launcher/launcher.py:3020
+msgid "Manage Categories"
+msgstr "Categorieën beheren"
+
+#: tritron_launcher/launcher.py:3076 tritron_launcher/launcher.py:3947
+#, fuzzy
+#| msgid "Are you sure you want to delete %s?"
+msgid "Are you sure you want to delete?"
+msgstr "Weet je zeker dat je ‘%s’ wilt verwijderen?"
+
+#: tritron_launcher/launcher.py:3077 tritron_launcher/launcher.py:4184
+msgid "Delete"
+msgstr "Verwĳderen"
+
+#: tritron_launcher/launcher.py:3252 tritron_launcher/launcher.py:3265 tritron_launcher/launcher.py:3272
+#: tritron_launcher/launcher.py:8062 tritron_launcher/launcher.py:8123 tritron_launcher/launcher.py:10013
+#: tritron_launcher/shortcut.py:51 tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2270
+#: tritron_launcher/utils.py:3054
+msgid "Default"
+msgstr "Standaard"
+
+#: tritron_launcher/launcher.py:3253
+msgid "Accent color"
+msgstr "Accentkleur"
+
+#: tritron_launcher/launcher.py:3254
+msgid "Dominant color"
+msgstr "Dominante kleur"
+
+#: tritron_launcher/launcher.py:3257
+#, fuzzy
+#| msgid "Background"
+msgid "Background color"
+msgstr "Achtergrond"
+
+#: tritron_launcher/launcher.py:3266
+msgid "Light"
+msgstr "Licht thema"
+
+#: tritron_launcher/launcher.py:3267
+msgid "Dark"
+msgstr "Donker thema"
+
+#: tritron_launcher/launcher.py:3269
+msgid "Color Scheme"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3272
+msgid "Accent Color"
+msgstr "Accentkleur"
+
+#: tritron_launcher/launcher.py:3273 tritron_launcher/launcher.py:3274
+#, fuzzy
+#| msgid "Background"
+msgid "Background"
+msgstr "Achtergrond"
+
+#: tritron_launcher/launcher.py:3274
+#, fuzzy
+#| msgid "Accent Color"
+msgid "Widgets"
+msgstr "Accentkleur"
+
+#: tritron_launcher/launcher.py:3274
+msgid "Text/Icon"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3275 tritron_launcher/launcher.py:3340
+msgid "Overview"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3276 tritron_launcher/launcher.py:8930 tritron_launcher/launcher.py:9871
+#: tritron_launcher/launcher.py:9897 tritron_launcher/launcher.py:9929 tritron_launcher/shortcut.py:41
+msgid "Title"
+msgstr "Titel"
+
+#: tritron_launcher/launcher.py:3277
+msgid "Title outline"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3278
+msgid "Details text"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3279
+#, fuzzy
+#| msgid "Background"
+msgid "Details background"
+msgstr "Achtergrond"
+
+#: tritron_launcher/launcher.py:3280
+msgid "Details border"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3292
+msgid "Above"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3293
+msgid "Below"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3296 tritron_launcher/launcher.py:3324
+msgid "Position"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3302
+msgid "Top"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3302
+msgid "Middle"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3302
+msgid "Bottom"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3304
+msgid "Sets how games are positioned on the screen"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3306
+#, fuzzy
+#| msgid "Alphabetical"
+msgid "Vertical"
+msgstr "Alfabetische volgorde"
+
+#: tritron_launcher/launcher.py:3307
+msgid "Horizontal"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3308
+msgid "Sets how games are scrolled through"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3310
+msgid "Carousel"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3311
+msgid "Shelf"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3325
+msgid "Orientation"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3327
+msgid "Style"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3331
+msgid "Layout"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3337
+msgid "Labels"
+msgstr "Labels"
+
+#: tritron_launcher/launcher.py:3337
+msgid "Displays the game title below the cover"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3338
+msgid "Platform icons"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3338
+msgid "Displays the platform icon on each game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3339
+msgid "Banner"
+msgstr "Banier"
+
+#: tritron_launcher/launcher.py:3339 tritron_launcher/launcher.py:3668
+msgid "Displays a banner for the currently selected game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3340
+msgid ""
+"Displays a panel with the game title, categories, playtime, and last played "
+"date"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3341
+msgid "Hidden games"
+msgstr "Verborgen games"
+
+#: tritron_launcher/launcher.py:3341
+#, fuzzy
+#| msgid "Hidden games"
+msgid "Displays hidden games"
+msgstr "Verborgen games"
+
+#: tritron_launcher/launcher.py:3341
+msgid "Ctrl+H toggles hidden games"
+msgstr "Druk op Ctrl+H om games te tonen/verbergen"
+
+#: tritron_launcher/launcher.py:3342
+msgid "Auto-hide"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3342
+msgid "Automatically hides widgets"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3343
+msgid "Filter"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3343
+#, fuzzy
+#| msgid "Kill all running games"
+msgid "Displays a button to filter games"
+msgstr "Alle games gedwongen afsluiten"
+
+#: tritron_launcher/launcher.py:3343
+msgid "Ctrl+F opens the filter"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3344 tritron_launcher/launcher.py:5321
+#, fuzzy
+#| msgid "Category"
+msgid "Categories"
+msgstr "Categorie"
+
+#: tritron_launcher/launcher.py:3344
+msgid "Displays a button to manage game categories"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3345
+#, fuzzy
+#| msgid "Blocks"
+msgid "Clock"
+msgstr "Blokken"
+
+#: tritron_launcher/launcher.py:3345
+msgid "Displays a clock"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3346
+msgid "Sort"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3346
+msgid "Displays a button to change the game sorting order"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3347
+msgid "Kill"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3347
+#, fuzzy
+#| msgid "Kill all running games"
+msgid "Displays a button to kill all running games"
+msgstr "Alle games gedwongen afsluiten"
+
+#: tritron_launcher/launcher.py:3353
+msgid "Display"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3378
+msgid "Done"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3390
+#, fuzzy
+#| msgid "Restore"
+msgid "Restore Defaults"
+msgstr "Herstellen"
+
+#: tritron_launcher/launcher.py:3531
+msgid "Opacity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3669
+#, fuzzy
+msgid "Covers or Showcase mode with SteamGridDB"
+msgstr "Steam"
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Rows"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3678
+msgid "Maximum Columns"
+msgstr ""
+
+#: tritron_launcher/launcher.py:3832
+msgid "Shut down"
+msgstr "Afsluiten"
+
+#: tritron_launcher/launcher.py:3833
+msgid "Reboot"
+msgstr "Herstarten"
+
+#: tritron_launcher/launcher.py:3834
+#, fuzzy
+#| msgid "Open Tritron Launcher"
+msgid "Close Tritron Launcher"
+msgstr "Tritron Launcher openen"
+
+#: tritron_launcher/launcher.py:3949
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Uninstall the game"
+msgstr "%s is niet geïnstalleerd!"
+
+#: tritron_launcher/launcher.py:3954
+#, fuzzy
+#| msgid "Also remove the prefix:"
+msgid "Delete the prefix:"
+msgstr "Profielmap eveneens verwijderen:"
+
+#: tritron_launcher/launcher.py:3961
+#, python-format
+msgid "WARNING: This prefix is used by %d other games."
+msgstr "WAARSCHUWING: dit profiel wordt door %d andere games gebruikt."
+
+#: tritron_launcher/launcher.py:3963
+msgid "WARNING: This prefix is used by 1 other game."
+msgstr "WAARSCHUWING: dit profiel wordt door 1 andere game gebruikt."
+
+#: tritron_launcher/launcher.py:4080
+#, fuzzy
+#| msgid "Playtime"
+msgid "Playtime: {}"
+msgstr "Speelduur"
+
+#: tritron_launcher/launcher.py:4088
+#, fuzzy
+#| msgid "Playtime"
+msgid "Playing for: {}"
+msgstr "Speelduur"
+
+#: tritron_launcher/launcher.py:4093
+#, fuzzy
+#| msgid "Last played"
+msgid "Last played: {}"
+msgstr "Laatst gespeeld"
+
+#: tritron_launcher/launcher.py:4094 tritron_launcher/launcher.py:5338
+#, fuzzy
+#| msgid "Last played"
+msgid "Never played"
+msgstr "Laatst gespeeld"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Remove from hidden"
+msgstr "Verwijderen uit verborgen games"
+
+#: tritron_launcher/launcher.py:4122
+msgid "Hide"
+msgstr "Verbergen"
+
+#: tritron_launcher/launcher.py:4125 tritron_launcher/utils.py:3880
+msgid "Stop"
+msgstr "Stoppen"
+
+#: tritron_launcher/launcher.py:4127
+msgid "Play with logs"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4129
+msgid "Play"
+msgstr "Spelen"
+
+#: tritron_launcher/launcher.py:4183
+msgid "Edit"
+msgstr "Bewerken"
+
+#: tritron_launcher/launcher.py:4187
+msgid "Repair"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4188 tritron_launcher/launcher.py:5385
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Uninstall"
+msgstr "%s is niet geïnstalleerd!"
+
+#: tritron_launcher/launcher.py:4191
+msgid "Duplicate"
+msgstr "Klonen"
+
+#: tritron_launcher/launcher.py:4194 tritron_launcher/launcher.py:5321
+msgid "Category"
+msgstr "Categorie"
+
+#: tritron_launcher/launcher.py:4196
+msgid "Open game location"
+msgstr "Gamelocatie openen"
+
+#: tritron_launcher/launcher.py:4199
+msgid "Open prefix location"
+msgstr "Profielmap openen"
+
+#: tritron_launcher/launcher.py:4202
+msgid "Show logs"
+msgstr "Logboek tonen"
+
+#: tritron_launcher/launcher.py:4209
+msgid "Run file in the prefix"
+msgstr "Voer een bestand in de profielmap uit"
+
+#: tritron_launcher/launcher.py:4223
+msgid "Clear recent"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4226 tritron_launcher/launcher.py:4274
+msgid "Recent"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4344
+#, fuzzy
+#| msgid "hour"
+msgid "{} hour"
+msgstr "uur"
+
+#: tritron_launcher/launcher.py:4344
+#, fuzzy
+#| msgid "hours"
+msgid "{} hours"
+msgstr "uur"
+
+#: tritron_launcher/launcher.py:4347
+#, fuzzy
+#| msgid "minute"
+msgid "{} minute"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4347
+#, fuzzy
+#| msgid "minutes"
+msgid "{} minutes"
+msgstr "minuten"
+
+#: tritron_launcher/launcher.py:4354 tritron_launcher/launcher.py:4371
+msgid "Less than a minute"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4403
+msgid "Just now"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4408
+#, fuzzy
+#| msgid "minute"
+msgid "A minute ago"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4409
+#, fuzzy
+#| msgid "minute"
+msgid "{} minutes ago"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4414
+msgid "An hour ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4415
+msgid "{} hours ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4420
+msgid "Yesterday"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4421
+msgid "{} days ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4426
+#, fuzzy
+#| msgid "minute"
+msgid "A week ago"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4427
+msgid "{} weeks ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:4432
+#, fuzzy
+#| msgid "minute"
+msgid "A month ago"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4433
+#, fuzzy
+#| msgid "minute"
+msgid "{} months ago"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4437
+#, fuzzy
+#| msgid "minute"
+msgid "A year ago"
+msgstr "minuut"
+
+#: tritron_launcher/launcher.py:4438
+msgid "{} years ago"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5326
+#, fuzzy
+#| msgid "Playtime"
+msgid "Playing for"
+msgstr "Speelduur"
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5336
+msgid "%B %-d, %Y"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5384
+#, fuzzy, python-format
+#| msgid "Installing %s..."
+msgid "Uninstall %s?"
+msgstr "Bezig met installeren van ‘%s’…"
+
+#: tritron_launcher/launcher.py:5396
+#, python-format
+msgid "Failed to uninstall %s"
+msgstr ""
+
+#: tritron_launcher/launcher.py:5555
+msgid "Select a file to run in the prefix"
+msgstr "Kies een bestand om in de profielmap uit te voeren"
+
+#: tritron_launcher/launcher.py:5598
+#, python-format
+msgid "%s Logs"
+msgstr "%s-logboek"
+
+#: tritron_launcher/launcher.py:5635 tritron_launcher/utils.py:1617
+msgid "Copy to clipboard"
+msgstr "Kopiëren naar klembord"
+
+#: tritron_launcher/launcher.py:5639
+msgid "Open file location"
+msgstr "Bestandslocatie openen"
+
+#: tritron_launcher/launcher.py:5689 tritron_launcher/launcher.py:7183
+#, python-format
+msgid "%s already exists"
+msgstr "“%s” bestaat al"
+
+#: tritron_launcher/launcher.py:5828 tritron_launcher/launcher.py:7026
+#, python-format
+msgid "%s is running"
+msgstr "‘%s’ is actief"
+
+#: tritron_launcher/launcher.py:6320 tritron_launcher/launcher.py:8732
+msgid "Settings"
+msgstr "Instellingen"
+
+#: tritron_launcher/launcher.py:6709
+#, fuzzy
+#| msgid "GameMode not found"
+msgid "Steam games can't run"
+msgstr "GameMode is niet aangetroffen"
+
+#: tritron_launcher/launcher.py:6710
+msgid "To run Steam games, Tritron Launcher needs access to the host system."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6710 tritron_launcher/utils.py:1754
+msgid "Run the command below in a terminal, then restart Tritron Launcher."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6958
+#, python-format
+msgid "Edit %s"
+msgstr "%s bewerken"
+
+#: tritron_launcher/launcher.py:7083
+msgid "Failed to remove prefix"
+msgstr "De profielmap kan niet worden verwijderd"
+
+#: tritron_launcher/launcher.py:7324
+msgid "No internet connection"
+msgstr "Er is geen internetverbinding"
+
+#: tritron_launcher/launcher.py:7358
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to discard these prefixes?"
+msgstr "Wil je de wijzigingen opslaan?"
+
+#: tritron_launcher/launcher.py:7359
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to discard this prefix?"
+msgstr "Wil je de wijzigingen opslaan?"
+
+#: tritron_launcher/launcher.py:7420 tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1330
+#, fuzzy
+#| msgid "Downloading {tag}..."
+msgid "Downloading {}..."
+msgstr "Bezig met downloaden van {tag}…"
+
+#: tritron_launcher/launcher.py:7479
+#, python-format
+msgid "%s was not installed!"
+msgstr "%s is niet geïnstalleerd!"
+
+#: tritron_launcher/launcher.py:7526
+msgid "Download complete"
+msgstr "Downloaden voltooid"
+
+#: tritron_launcher/launcher.py:7533
+#, python-format
+msgid "Error during download: %s"
+msgstr "Er is een fout opgetreden tijdens het downloaden: %s"
+
+#: tritron_launcher/launcher.py:7538
+#, python-format
+msgid "Installing %s..."
+msgstr "Bezig met installeren van ‘%s’…"
+
+#: tritron_launcher/launcher.py:7540 tritron_launcher/launcher.py:7543 tritron_launcher/launcher.py:7546
+#: tritron_launcher/launcher.py:7550
+msgid "Please close the login window and wait."
+msgstr "Sluit het inlogvenster en wacht."
+
+#: tritron_launcher/launcher.py:7549
+msgid "Please don't change the installation path."
+msgstr "Let op: wijzig de installatielocatie niet."
+
+#: tritron_launcher/launcher.py:7556
+msgid "Please close Wargaming to finish the installation."
+msgstr "Sluit Wargaming af om de installatie af te ronden."
+
+#: tritron_launcher/launcher.py:8043
+msgid "Language"
+msgstr "Taal"
+
+#: tritron_launcher/launcher.py:8047
+#, fuzzy
+msgid "Interface Mode"
+msgstr "Venstermodus"
+
+#: tritron_launcher/launcher.py:8051
+msgid "List"
+msgstr "Lijst"
+
+#: tritron_launcher/launcher.py:8052
+msgid "Grid"
+msgstr "Rooster"
+
+#: tritron_launcher/launcher.py:8053
+msgid "Covers"
+msgstr "Hoezen"
+
+#: tritron_launcher/launcher.py:8054
+#, fuzzy
+#| msgid "Show labels"
+msgid "Showcase"
+msgstr "Labels tonen"
+
+#: tritron_launcher/launcher.py:8056
+#, fuzzy
+#| msgid "Custom"
+msgid "Customize"
+msgstr "Aangepast"
+
+#: tritron_launcher/launcher.py:8059
+msgid "Theme"
+msgstr "Thema"
+
+#: tritron_launcher/launcher.py:8063
+msgid "System Theme"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8067
+msgid "Startup Window Size"
+msgstr "Vensterafmetingen na opstarten"
+
+#: tritron_launcher/launcher.py:8071
+msgid "Default size"
+msgstr "Standaardafmetingen"
+
+#: tritron_launcher/launcher.py:8072
+msgid "Remember size"
+msgstr "Afmetingen onthouden"
+
+#: tritron_launcher/launcher.py:8073
+msgid "Maximized"
+msgstr "Gemaximaliseerd"
+
+#: tritron_launcher/launcher.py:8074
+msgid "Fullscreen"
+msgstr "Schermvullend"
+
+#: tritron_launcher/launcher.py:8075 tritron_launcher/launcher.py:8488
+msgid "Alt+Enter toggles fullscreen"
+msgstr "Alt+Enter: schermvullende weergave aan/uit"
+
+#: tritron_launcher/launcher.py:8077
+#, fuzzy
+msgid "SteamGridDB"
+msgstr "Steam"
+
+#: tritron_launcher/launcher.py:8078
+msgid "Automatically fetches game icons, covers, and banners from SteamGridDB"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8082
+msgid "API Key"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8089
+#, fuzzy
+#| msgid "Default Prefixes Location"
+msgid "Prefixes Location"
+msgstr "Standaard profielmap"
+
+#: tritron_launcher/launcher.py:8093
+msgid "The location where prefixes are created"
+msgstr "De locatie waarin profielen worden aangemaakt"
+
+#: tritron_launcher/launcher.py:8102 tritron_launcher/launcher.py:10093
+msgid "Tools"
+msgstr "Hulpmiddelen"
+
+#: tritron_launcher/launcher.py:8109
+msgid "Runtime"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8114 tritron_launcher/launcher.py:8561
+msgid "Proton Manager"
+msgstr "Proton-beheer"
+
+#: tritron_launcher/launcher.py:8117
+msgid "Miscellaneous"
+msgstr "Overig"
+
+#: tritron_launcher/launcher.py:8120 tritron_launcher/launcher.py:10010 tritron_launcher/shortcut.py:48
+msgid "GPU"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8129
+#, fuzzy
+#| msgid "Auto-close on launch"
+msgid "Auto-close"
+msgstr "Automatisch sluiten na opstarten"
+
+#: tritron_launcher/launcher.py:8130
+msgid "Automatically closes the application when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8132
+msgid "Autostart"
+msgstr "Automatisch opstarten"
+
+#: tritron_launcher/launcher.py:8133
+msgid "Automatically starts the application with the system"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8135
+msgid "System tray icon"
+msgstr "Systeemvakpictogram"
+
+#: tritron_launcher/launcher.py:8136
+msgid "Displays the application icon in the system tray"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8139
+msgid "Minimized startup"
+msgstr "Geminimaliseerd opstarten"
+
+#: tritron_launcher/launcher.py:8140
+#, fuzzy
+#| msgid "Start minimized to tray"
+msgid "Starts the application minimized to the system tray"
+msgstr "Geminimaliseerd is systeemvak starten"
+
+#: tritron_launcher/launcher.py:8143
+msgid "Monochrome icon"
+msgstr "Monochroom pictogram"
+
+#: tritron_launcher/launcher.py:8144
+msgid "Displays a monochrome application icon in the system tray"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8147
+msgid "Splash window"
+msgstr "Opstartvenster"
+
+#: tritron_launcher/launcher.py:8148
+msgid ""
+"Displays a splash window with information about Proton, Steam Linux Runtime, "
+"and other required components when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8151
+msgid "Automatic updates"
+msgstr "Automatische updates"
+
+#: tritron_launcher/launcher.py:8152
+msgid ""
+"Checks for and updates Proton, Steam Linux Runtime, and other required "
+"components when launching a game"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8155 tritron_launcher/launcher.py:9464
+msgid "What's new"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8156
+msgid "Displays the release notes when the application starts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8159
+#, fuzzy
+#| msgid "Automatic updates"
+msgid "AppImage update"
+msgstr "Automatische updates"
+
+#: tritron_launcher/launcher.py:8160
+msgid "Checks for a new version of the AppImage when the application starts"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8164
+#, fuzzy
+#| msgid "Steam Shortcut"
+msgid "Auto-create shortcuts"
+msgstr "Steam-snelkoppeling"
+
+#: tritron_launcher/launcher.py:8166
+msgid ""
+"Automatically creates shortcuts when installing something through the file "
+"manager"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8169
+#, fuzzy
+#| msgid "Title"
+msgid "Title Bar"
+msgstr "Titel"
+
+#: tritron_launcher/launcher.py:8172 tritron_launcher/utils.py:2233
+msgid "System"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8174
+#, fuzzy
+#| msgid "Hidden games"
+msgid "Hidden"
+msgstr "Verborgen games"
+
+#: tritron_launcher/launcher.py:8176
+msgid "System: title bar drawn by the window manager"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8176
+msgid "GTK: default GTK header bar"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8176
+msgid ""
+"Hidden: hides the title bar of the main window, keeping only the window "
+"buttons"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8178
+msgid "Gamepad navigation"
+msgstr "Gamepadnavigatie"
+
+#: tritron_launcher/launcher.py:8179
+msgid "Allows navigation through the application using a gamepad"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8181 tritron_launcher/launcher.py:10032 tritron_launcher/shortcut.py:71
+#, fuzzy
+#| msgid "Wayland driver (experimental)"
+msgid "Wayland driver"
+msgstr "Wayland-stuurprogramma (experimenteel)"
+
+#: tritron_launcher/launcher.py:8182 tritron_launcher/launcher.py:10033 tritron_launcher/shortcut.py:72
+msgid "Runs games using the Wine Wayland driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8185 tritron_launcher/launcher.py:10035 tritron_launcher/shortcut.py:74
+msgid "Runs 32-bit games using the 64-bit driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8195 tritron_launcher/launcher.py:10022
+msgid "Cloud Sync"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8196 tritron_launcher/launcher.py:10023
+msgid ""
+"Syncs the saves and playtime of Steam, GOG and Epic Games with the cloud"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8199 tritron_launcher/launcher.py:10027 tritron_launcher/shortcut.py:66
+msgid "May fix gamepad issues with some games"
+msgstr "Dit kan gamepadproblemen in sommige games oplossen"
+
+#: tritron_launcher/launcher.py:8200 tritron_launcher/launcher.py:10028 tritron_launcher/shortcut.py:67
+msgid "No Sleep"
+msgstr "Slaapstand onderdrukken"
+
+#: tritron_launcher/launcher.py:8201 tritron_launcher/launcher.py:10029 tritron_launcher/shortcut.py:68
+msgid "Prevents the system from suspending while gaming"
+msgstr "Voorkom dat het systeem tijdens het gamen in de slaapstand gaat"
+
+#: tritron_launcher/launcher.py:8203 tritron_launcher/launcher.py:10031 tritron_launcher/shortcut.py:70
+msgid "Shows the running game as your Discord activity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8205
+msgid "Support the Project"
+msgstr "Project ondersteunen"
+
+#: tritron_launcher/launcher.py:8223
+msgid "Global Environment Variables"
+msgstr "Omgevingsvariabelen"
+
+#: tritron_launcher/launcher.py:8259
+msgid "Version"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8302
+msgid "Default Prefix Tools"
+msgstr "Standaard profielhulpmiddelen"
+
+#: tritron_launcher/launcher.py:8332
+msgid "A lightweight and minimalist game launcher"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8341
+msgid "Report a Bug"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8354 tritron_launcher/launcher.py:10092 tritron_launcher/launcher.py:10239
+#: tritron_launcher/shortcut.py:151
+msgid "General"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8355
+#, fuzzy
+#| msgid "Default"
+msgid "Defaults"
+msgstr "Standaard"
+
+#: tritron_launcher/launcher.py:8356
+#, fuzzy
+msgid "Interface"
+msgstr "Venstermodus"
+
+#: tritron_launcher/launcher.py:8357
+msgid "About"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8365
+msgid "Backup"
+msgstr "Reservekopie maken"
+
+#: tritron_launcher/launcher.py:8365
+msgid "Restore"
+msgstr "Herstellen"
+
+#: tritron_launcher/launcher.py:8439
+#, python-format
+msgid "Clear Logs (%s)"
+msgstr "Logboeken wissen (%s)"
+
+#: tritron_launcher/launcher.py:8442
+msgid "Clear Logs"
+msgstr "Logboeken wissen"
+
+#: tritron_launcher/launcher.py:8488
+#, fuzzy
+msgid "Grid, Covers or Showcase mode"
+msgstr "Steam"
+
+#: tritron_launcher/launcher.py:8606
+msgid "Do you want to save the changes?"
+msgstr "Wil je de wijzigingen opslaan?"
+
+#: tritron_launcher/launcher.py:8636
+msgid "Backup Settings"
+msgstr "Reservekopie-instellingen"
+
+#: tritron_launcher/launcher.py:8643
+msgid "Select a backup file to restore"
+msgstr "Kies een reservekopiebestand"
+
+#: tritron_launcher/launcher.py:8649
+msgid "Tritron Launcher Backup files"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8664 tritron_launcher/launcher.py:8698
+msgid "This is not a valid Tritron Launcher backup file."
+msgstr "Het gekozen bestand is geen geldig Tritron Launcher-reservekopiebestand."
+
+#: tritron_launcher/launcher.py:8742 tritron_launcher/launcher.py:11649
+msgid "Select a prefix location"
+msgstr "Kies een profielmap"
+
+#: tritron_launcher/launcher.py:8928
+#, python-format
+msgid "Duplicate %s"
+msgstr "‘%s’ klonen"
+
+#: tritron_launcher/launcher.py:8989
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to Steam"
+msgstr "Bezig met downloaden van Epic Games…"
+
+#: tritron_launcher/launcher.py:9014
+msgid "Username"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9014
+msgid "Password"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9070 tritron_launcher/launcher.py:9893 tritron_launcher/launcher.py:11130
+msgid "Sign in"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9084 tritron_launcher/launcher.py:9892 tritron_launcher/launcher.py:11127
+#: tritron_launcher/launcher.py:11139
+#, fuzzy
+#| msgid "Downloading..."
+msgid "Loading..."
+msgstr "Bezig met downloaden…"
+
+#: tritron_launcher/launcher.py:9090
+#, fuzzy
+#| msgid "Downloading Battle.net..."
+msgid "Failed to download Aurelia"
+msgstr "Bezig met downloaden van Battle.net…"
+
+#: tritron_launcher/launcher.py:9142 tritron_launcher/launcher.py:9221
+msgid "Approve this sign-in in your Steam Mobile app."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9157
+msgid "QR sign-in is unavailable"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9183 tritron_launcher/launcher.py:9194 tritron_launcher/launcher.py:9378
+msgid "Signing in..."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9224
+msgid "Steam Guard code sent to your email"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9226
+msgid "Steam Guard code from your Steam Mobile app"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9236
+msgid "Approve this sign-in in your Steam Mobile app, then sign in again."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9256 tritron_launcher/utils.py:2307 tritron_launcher/utils.py:2371
+#: tritron_launcher/utils.py:2378 tritron_launcher/utils.py:2470
+msgid "Sign-in failed"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9277
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to Epic Games"
+msgstr "Bezig met downloaden van Epic Games…"
+
+#: tritron_launcher/launcher.py:9403
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to GOG"
+msgstr "Bezig met downloaden van Epic Games…"
+
+#: tritron_launcher/launcher.py:9422
+#, fuzzy
+#| msgid "Downloading Epic Games..."
+msgid "Sign in to Battle.net"
+msgstr "Bezig met downloaden van Epic Games…"
+
+#: tritron_launcher/launcher.py:9478
+msgid "Don't show this next time"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9592
+msgid "Blizzard does not allow third-party apps to connect to Battle.net."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9593
+msgid ""
+"Use it at your own risk: your account could be suspended or banned.\n"
+"If you prefer a safe option, install the official Battle.net client."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9596 tritron_launcher/utils.py:1561
+msgid "Warning"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9597 tritron_launcher/utils.py:3992
+msgid "Continue"
+msgstr "Doorgaan"
+
+#: tritron_launcher/launcher.py:9600
+#, fuzzy
+#| msgid "Downloading Battle.net..."
+msgid "Install Battle.net"
+msgstr "Bezig met downloaden van Battle.net…"
+
+#: tritron_launcher/launcher.py:9611
+#, python-brace-format
+msgid "Tritron Launcher {0} is available."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9612
+#, fuzzy
+#| msgid "Do you want to save the changes?"
+msgid "Do you want to install it?"
+msgstr "Wil je de wijzigingen opslaan?"
+
+#: tritron_launcher/launcher.py:9614
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Install"
+msgstr "Bezig met installeren van ‘%s’…"
+
+#: tritron_launcher/launcher.py:9615
+msgid "Later"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9617 tritron_launcher/launcher.py:9623
+msgid "Update"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9649
+#, fuzzy, python-brace-format
+#| msgid "Downloading {tag}..."
+msgid "Downloading Tritron Launcher {0}..."
+msgstr "Bezig met downloaden van {tag}…"
+
+#: tritron_launcher/launcher.py:9680
+msgid "Failed to install the update."
+msgstr ""
+
+#: tritron_launcher/launcher.py:9745
+msgid "New"
+msgstr "Nieuw"
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Pre-launch"
+msgstr "Vooraf opstarten"
+
+#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+msgid "Command or script to run before the game"
+msgstr "Een opdracht of script dat voorafgaand aan de game moet worden gestart"
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Post-launch"
+msgstr "Nadien opstarten"
+
+#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+msgid "Command or script to run after the game"
+msgstr ""
+"Een opdracht of script dat na het sluiten van de game moet worden gestart"
+
+#: tritron_launcher/launcher.py:9851
+msgid "Steam User"
+msgstr "Steam-gebruiker"
+
+#: tritron_launcher/launcher.py:9868 tritron_launcher/launcher.py:10413 tritron_launcher/launcher.py:10415
+msgid "No Steam users found"
+msgstr "Er zijn geen Steam-gebruikers"
+
+#: tritron_launcher/launcher.py:9884
+msgid "User"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9910
+msgid "Account"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9955
+msgid "Path to the game executable"
+msgstr "De locatie van het uitvoerbare gamebestand"
+
+#: tritron_launcher/launcher.py:9972
+#, fuzzy
+#| msgid "Select the game executable"
+msgid "Select an executable"
+msgstr "Kies het uitvoerbare bestand van de game"
+
+#: tritron_launcher/launcher.py:9973
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Run an installer"
+msgstr "%s is niet geïnstalleerd!"
+
+#: tritron_launcher/launcher.py:9990
+#, fuzzy
+#| msgid "Default Proton"
+msgid "Specific Runtime"
+msgstr "Standaardproton"
+
+#: tritron_launcher/launcher.py:9998
+msgid "Path to the prefix"
+msgstr "Locatie van bestand"
+
+#: tritron_launcher/launcher.py:10006
+#, fuzzy
+#| msgid "Default Proton"
+msgid "Specific Proton"
+msgstr "Standaardproton"
+
+#: tritron_launcher/launcher.py:10017 tritron_launcher/shortcut.py:55
+msgid "Game Arguments"
+msgstr "Gameopties"
+
+#: tritron_launcher/launcher.py:10045
+msgid "Shortcut"
+msgstr "Snelkoppeling"
+
+#: tritron_launcher/launcher.py:10050
+msgid "Desktop"
+msgstr "Bureaublad"
+
+#: tritron_launcher/launcher.py:10051
+msgid "App Menu"
+msgstr "Programmastarter"
+
+#: tritron_launcher/launcher.py:10052
+msgid "Steam"
+msgstr "Steam"
+
+#: tritron_launcher/launcher.py:10094 tritron_launcher/shortcut.py:152 tritron_launcher/utils.py:2710
+msgid "Launch Arguments"
+msgstr "Opstartopties"
+
+#: tritron_launcher/launcher.py:10095 tritron_launcher/shortcut.py:153
+msgid "Additional Application"
+msgstr "Aanvullend programma"
+
+#: tritron_launcher/launcher.py:10219
+msgid "Refresh"
+msgstr "Herladen"
+
+#: tritron_launcher/launcher.py:10222
+msgid "Load from file"
+msgstr "Laden uit bestand"
+
+#: tritron_launcher/launcher.py:10225
+msgid "Load from URL"
+msgstr "Laden van url"
+
+#: tritron_launcher/launcher.py:10228 tritron_launcher/proton_manager.py:334
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:426 tritron_launcher/proton_manager.py:453
+#: tritron_launcher/proton_manager.py:521
+msgid "Remove"
+msgstr "Verwijderen"
+
+#: tritron_launcher/launcher.py:10409
+#, fuzzy
+#| msgid "GameMode not found"
+msgid "Steam not found"
+msgstr "GameMode is niet aangetroffen"
+
+#: tritron_launcher/launcher.py:10410
+msgid "To add Steam shortcuts, Tritron Launcher needs access to Steam."
+msgstr ""
+
+#: tritron_launcher/launcher.py:10410
+msgid "Run the commands below in a terminal, then restart Tritron Launcher."
+msgstr ""
+
+#: tritron_launcher/launcher.py:10419 tritron_launcher/shortcut.py:169
+msgid "Vulkan Layer not found"
+msgstr "Vulkan is niet aangetroffen"
+
+#: tritron_launcher/launcher.py:10570
+msgid "Select an image for the cover"
+msgstr "Kies een hoesbestand"
+
+#: tritron_launcher/launcher.py:10571
+msgid "Select an image for the banner"
+msgstr "Kies een banierbestand"
+
+#: tritron_launcher/launcher.py:10572
+msgid "Select an image for the icon"
+msgstr "Kies een pictogrambestand"
+
+#: tritron_launcher/launcher.py:10602
+msgid "Enter the image URL"
+msgstr "Voer de afbeeldingsurl in"
+
+#: tritron_launcher/launcher.py:11129
+msgid "Not logged in"
+msgstr ""
+
+#: tritron_launcher/launcher.py:11130
+#, fuzzy
+#| msgid "Steam User"
+msgid "Switch User"
+msgstr "Steam-gebruiker"
+
+#: tritron_launcher/launcher.py:11333
+#, fuzzy
+#| msgid "Select a prefix location"
+msgid "Select an install location"
+msgstr "Kies een profielmap"
+
+#: tritron_launcher/launcher.py:11349
+#, fuzzy
+#| msgid "Steam Game"
+msgid "Add a game"
+msgstr "Steam-game"
+
+#: tritron_launcher/launcher.py:11356
+msgid "Install a launcher"
+msgstr ""
+
+#: tritron_launcher/launcher.py:11364
+#, fuzzy
+#| msgid "WOW64 (experimental)"
+msgid "Experimental"
+msgstr "WOW64 (experimenteel)"
+
+#: tritron_launcher/launcher.py:11418
+#, fuzzy
+#| msgid "Select the game executable"
+msgid "Select the game installer"
+msgstr "Kies het uitvoerbare bestand van de game"
+
+#: tritron_launcher/launcher.py:11626
+msgid "Select the game executable"
+msgstr "Kies het uitvoerbare bestand van de game"
+
+#: tritron_launcher/proton_manager.py:161
+msgid "Retry"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:203
+#, python-format
+msgid "GitHub rate limit reached until %s"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:205
+msgid "GitHub rate limit reached"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:207
+msgid "Set the GITHUB_TOKEN environment variable to raise the limit"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:209
+msgid "Could not reach the server"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:235
+msgid "Could not load releases"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
+#: tritron_launcher/proton_manager.py:393 tritron_launcher/proton_manager.py:426
+#: tritron_launcher/proton_manager.py:527 tritron_launcher/proton_manager.py:531
+#: tritron_launcher/proton_manager.py:541
+msgid "Download"
+msgstr "Downloaden"
+
+#: tritron_launcher/proton_manager.py:425
+#, fuzzy
+#| msgid "Download"
+msgid "Download failed"
+msgstr "Downloaden"
+
+#: tritron_launcher/runner.py:298
+msgid "Starting Steam game..."
+msgstr "Bezig met starten van Steam-game…"
+
+#: tritron_launcher/runner.py:609 tritron_launcher/runner.py:946
+#, python-format
+msgid "Failed to install %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:612 tritron_launcher/runner.py:615
+#, fuzzy, python-format
+#| msgid "Do you want to save the changes?"
+msgid "Not enough space to install %s"
+msgstr "Wil je de wijzigingen opslaan?"
+
+#: tritron_launcher/runner.py:613
+#, python-format
+msgid "It needs %s, but only %s is free."
+msgstr ""
+
+#: tritron_launcher/runner.py:629
+#, fuzzy, python-format
+#| msgid "Failed to remove prefix"
+msgid "Failed to repair %s"
+msgstr "De profielmap kan niet worden verwijderd"
+
+#: tritron_launcher/runner.py:631
+#, python-format
+msgid "%s was repaired"
+msgstr ""
+
+#: tritron_launcher/runner.py:656 tritron_launcher/runner.py:795 tritron_launcher/runner.py:882
+#: tritron_launcher/runner.py:955 tritron_launcher/runner.py:1267
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installing"
+msgstr "Bezig met installeren van ‘%s’…"
+
+#: tritron_launcher/runner.py:673 tritron_launcher/runner.py:813 tritron_launcher/runner.py:900
+#: tritron_launcher/runner.py:972
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installed"
+msgstr "Bezig met installeren van ‘%s’…"
+
+#: tritron_launcher/runner.py:680 tritron_launcher/runner.py:903 tritron_launcher/runner.py:993
+msgid "Syncing saves"
+msgstr ""
+
+#: tritron_launcher/runner.py:697 tritron_launcher/runner.py:838 tritron_launcher/runner.py:980
+#, python-format
+msgid "Failed to launch %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:723
+#, fuzzy
+#| msgid "Installing %s..."
+msgid "Installing prerequisites"
+msgstr "Bezig met installeren van ‘%s’…"
+
+#: tritron_launcher/runner.py:798 tritron_launcher/runner.py:885 tritron_launcher/runner.py:958
+#: tritron_launcher/runner.py:1200 tritron_launcher/runner.py:1267
+msgid "Verifying"
+msgstr ""
+
+#: tritron_launcher/runner.py:1077
+#, python-format
+msgid "%s was not found"
+msgstr "‘%s’ is niet aangetroffen"
+
+#: tritron_launcher/runner.py:1078
+msgid "Please install it or use another Proton version."
+msgstr "Installeer dit of maak gebruik van een andere Proton-versie."
+
+#: tritron_launcher/runner.py:1236 tritron_launcher/runner.py:1273
+#, python-format
+msgid "Time remaining: %s"
+msgstr ""
+
+#: tritron_launcher/runner.py:1240 tritron_launcher/runner.py:1267 tritron_launcher/runner.py:1269
+#: tritron_launcher/runner.py:1271
+msgid "Downloading"
+msgstr "Bezig met downloaden…"
+
+#: tritron_launcher/runner.py:1320 tritron_launcher/runner.py:1339
+#, fuzzy
+#| msgid "is up to date"
+msgid "{} is up to date"
+msgstr "is bijgewerkt"
+
+#: tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1328
+#, fuzzy
+#| msgid "Updating"
+msgid "Updating {}..."
+msgstr "Bezig met bijwerken…"
+
+#: tritron_launcher/runner.py:1332
+#, fuzzy
+#| msgid "is up to date"
+msgid "{} are up to date"
+msgstr "is bijgewerkt"
+
+#: tritron_launcher/runner.py:1394
+msgid "The keys and values were successfully added to the registry."
+msgstr "De sleutels en waarden zijn toegevoegd aan het register."
+
+#: tritron_launcher/tray_sni.py:264
+msgid "Open Tritron Launcher"
+msgstr "Tritron Launcher openen"
+
+#: tritron_launcher/tray_sni.py:265
+msgid "Quit"
+msgstr "Afsluiten"
+
+#: tritron_launcher/utils.py:1269 tritron_launcher/utils.py:1282
+msgid "Open"
+msgstr "Openen"
+
+#: tritron_launcher/utils.py:1332
+msgid "Windows files"
+msgstr "Windowsbestanden"
+
+#: tritron_launcher/utils.py:1340
+msgid "All files"
+msgstr "Alle bestanden"
+
+#: tritron_launcher/utils.py:1519
+msgid "Image files"
+msgstr "Afbeeldingsbestanden"
+
+#: tritron_launcher/utils.py:1561
+msgid "Confirmation"
+msgstr ""
+
+#: tritron_launcher/utils.py:1646
+msgid "The selected file is not a valid image."
+msgstr "Het gekozen bestand is geen geldig afbeeldingsbestand."
+
+#: tritron_launcher/utils.py:1647
+msgid "Please choose another one."
+msgstr "Kies een ander bestand."
+
+#: tritron_launcher/utils.py:1753 tritron_launcher/utils.py:1761
+msgid "MangoHud not found"
+msgstr "MangoHud is niet aangetroffen"
+
+#: tritron_launcher/utils.py:1754
+msgid "To use MangoHud, Tritron Launcher needs the MangoHud extension."
+msgstr ""
+
+#: tritron_launcher/utils.py:1760 tritron_launcher/utils.py:1774
+msgid ""
+"Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more"
+msgstr ""
+"Toont een zwevend venster waarop het aantal fps, de temperaturen, cpu-/gpu-"
+"belasting en dergelijke wordt bijgehouden"
+
+#: tritron_launcher/utils.py:1768 tritron_launcher/utils.py:1776
+msgid "Tweaks your system to improve performance"
+msgstr "Verbetert de prestaties van je systeem"
+
+#: tritron_launcher/utils.py:1768
+msgid "GameMode not found"
+msgstr "GameMode is niet aangetroffen"
+
+#: tritron_launcher/utils.py:1782
+msgid "Select an icon for the shortcut"
+msgstr "Kies een snelkoppelingspictogram"
+
+#: tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2228 tritron_launcher/utils.py:2229
+#: tritron_launcher/utils.py:2230
+msgid "Latest"
+msgstr ""
+
+#: tritron_launcher/utils.py:2254 tritron_launcher/utils.py:2260
+msgid "Flatpak"
+msgstr ""
+
+#: tritron_launcher/utils.py:2304
+msgid "Failed to download Legendary"
+msgstr ""
+
+#: tritron_launcher/utils.py:2368
+msgid "Failed to download GOGDL"
+msgstr ""
+
+#: tritron_launcher/utils.py:2417
+#, python-format
+msgid "Could not remove %s"
+msgstr ""
+
+#: tritron_launcher/utils.py:2429 tritron_launcher/utils.py:2506 tritron_launcher/utils.py:2555
+#, fuzzy
+#| msgid "%s was not installed!"
+msgid "Uninstall failed"
+msgstr "%s is niet geïnstalleerd!"
+
+#: tritron_launcher/utils.py:2467
+#, fuzzy
+#| msgid "Downloading Battle.net..."
+msgid "Failed to download Battle.net"
+msgstr "Bezig met downloaden van Battle.net…"
+
+#: tritron_launcher/utils.py:2659
+msgid "Select a command or script"
+msgstr "Kies een opdracht of script"
+
+#: tritron_launcher/utils.py:2708
+msgid "Presets"
+msgstr "Voorinstellingen"
+
+#: tritron_launcher/utils.py:2877 tritron_launcher/utils.py:3022
+msgid "Enable"
+msgstr "Inschakelen"
+
+#: tritron_launcher/utils.py:2884
+msgid "Path to the application"
+msgstr "Programmalocatie"
+
+#: tritron_launcher/utils.py:2896
+msgid "Select an additional application"
+msgstr "Kies een aanvullend programma"
+
+#: tritron_launcher/utils.py:2914
+msgid "Delay (seconds)"
+msgstr "Wachttijd (in seconden)"
+
+#: tritron_launcher/utils.py:2923
+msgid "Run the application first"
+msgstr "Start eerst het programma"
+
+#: tritron_launcher/utils.py:2979
+msgid "Lossless Scaling Location"
+msgstr "Locatie van schalen zonder kwaliteitsverlies"
+
+#: tritron_launcher/utils.py:2985
+msgid "Lossless.dll location"
+msgstr "Lossless.dll-locatie"
+
+#: tritron_launcher/utils.py:2997
+msgid "Select the Lossless.dll file"
+msgstr "Kies het Lossless.dll-bestand"
+
+#: tritron_launcher/utils.py:3025
+msgid "Multiplier"
+msgstr "Vermenigvuldiging"
+
+#: tritron_launcher/utils.py:3030
+msgid "Multiply the FPS"
+msgstr "Vermenigvuldig het aantal fps"
+
+#: tritron_launcher/utils.py:3032
+msgid "Flow Scale"
+msgstr "Vloeiendheidsschaal"
+
+#: tritron_launcher/utils.py:3041
+msgid "Lower the internal motion estimation resolution"
+msgstr "Verlaag de resolutie van bewegingen"
+
+#: tritron_launcher/utils.py:3043
+msgid "Performance Mode"
+msgstr "Prestatiemodus"
+
+#: tritron_launcher/utils.py:3044
+msgid "Massively improve performance at the cost of quality"
+msgstr "Verbeter de prestaties, ten koste van de kwaliteit"
+
+#: tritron_launcher/utils.py:3046
+msgid "HDR Mode"
+msgstr "Hdr-modus"
+
+#: tritron_launcher/utils.py:3047
+msgid "Enable special HDR-only behavior"
+msgstr "Schakel hdr-functies in"
+
+#: tritron_launcher/utils.py:3049
+msgid "Present Mode (Experimental)"
+msgstr "Presenteermodus (experimenteel)"
+
+#: tritron_launcher/utils.py:3053
+msgid "Override the present mode"
+msgstr "Dwing de presenteermodus af"
+
+#: tritron_launcher/utils.py:3464
+msgid "No SteamGridDB API key configured."
+msgstr "Er is geen SteamGridDB-api-sleutel ingesteld."
+
+#: tritron_launcher/utils.py:3465
+msgid "Add your API key in Settings first."
+msgstr "Voeg je api-sleutel toe in de instellingen."
+
+#: tritron_launcher/utils.py:3478
+msgid "Choose a cover"
+msgstr "Kies een hoes"
+
+#: tritron_launcher/utils.py:3479
+msgid "Choose a banner"
+msgstr "Kies een banier"
+
+#: tritron_launcher/utils.py:3480
+msgid "Choose an icon"
+msgstr "Kies een pictogram"
+
+#: tritron_launcher/utils.py:3614
+msgid "No results found"
+msgstr "Er zijn geen zoekresultaten"
+
+#: tritron_launcher/utils.py:3972
+msgid "Are you enjoying Tritron Launcher?"
+msgstr "Gebruik je Tritron Launcher graag?"
+
+#: tritron_launcher/utils.py:3976
+msgid "Please consider donating"
+msgstr "Overweeg een donatie"
+
+#: tritron_launcher/utils.py:3982
+msgid "Never show this message again"
+msgstr "Bericht niet meer tonen"
+
+#: tritron_launcher/utils.py:4024
+#, python-format
+msgid "The local saves of %s are different from the cloud saves."
+msgstr ""
+
+#: tritron_launcher/utils.py:4025
+msgid "Which saves do you want to keep?"
+msgstr ""
+
+#: tritron_launcher/utils.py:4026
+msgid "Keep cloud saves"
+msgstr ""
+
+#: tritron_launcher/utils.py:4027
+msgid "Keep local saves"
+msgstr ""
+
+#: tritron_launcher/utils.py:4029
+msgid "Save conflict"
+msgstr ""
+
+#, fuzzy
+#~| msgid "Present Mode (Experimental)"
+#~ msgid "Battle.net (Experimental)"
+#~ msgstr "Presenteermodus (experimenteel)"
+
+#~ msgid "Search..."
+#~ msgstr "Zoeken…"
+
+#, fuzzy
+#~| msgid "Search..."
+#~ msgid "Search"
+#~ msgstr "Zoeken…"
+
+#~ msgid "Windows Game"
+#~ msgstr "Windowsgame"
+
+#~ msgid "Linux Game"
+#~ msgstr "Linuxgame"
+
+#~ msgid "Run"
+#~ msgstr "Uitvoeren"
+
+#~ msgid "Run a file in the prefix"
+#~ msgstr "Voer een bestand in de profielmap uit"
+
+#~ msgid "Add"
+#~ msgstr "Toevoegen"
+
+#~ msgid "Manage categories..."
+#~ msgstr "Categorieën beheren…"
+
+#~ msgid "New Game/App"
+#~ msgstr "Nieuwe game/programma"
+
+#~ msgid "Lossless Scaling Frame Generation"
+#~ msgstr "Frames genereren zonder kwaliteitsverlies"
+
+#, fuzzy
+#~| msgid "Dominant color"
+#~ msgid "Solid color"
+#~ msgstr "Dominante kleur"
+
+#~ msgid "Default Proton"
+#~ msgstr "Standaardproton"
+
+#, fuzzy
+#~ msgid "Covers or Carrousel mode"
+#~ msgstr "Steam"
+
+#, fuzzy
+#~ msgid "Grid or Covers mode"
+#~ msgstr "Steam"
+
+#, python-format
+#~ msgid "Delete %s"
+#~ msgstr "‘%s’ verwĳderen"
+
+#~ msgid "Components are up to date"
+#~ msgstr "Je beschikt over de nieuwste onderdelen"
+
+#~ msgid "Close"
+#~ msgstr "Sluiten"
+
+#~ msgid "Backup/Restore Settings"
+#~ msgstr "Reservekopieën en herstel"
+
+#, fuzzy
+#~ msgid "Interface Sounds"
+#~ msgstr "Venstermodus"
+
+#, fuzzy
+#~| msgid "Windows files"
+#~ msgid "Sound file"
+#~ msgstr "Windowsbestanden"
+
+#, fuzzy
+#~| msgid "Select the Lossless.dll file"
+#~ msgid "Select a sound file"
+#~ msgstr "Kies het Lossless.dll-bestand"
+
+#, fuzzy
+#~| msgid "All files"
+#~ msgid "Audio files"
+#~ msgstr "Alle bestanden"
+
+#~ msgid "Launch Settings"
+#~ msgstr "Opstartinstellingen"
+
+#~ msgid "Additional application to run with the game"
+#~ msgstr "Een programma dat tegelijk met de game moet worden gestart"
+
+#~ msgid "Extracting"
+#~ msgstr "Bezig met uitpakken…"
+
+#~ msgid "Discrete GPU"
+#~ msgstr "Losse gpu"
+
+#~ msgid "Internet connection error"
+#~ msgstr "Er is geen internetverbinding"
+
+#, fuzzy
+#~| msgid "Automatic Backup"
+#~ msgid "Automatic backup failed."
+#~ msgstr "Automatische reservekopieën"
+
+#, fuzzy
+#~| msgid "Backup"
+#~ msgid "Backing up..."
+#~ msgstr "Reservekopie maken"
+
+#~ msgid "Proton may generate huge log files."
+#~ msgstr "Let op: Proton kan grote logboeken aanleggen."
+
+#~ msgid "Enable logging only when debugging a problem."
+#~ msgstr "Schakel deze functie alléén in voor foutopsporingsdoeleinden."
+
+#~ msgid "Logging"
+#~ msgstr "Logboek"
+
+#, fuzzy
+#~| msgid "Playtime"
+#~ msgid "Playtime: —"
+#~ msgstr "Speelduur"
+
+#, fuzzy
+#~| msgid "Light"
+#~ msgid "Right"
+#~ msgstr "Licht thema"
+
+#, fuzzy
+#~| msgid "Last played"
+#~ msgid "{} played"
+#~ msgstr "Laatst gespeeld"
+
+#, fuzzy
+#~| msgid "Last played"
+#~ msgid "Last week"
+#~ msgstr "Laatst gespeeld"
+
+#, fuzzy
+#~| msgid "Monthly"
+#~ msgid "Last month"
+#~ msgstr "Iedere maand"
+
+#, fuzzy
+#~| msgid "Monthly"
+#~ msgid "months"
+#~ msgstr "Iedere maand"
+
+#, fuzzy
+#~| msgid "Last played"
+#~ msgid "Last year"
+#~ msgstr "Laatst gespeeld"
+
+#, fuzzy
+#~| msgid "Daily"
+#~ msgid "day"
+#~ msgstr "Iedere dag"
+
+#, fuzzy
+#~| msgid "Backup"
+#~ msgid "Tritron Launcher Backup"
+#~ msgstr "Reservekopie maken"
+
+#, fuzzy
+#~| msgid "Backup now"
+#~ msgid "Backup now ({})"
+#~ msgstr "Reservekopie maken"
+
+#~ msgid "Prefixes and Protons will not be backed up!"
+#~ msgstr "Let op: profielen en protons worden niet meegenomen!"
+
+#~ msgid "ZIP files"
+#~ msgstr "Zipbestanden"
+
+#, fuzzy
+#~| msgid "Select a file to run in the prefix"
+#~ msgid "Select an installer to run in the prefix"
+#~ msgstr "Kies een bestand om in de profielmap uit te voeren"
+
+#, fuzzy
+#~| msgid "Steam"
+#~ msgid "SteamRT4"
+#~ msgstr "Steam"
+
+#, fuzzy
+#~ msgid "SteamGridDB API Key"
+#~ msgstr "Steam"
+
+#~ msgid "Categories and sort"
+#~ msgstr "Categorieën en sorteren"
+
+#~ msgid "Tritron Launcher Proton Manager"
+#~ msgstr "Tritron Launcher GE-Proton-beheer"
+
+#, python-format
+#~ msgid "Downloading %s..."
+#~ msgstr "Bezig met downloaden van ‘%s’…"
+
+#~ msgid "Error during download"
+#~ msgstr "Het downloaden is mislukt"
+
+#~ msgid "Mode"
+#~ msgstr "Modus"
+
+#~ msgid "UI Customization"
+#~ msgstr "Vormgeving aanpassen"
+
+#~ msgid ""
+#~ "Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more\n"
+#~ "MangoHud not found"
+#~ msgstr ""
+#~ "Toont een zwevend venster waarop het aantal fps, de temperaturen, cpu-/"
+#~ "gpu-belasting en dergelijke wordt bijgehouden.\n"
+#~ "ManguHud is niet aangetroffen."
+
+#~ msgid ""
+#~ "Tweaks your system to improve performance\n"
+#~ "GameMode not found"
+#~ msgstr ""
+#~ "Verbetert de prestaties van je systeem.\n"
+#~ "GameMode is niet aangetroffen."
+
+#~ msgid "-d3d11 -fullscreen"
+#~ msgstr "bijv.: -d3d11 -fullscreen"
+
+#~ msgid "Run file inside the prefix"
+#~ msgstr "Bestand uitvoeren in profielmap"
+
+#, python-format
+#~ msgid "%s is already running."
+#~ msgstr "‘%s’ is al actief."
+
+#, fuzzy
+#~ msgid "Show hero"
+#~ msgstr "Logboek tonen"
+
+#~ msgid "Start in fullscreen"
+#~ msgstr "In schermvullende weergave opstarten"
+
+#~ msgid "Close when running a game/app"
+#~ msgstr "Sluiten na starten van game/programma"
+
+#~ msgid "Start on boot"
+#~ msgstr "Automatisch opstarten"
+
+#~ msgid "Enable logging"
+#~ msgstr "Logboek bijhouden"
+
+#~ msgid "Prevent Sleep"
+#~ msgstr "Slaapstand onderdrukken"
+
+#, fuzzy
+#~ msgid "Lossless.dll not found"
+#~ msgstr "‘%s’ is niet aangetroffen."
+
+#, fuzzy
+#~ msgid ""
+#~ "Lossless.dll NOT FOUND. If it's installed, go to Tritron Launcher's settings and "
+#~ "set the location."
+#~ msgstr ""
+#~ "Lossless.dll is niet aangetroffen. Als dit bestand bestaat, stel dan de "
+#~ "locatie ervan in in de instellingen."
+
+#~ msgid "Lossless Scaling Vulkan Layer NOT INSTALLED."
+#~ msgstr ""
+#~ "De Vulkan-laag voor schalen zonder kwaliteitsverlies is niet "
+#~ "geïnstalleerd."
+
+#~ msgid ""
+#~ "Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more. "
+#~ "NOT INSTALLED."
+#~ msgstr ""
+#~ "Toont een zwevend venster waarop het aantal fps, de temperaturen, cpu-/"
+#~ "gpu-belasting en dergelijke wordt bijgehouden. NIET GEÏNSTALLEERD."
+
+#~ msgid "Tweaks your system to improve performance. NOT INSTALLED."
+#~ msgstr "Verbetert de prestaties van je systeem. NIET GEÏNSTALLEERD."
+
+#~ msgid "Show Uncategorized"
+#~ msgstr "Ongecategoriseerde games tonen"
+
+#~ msgid ""
+#~ "Add or remove a shortcut from Steam. Steam needs to be restarted. NO "
+#~ "STEAM USERS FOUND."
+#~ msgstr ""
+#~ "Voeg een snelkoppeling toe aan Steam of verwijder deze. Steam dient "
+#~ "nadien te worden herstart. ER ZIJN GEEN STEAM-GEBRUIKERS."
+
+#, python-format
+#~ msgid "%s is running. Please close it first."
+#~ msgstr "‘%s’ is actief - sluit de game af."
+
+#~ msgid "Smaller banners"
+#~ msgstr "Kleinere banieren"
+
+#~ msgid "/path/to/Lossless.dll"
+#~ msgstr "/locatie/van/Lossless.dll"
+
+#~ msgid "Enable HDR (experimental)"
+#~ msgstr "Hdr gebruiken (experimenteel)"
+
+#~ msgid "Save the backup file as..."
+#~ msgstr "Reservekopiebestand opslaan als…"
+
+#~ msgid "Save"
+#~ msgstr "Opslaan"
+
+#~ msgid "Game Title"
+#~ msgstr "Gamenaam"
+
+#~ msgid "/path/to/the/exe"
+#~ msgstr "/locatie/van/uitvoerbaarbestand"
+
+#~ msgid "e.g.: PROTON_USE_WINED3D=1 gamescope -W 2560 -H 1440"
+#~ msgstr "bijv.: PROTON_USE_WINED3D=1 gamescope -W 2560 -H 1440"
+
+#~ msgid "Add or remove a shortcut from the Desktop."
+#~ msgstr "Voeg een snelkoppeling toe aan het bureaublad of verwijder deze."
+
+#~ msgid "Add or remove a shortcut from the Application Menu."
+#~ msgstr ""
+#~ "Voeg een snelkoppeling toe aan de programmastarter of verwijder deze."
+
+#~ msgid "Add or remove a shortcut from Steam. Steam needs to be restarted."
+#~ msgstr ""
+#~ "Voeg een snelkoppeling toe aan Steam of verwijder deze. Steam dient "
+#~ "nadien te worden herstart."
+
+#~ msgid "/path/to/the/app"
+#~ msgstr "/locatie/van/programma"
+
+#, python-format
+#~ msgid "Extracting %s..."
+#~ msgstr "Bezig met uitpakken van ‘%s’…"
+
+#~ msgid "Error during extraction"
+#~ msgstr "Het uitpakken is mislukt"
+
+#~ msgid "Add to favorites"
+#~ msgstr "Toevoegen aan favorieten"
+
+#~ msgid "Remove from favorites"
+#~ msgstr "Verwijderen uit favorieten"
+
+#~ msgid "Finish installation"
+#~ msgstr "Installatie afronden"
+
+#~ msgid "Only works with GE-Proton10 or Proton-EM-10."
+#~ msgstr "Let op: hiervoor is GE-Proton10 of Proton-EM-10 vereist."
+
+#~ msgid ""
+#~ "Only works with GE-Proton10-9 or superior and Proton-EM-10-24 or superior."
+#~ msgstr ""
+#~ "Let op: hiervoor is GE-Proton10-9 of nieuwer, en Proton-EM-10-24 of "
+#~ "nieuwer vereist."
+
+#~ msgid ""
+#~ "May fix controller issues with some games. Only works with GE-Proton10 or "
+#~ "Proton-EM-10."
+#~ msgstr ""
+#~ "Dit kan helpen om controllerproblemen in enkele games te verhelpen. Let "
+#~ "op: hiervoor is GE-Proton10 of Proton-EM-10 vereist."
+
+#~ msgid "Downloading Ubisoft Connect..."
+#~ msgstr "Bezig met downloaden van Ubisoft Connect…"
+
+#~ msgid "Downloading Rockstar Launcher..."
+#~ msgstr "Bezig met downloaden van Rockstar Launcher…"
+
+#~ msgid "Invalid Image"
+#~ msgstr "Ongeldig bestand"
+
+#, python-format
+#~ msgid "Extracting... %d%%"
+#~ msgstr "Bezig met uitpakken… %d%%"
+
+#, python-format
+#~ msgid "Error during extraction: %s"
+#~ msgstr "Er is een fout opgetreden tijdens het uitpakken: %s"
+
+#~ msgid "Enable NTsync (experimental)"
+#~ msgstr "NTsync gebruiken (experimenteel)"
+
+#, python-brace-format
+#~ msgid "Edit {title}"
+#~ msgstr "‘{title}’ bewerken"
+
+#, python-brace-format
+#~ msgid "Duplicate {title}"
+#~ msgstr "‘{title}’ klonen"
+
+#, python-brace-format
+#~ msgid "Delete {title}"
+#~ msgstr "‘{title}’ verwijderen"
+
+#~ msgid "xdg-user-dir not found or failed; falling back to ~/Desktop"
+#~ msgstr ""
+#~ "‘xdg-user-dir’ is niet aangetroffen of uitvoerbaar - ~/Bureaublad wordt "
+#~ "gebruikt"
+
+#, python-brace-format
+#~ msgid "Error reading the JSON file: {error}"
+#~ msgstr "Het json-bestand kan niet worden ingelezen: {error}"
+
+#, python-brace-format
+#~ msgid "Error resizing banner: {error}"
+#~ msgstr "De banier kan niet worden aangepast: {error}"
+
+#, python-brace-format
+#~ msgid "{title} installed."
+#~ msgstr "“{title}” is geïnstalleerd."
+
+#, python-brace-format
+#~ msgid "Error accessing the directory: {error}"
+#~ msgstr "Er is een fout opgetreden tijdens het openen van de map: {error}"
+
+#, python-brace-format
+#~ msgid "Error fetching the banner: {error}"
+#~ msgstr "De banier kan niet worden opgehaald: {error}"
+
+#~ msgid "The file does not contain icons."
+#~ msgstr "Het bestand in kwestie bevat geen pictogrammen."
+
+#, python-brace-format
+#~ msgid "Error extracting icon: {error}"
+#~ msgstr "Het pictogram kan niet worden geëxtraheerd: {error}"
+
+#, python-brace-format
+#~ msgid "An error occurred: {error}"
+#~ msgstr "Er is een fout opgetreden: {error}"
+
+#, python-brace-format
+#~ msgid "Unable to open {file}"
+#~ msgstr "“{file}” kan niet worden geopend"
+
+#~ msgid "Invalid arguments"
+#~ msgstr "Ongeldige opties"
+
+#~ msgid "Tritron Launcher is already running."
+#~ msgstr "Tritron Launcher-starter is al actief."
+
+#~ msgid "Error fetching releases:"
+#~ msgstr "De versies kunnen niet worden opgehaald:"
+
+#, python-brace-format
+#~ msgid "Extracting {tag}..."
+#~ msgstr "Bezig met uitpakken van {tag}…"
+
+#, python-brace-format
+#~ msgid "Extracting... {percent}%"
+#~ msgstr "Bezig met uitpakken… {percent}%"
+
+#, python-brace-format
+#~ msgid "Failed to extract {tar_file_path}: {error}"
+#~ msgstr "‘{tar_file_path}’ kan niet worden uitgepakt: {error}"
+
+#, python-brace-format
+#~ msgid "Failed to remove {version_path}: {error}"
+#~ msgstr "‘{version_path}’ kan niet worden verwijderd: {error}"
+
+#~ msgid "Updating UMU-Launcher..."
+#~ msgstr "Bezig met bijwerken van UMU-Launcher…"
+
+#~ msgid "UMU-Launcher is up to date"
+#~ msgstr "UMU-Launcher is bijgewerkt"
+
+#~ msgid "Updating BattlEye..."
+#~ msgstr "Bezig met bijwerken van BattlEye…"
+
+#~ msgid "Updating Easy Anti-Cheat..."
+#~ msgstr "Bezig met bijwerken van Easy Anti-Cheat…"
+
+#~ msgid "Downloading UMU-Proton..."
+#~ msgstr "Bezig met downloaden van UMU-Proton…"
+
+#~ msgid "Downloading Steam Runtime..."
+#~ msgstr "Bezig met downloaden van Steam-runtime…"
+
+#~ msgid "Extracting Steam Runtime..."
+#~ msgstr "Bezig met uitpakken van Steam-runtime…"
+
+#~ msgid "Extracting UMU-Proton..."
+#~ msgstr "Bezig met uitpakken van UMU-Proton…"
+
+#~ msgid "UMU-Proton is up to date"
+#~ msgstr "UMU-Proton is bijgewerkt"
+
+#~ msgid "Steam Runtime is up to date"
+#~ msgstr "De Steam-runtime is bijgewerkt"
+
+#~ msgid "Downloading Proton-EM..."
+#~ msgstr "Bezig met downloaden van Proton-EM…"
+
+#~ msgid "Extracting Proton-EM..."
+#~ msgstr "Bezig met uitpakken van Proton-EM…"
+
+#~ msgid "Proton-EM is up to date"
+#~ msgstr "Proton-EM is bijgewerkt"
+
+#, python-format
+#~ msgid "Using %s"
+#~ msgstr "Gebruikmakend van ‘%s’"

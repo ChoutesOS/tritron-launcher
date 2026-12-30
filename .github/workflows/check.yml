@@ -1,0 +1,25 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: pacman -Sy --noconfirm --needed meson gettext python gtk-update-icon-cache
+      - name: Check Python files
+        run: python -m py_compile tritron_launcher/*.py
+      - name: Build and install into a test folder
+        run: |
+          meson setup --prefix=/usr build
+          meson compile -C build
+          DESTDIR="$PWD/out" meson install -C build
+          test -x out/usr/bin/tritron-launcher
+          test -x out/usr/bin/choutes-play
+          test -f out/usr/share/icons/hicolor/scalable/apps/com.choutes.TritronLauncher.svg
+          test -f out/etc/xdg/autostart/com.choutes.TritronLauncher.migrate.desktop

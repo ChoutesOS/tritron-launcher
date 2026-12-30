@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Tritron Launcher (move games from older launchers)
+Exec=/usr/bin/tritron-launcher --migrate
+NoDisplay=true
+X-KDE-autostart-phase=2

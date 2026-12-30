@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Tritron Launcher: the letters T and L, the foot of the L pointing on like a play button -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1d21"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc857"/>
+      <stop offset="1" stop-color="#ff5a36"/>
+    </linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cf5b0"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#tile)"/>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#glow)"/>
+  <rect x="8.5" y="8.5" width="111" height="111" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  <g transform="translate(-6 2)">
+  <!-- T -->
+  <path fill="url(#t)" fill-opacity="0.95" d="M34 28h50a9 9 0 0 1 0 18H68v46a9 9 0 0 1-18 0V46H34a9 9 0 0 1 0-18z"/>
+  <!-- L, its foot ending in a play arrow -->
+  <path fill="url(#l)" fill-opacity="0.85" d="M68 52a9 9 0 0 1 9 9v21h14.5l-1.2-1.3a6 6 0 0 1 8.4-8.5l12.2 11.3a6 6 0 0 1 0 8.8l-12.2 11.3a6 6 0 0 1-8.4-8.5l1.2-1.3H68a9 9 0 0 1-9-9V61a9 9 0 0 1 9-9z"/>
+  </g>
+</svg>
