@@ -52,22 +52,7 @@
   <releases>
     <release version="2.0.0" date="2026-12-30">
       <description>
-        <p>Choutes Play is now Tritron Launcher, with its own icon. Games, prefixes and settings move over by themselves, and the games folder becomes ~/TritronLauncher. Proton Manager can search every Proton build at once, has Proton-EM, Proton-Sarek and Luxtorpeda as new sources, shows the date and size of each build, installs a build from a file, and lists the installed builds with their size, the games that use each one and a button to make one the default. Tritron Launcher runs on ChoutesOS only.</p>
-      </description>
-    </release>
-    <release version="1.2.0" date="2026-12-29">
-      <description>
-        <p>The settings of Choutes Play are now a page of Settings (Gaming &gt; Choutes Play); the Settings button opens it. Covers of games that only have an icon are no longer stretched, the game at the top of Home is not shown again in the shelves, and the mouse wheel over a shelf scrolls the page. The backgrounds are black, with purple only as the accent. Add game has folder buttons to browse, and a click on the cover chooses the art.</p>
-      </description>
-    </release>
-    <release version="1.1.0" date="2026-12-26">
-      <description>
-        <p>A new look that matches the other ChoutesOS apps: a sidebar with Home and Library, search at the top, a Home page with the game to continue and shelves of games, a Library with categories and sorting, and a page for each game with its stats. Rust-glass follows the Rust-glass effect switch in Settings. The donate buttons are removed.</p>
-      </description>
-    </release>
-    <release version="1.0.0" date="2026-12-25">
-      <description>
-        <p>First release of Choutes Play, with Choutes Proton as the default runner. Games and settings from Faugus Launcher move over automatically.</p>
+        <p>Tritron Launcher, the game launcher of ChoutesOS, with its own icon. Games, prefixes and covers already on the PC move over by themselves into ~/TritronLauncher. Proton Manager searches every Proton build at once, with Proton-EM, Proton-Sarek and Luxtorpeda as sources, shows the date and size of each build, installs a build from a file, and lists the installed builds with their size, the games that use each one and a button to make one the default. Every option is in Settings (Gaming &gt; Tritron Launcher), and all text follows the system language. Tritron Launcher runs on ChoutesOS only.</p>
       </description>
     </release>
   </releases>

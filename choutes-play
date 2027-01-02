@@ -1,3 +1,0 @@
-#!/bin/sh
-# Choutes Play is now Tritron Launcher. This name stays for older Settings and shortcuts.
-exec /usr/bin/tritron-launcher "$@"

@@ -20,6 +20,6 @@ jobs:
           meson compile -C build
           DESTDIR="$PWD/out" meson install -C build
           test -x out/usr/bin/tritron-launcher
-          test -x out/usr/bin/choutes-play
+          test ! -e out/usr/bin/choutes-play
           test -f out/usr/share/icons/hicolor/scalable/apps/com.choutes.TritronLauncher.svg
           test -f out/etc/xdg/autostart/com.choutes.TritronLauncher.migrate.desktop

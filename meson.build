@@ -17,8 +17,6 @@ subdir('tritron_launcher')
 
 install_data(
   'tritron-launcher',
-  # Choutes Play's old command, kept for older Settings and shortcuts.
-  'choutes-play',
   install_mode: 'rwxr-xr-x',
   install_dir: get_option('bindir'),
 )

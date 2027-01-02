@@ -17,26 +17,9 @@ repository as `tritron-launcher`.
   the games that use it. One button makes a build the default.
 - **Sources:** GE-Proton, Proton-EM, Proton-Sarek, DW-Proton, Proton-Wineland,
   Luxtorpeda and more, next to Choutes Proton.
-- **Settings in Settings:** the options live in the ChoutesOS Settings app
-  (Gaming). Tritron Launcher keeps adding games and managing Proton.
-
-## Moving from an older launcher
-
-When Tritron Launcher starts for the first time, it moves the games, prefixes,
-covers and settings of Choutes Play or Faugus Launcher into Tritron Launcher.
-The games folder becomes `~/TritronLauncher`. The old `choutes-play` command
-still works and starts Tritron Launcher.
-
-## Command line
-
-```
-tritron-launcher                    open the launcher
-tritron-launcher --game ID          start a game
-tritron-launcher --open PAGE        open proton-manager, winetricks, winecfg, backup or restore
-tritron-launcher --settings-get     print the settings as JSON
-tritron-launcher --settings-set K=V change a setting
-tritron-launcher --clear-logs       remove the game logs
-```
+- **Settings in Settings:** every option lives in the ChoutesOS Settings app
+  (Gaming > Tritron Launcher). Tritron Launcher itself keeps the library, adding
+  games and Proton Manager, and opens from the app menu.
 
 ## Credits
 
