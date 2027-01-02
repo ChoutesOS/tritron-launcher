@@ -344,7 +344,7 @@ msgstr "Kembali"
 
 #: tritron_launcher/home.py:915 tritron_launcher/launcher.py:4218
 msgid "Edit"
-msgstr "Edit"
+msgstr "Sunting"
 
 #: tritron_launcher/home.py:931
 msgid "Artwork"
@@ -959,7 +959,7 @@ msgstr "Jalankan arahan di bawah dalam terminal, kemudian mulakan semula Tritron
 #: tritron_launcher/launcher.py:7034
 #, python-format
 msgid "Edit %s"
-msgstr "Edit %s"
+msgstr "Sunting %s"
 
 #: tritron_launcher/launcher.py:7159
 msgid "Failed to remove prefix"
