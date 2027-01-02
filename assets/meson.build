@@ -20,7 +20,7 @@ install_data(
   'tritron-launcher-play-symbolic.svg',
   'tritron-launcher-reboot-symbolic.svg',
   'tritron-launcher-search-symbolic.svg',
-  'tritron-launcher-settings-symbolic.svg',
+  'tritron-launcher-proton-symbolic.svg',
   'tritron-launcher-shutdown-symbolic.svg',
   'tritron-launcher-sort-symbolic.svg',
   'tritron-launcher-steam-symbolic.svg',

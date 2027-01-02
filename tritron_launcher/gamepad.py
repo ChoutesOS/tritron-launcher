@@ -710,7 +710,7 @@ def _handle_button_down(self, button, win):
         elif role == "lb":
             self.button_add.emit("clicked")
         elif role == "rb":
-            self.button_settings.emit("clicked")
+            self.button_proton.emit("clicked")
         elif role == "start":
             GLib.idle_add(lambda: self.show_power_menu(None))
 

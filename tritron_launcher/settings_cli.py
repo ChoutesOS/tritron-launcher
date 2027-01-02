@@ -83,7 +83,7 @@ def language_choices():
         for code, done in get_translation_completions(LOCALE_DIR, "tritron-launcher").items():
             if code != "en_US" and done >= MIN_TRANSLATION_PERCENT:
                 langs.append({"id": code, "label": LANG_NAMES.get(code, code)})
-    return sorted(langs, key=lambda i: i["label"])
+    return [{"id": "", "label": "System language"}] + sorted(langs, key=lambda i: i["label"])
 
 
 def choices():
@@ -98,9 +98,9 @@ def choices():
 
 
 def language_value(language, langs):
-    """The language list entry the saved language means (en_US when none fits)."""
+    """The language list entry the saved language means ("" is the system language)."""
     ids = [i["id"] for i in langs]
-    if language in ids:
+    if not language or language in ids:
         return language
     primary = (language or "").split("_")[0].split("-")[0].lower()
     return next((i for i in ids if i.lower() == primary), "en_US")

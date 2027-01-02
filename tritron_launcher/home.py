@@ -4,7 +4,10 @@ Navigation rail on the left, the search bar on top, and the pages on a layer:
 Home, Library and a page for each game. Colours, sizes and type are the ChoutesOS
 tokens Settings and Software use. With the rust-glass effect on (the switch in
 Settings, kdeglobals [ChoutesOS] TransparencyEffects) the surfaces are see-through glass with a
-lit edge on the ChoutesOS glow; with it off they are solid and still.
+lit edge; with it off they are solid. Black is the base and the accent (the user's accent
+colour, as in Settings and Software) stays small: the Play button, the selected page and focus.
+Animations follow the system switch (kdeglobals [KDE] AnimationDurationFactor), which Settings
+turns off by itself on a weak computer; then nothing moves.
 """
 
 import os
@@ -30,9 +33,8 @@ TOKENS = {
         "subtle_hover": "rgba(255,255,255,0.06)", "subtle_selected": "rgba(255,255,255,0.09)",
         "stroke": "rgba(255,255,255,0.07)", "stroke_surface": "rgba(255,255,255,0.09)",
         "text": "#f2f2f2", "text2": "#b3b3b3", "text3": "#949494",
-        "accent_hover": "#a475fa", "accent_pressed": "#8550ea", "accent_text": "#c9aeff",
-        "success": "#5fe0a1", "glow": "rgba(150,96,248,0.10)", "glow2": "rgba(192,64,255,0.05)",
-        "hero_from": "rgba(150,96,248,0.16)", "shadow": "rgba(0,0,0,0.50)", "flyout": "#141414",
+        "success": "#5fe0a1", "hero_from": "rgba(255,255,255,0.04)", "shadow": "rgba(0,0,0,0.50)",
+        "flyout": "#141414", "on_neutral": "#f2f2f2",
     },
     False: {
         "backdrop": "#f5f4f7", "pane": "#eeedf1", "layer": "#fbfbfc",
@@ -44,29 +46,29 @@ TOKENS = {
         "subtle_hover": "rgba(23,21,28,0.04)", "subtle_selected": "rgba(23,21,28,0.06)",
         "stroke": "rgba(23,21,28,0.08)", "stroke_surface": "rgba(23,21,28,0.10)",
         "text": "#17151c", "text2": "#54525b", "text3": "#6c6975",
-        "accent_hover": "#8a5af6", "accent_pressed": "#6a33e0", "accent_text": "#5b24d6",
-        "success": "#0e7c48", "glow": "rgba(150,96,248,0.18)", "glow2": "rgba(192,64,255,0.10)",
-        "hero_from": "rgba(150,96,248,0.22)", "shadow": "rgba(23,21,28,0.10)", "flyout": "#ffffff",
+        "success": "#0e7c48", "hero_from": "rgba(23,21,28,0.03)", "shadow": "rgba(23,21,28,0.10)",
+        "flyout": "#ffffff", "on_neutral": "#17151c",
     },
 }
 
 CSS = """
 /* Every window of Tritron Launcher (Settings, Add game, Edit) takes the ChoutesOS colours. */
-@define-color window_bg_color {backdrop};
+@define-color window_bg_color {backdrop_solid};
 @define-color window_fg_color {text};
 @define-color view_bg_color {layer};
 @define-color view_fg_color {text};
-@define-color headerbar_bg_color {backdrop};
+@define-color headerbar_bg_color {backdrop_solid};
 @define-color headerbar_fg_color {text};
 @define-color sidebar_bg_color {pane};
 @define-color card_bg_color {card};
 @define-color dialog_bg_color {layer};
 @define-color popover_bg_color {flyout};
 @define-color popover_fg_color {text};
-@define-color accent_bg_color #9660f8;
+@define-color accent_bg_color {accent};
 @define-color accent_fg_color #ffffff;
 @define-color accent_color {accent_text};
-.cp-shell {{ background-color: {backdrop}; {backdrop_image} color: {text}; font-family: "Inter", sans-serif; }}
+window.tritron-main, window.tritron-main.background {{ background-color: {backdrop}; }}
+.cp-shell {{ background-color: transparent; {backdrop_image} color: {text}; font-family: "Inter", sans-serif; }}
 .cp-shell label {{ color: inherit; }}
 
 /* Navigation rail, as in Software */
@@ -76,16 +78,16 @@ CSS = """
 .cp-rail-item:hover {{ background-color: {subtle_hover}; color: {text}; }}
 .cp-rail-item.cp-active {{ background-color: {subtle_selected}; color: {text}; }}
 .cp-rail-item label {{ font-size: 11px; font-weight: 600; }}
-.cp-rail-pill {{ background-color: #9660f8; border-radius: 2px; min-width: 3px; min-height: 16px; opacity: 0; {motion} }}
+.cp-rail-pill {{ background-color: {accent}; border-radius: 2px; min-width: 3px; min-height: 16px; opacity: 0; {motion} }}
 .cp-rail-item.cp-active .cp-rail-pill {{ opacity: 1; }}
-.cp-badge {{ background-color: #9660f8; color: #ffffff; border-radius: 999px; font-size: 9px; font-weight: 700;
+.cp-badge {{ background-color: {accent}; color: #ffffff; border-radius: 999px; font-size: 9px; font-weight: 700;
     min-width: 14px; min-height: 14px; padding: 0 3px; }}
 
 /* Header with the search box */
 .cp-header {{ min-height: 52px; }}
 .cp-search {{ background-color: {control}; border: 1px solid {stroke}; border-radius: 6px; min-height: 34px;
     color: {text}; box-shadow: {rim_shadow}; }}
-.cp-search:focus-within {{ background-color: {input}; border-color: #9660f8; }}
+.cp-search:focus-within {{ background-color: {input}; border-color: {accent}; }}
 .cp-search image {{ color: {text2}; }}
 
 /* The layer the pages sit on */
@@ -111,7 +113,7 @@ CSS = """
     padding: 0 14px; color: {text}; font-weight: 500; box-shadow: {rim_shadow}; {motion} }}
 .cp-btn:hover {{ background-color: {control_hover}; }}
 .cp-btn:active {{ background-color: {control_pressed}; }}
-.cp-accent {{ background-color: #9660f8; {accent_image} border: none; border-radius: 999px; min-height: 36px;
+.cp-accent {{ background-color: {accent}; border: none; border-radius: 999px; min-height: 36px;
     min-width: 120px; padding: 0 22px; color: #ffffff; font-weight: 600; box-shadow: {accent_shadow}; {motion} }}
 .cp-accent:hover {{ background-color: {accent_hover}; }}
 .cp-accent:active {{ background-color: {accent_pressed}; }}
@@ -125,9 +127,9 @@ CSS = """
 .cp-chip {{ background-color: {control}; border: 1px solid {stroke}; border-radius: 999px; min-height: 30px;
     padding: 0 14px; color: {text}; font-weight: 500; box-shadow: none; {motion} }}
 .cp-chip:hover {{ background-color: {control_hover}; }}
-.cp-chip.cp-active {{ background-color: #9660f8; border-color: #9660f8; color: #ffffff; }}
+.cp-chip.cp-active {{ background-color: {subtle_selected}; border-color: {stroke_surface}; color: {text}; }}
 .cp-tag {{ background-color: {subtle_selected}; border-radius: 999px; padding: 2px 10px; font-size: 12px; }}
-.cp-pill {{ background-color: #9660f8; {accent_image} color: #ffffff; border-radius: 999px; padding: 3px 10px;
+.cp-pill {{ background-color: {subtle_selected}; color: {text}; border-radius: 999px; padding: 3px 10px;
     font-size: 12px; font-weight: 600; }}
 .cp-dropdown > button {{ background-color: {control}; border: 1px solid {stroke}; border-radius: 6px;
     min-height: 30px; color: {text}; box-shadow: none; }}
@@ -141,7 +143,7 @@ CSS = """
 .cp-cover {{ border-radius: 6px; background-color: {subtle_selected}; }}
 .cp-thumb {{ border-radius: 4px; background-color: {subtle_selected}; }}
 .cp-initials {{ font-size: 30px; font-weight: 800; color: rgba(255,255,255,0.92); }}
-.cp-round-play {{ background-color: #9660f8; border: none; border-radius: 999px; min-width: 32px; min-height: 32px;
+.cp-round-play {{ background-color: {accent}; border: none; border-radius: 999px; min-width: 32px; min-height: 32px;
     padding: 0; color: #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,0.30); {motion} }}
 .cp-round-play:hover {{ background-color: {accent_hover}; }}
 .cp-round-play image {{ color: #ffffff; }}
@@ -160,8 +162,9 @@ CSS = """
     padding: 8px 16px; min-height: 48px; }}
 
 /* Settings-style tiles on the game page */
-.cp-stat-icon {{ background-color: #9660f8; {accent_image} border-radius: 8px; min-width: 36px; min-height: 36px; color: #ffffff; }}
-.cp-stat-icon image {{ color: #ffffff; }}
+.cp-stat-icon {{ background-color: {control}; border: 1px solid {stroke}; border-radius: 8px; min-width: 36px;
+    min-height: 36px; color: {on_neutral}; }}
+.cp-stat-icon image {{ color: {on_neutral}; }}
 
 /* The library grid: the window names its flow children "entry", so style by class */
 .cp-lib-child, .cp-lib-child:hover, .cp-lib-child:focus, .cp-lib-child:focus-within {{
@@ -185,19 +188,83 @@ def rust_glass_on():
     return value.strip().lower() not in ("false", "0", "off", "no")
 
 
-def theme_css(night, glass):
+def read_kdeglobals():
+    parser = configparser.ConfigParser(interpolation=None, strict=False)
+    parser.optionxform = str
+    try:
+        parser.read(KDEGLOBALS, encoding="utf-8")
+    except (configparser.Error, OSError, UnicodeDecodeError):
+        pass
+    return parser
+
+
+# How much of the window the rust-glass lets through: the window is this opaque over the blurred
+# desktop. One value for the whole app, the same as the other ChoutesOS apps use for glass.
+GLASS_OPACITY = {True: 0.80, False: 0.78}
+
+DEFAULT_ACCENT = (150, 96, 248)   # #9660f8, the ChoutesOS accent
+
+
+def system_accent():
+    """The user's accent colour (kdeglobals [General] AccentColor, "r,g,b"), as Settings sets it."""
+    value = read_kdeglobals().get("General", "AccentColor", fallback="")
+    try:
+        rgb = tuple(int(v) for v in value.split(",")[:3])
+        if len(rgb) == 3 and all(0 <= v <= 255 for v in rgb):
+            return rgb
+    except ValueError:
+        pass
+    return DEFAULT_ACCENT
+
+
+def accent_tokens(night):
+    rgb = system_accent()
+    _accent_seen[0] = rgb
+    if rgb == DEFAULT_ACCENT:
+        # the exact shades of Settings and Software
+        return ({"accent": "#9660f8", "accent_hover": "#a475fa", "accent_pressed": "#8550ea", "accent_text": "#c9aeff"}
+                if night else
+                {"accent": "#9660f8", "accent_hover": "#8a5af6", "accent_pressed": "#6a33e0", "accent_text": "#5b24d6"})
+
+    def mix(towards, amount):
+        return "#%02x%02x%02x" % tuple(round(c + (t - c) * amount) for c, t in zip(rgb, towards))
+    white, black = (255, 255, 255), (0, 0, 0)
+    return {"accent": mix(white, 0), "accent_hover": mix(white, 0.12), "accent_pressed": mix(black, 0.12),
+            "accent_text": mix(white, 0.45) if night else mix(black, 0.35)}
+
+
+_accent_seen = [None]
+
+
+def _current_accent():
+    return _accent_seen[0]
+
+
+def animations_on():
+    """The system animation switch: kdeglobals [KDE] AnimationDurationFactor, 0 means off.
+    Settings > Performance turns it off by itself on a weak computer."""
+    try:
+        return float(read_kdeglobals().get("KDE", "AnimationDurationFactor", fallback="1")) > 0
+    except ValueError:
+        return True
+
+
+def theme_css(night, glass, motion=True):
     t = dict(TOKENS[night])
+    t.update(accent_tokens(night))
+    t["backdrop_solid"] = t["backdrop"]
     if glass:
+        r, g, b = (0, 0, 0) if night else (245, 244, 247)
         t.update(
-            backdrop_image=("background-image: radial-gradient(ellipse at 12% 0%, {glow}, transparent 52%), "
-                            "radial-gradient(ellipse at 100% 100%, {glow2}, transparent 48%);").format(**t),
+            backdrop=f"rgba({r},{g},{b},{GLASS_OPACITY[night]})",
+            pane="transparent",
+            backdrop_image="",
             rail_bg="transparent", layer_bg=t["glass_layer"], card_bg=t["glass_card"],
             card_bg_hover=t["glass_card_hover"],
             card_shadow=f"inset 0 1px {t['rim']}, 0 2px 8px {t['shadow']}",
             rim_shadow=f"inset 0 1px {t['rim']}",
             sheen=("background-image: linear-gradient(135deg, rgba(255,255,255,0.10), transparent 45%);"),
-            accent_image="background-image: linear-gradient(135deg, #9660f8, #c040ff);",
-            accent_shadow="0 2px 10px rgba(150,96,248,0.35)",
+            accent_shadow="0 1px 3px rgba(0,0,0,0.30)",
             # the rust-glass spring: a short overshoot
             motion="transition: background-color 250ms cubic-bezier(0.34, 1.36, 0.64, 1), "
                    "box-shadow 250ms ease, opacity 250ms cubic-bezier(0.34, 1.36, 0.64, 1);",
@@ -206,8 +273,10 @@ def theme_css(night, glass):
         t.update(
             backdrop_image="", rail_bg=t["pane"], layer_bg=t["layer"], card_bg=t["card"],
             card_bg_hover=t["card_hover"], card_shadow="none", rim_shadow="none", sheen="",
-            accent_image="", accent_shadow="none", motion="transition: none;",
+            accent_shadow="none", motion="transition: none;",
         )
+    if not motion:
+        t["motion"] = "transition: none;"
     t["success_dark"] = TOKENS[True]["success"]
     return CSS.format(**t)
 
@@ -269,8 +338,9 @@ def hue_class(hue):
             _hue_provider = Gtk.CssProvider()
             Gtk.StyleContext.add_provider_for_display(Gdk.Display.get_default(), _hue_provider,
                                                       Gtk.STYLE_PROVIDER_PRIORITY_USER + 3)
-        css = "".join(f".cp-hue-{h} {{ background-image: linear-gradient(160deg, hsl({h}, 70%, 45%), "
-                      f"hsl({(h + 50) % 360}, 60%, 18%)); }}" for h in sorted(_hues))
+        # a quiet grey with a hint of the title's own hue, so covers stay apart but the page stays black
+        css = "".join(f".cp-hue-{h} {{ background-image: linear-gradient(160deg, hsl({h}, 14%, 30%), "
+                      f"hsl({h}, 10%, 11%)); }}" for h in sorted(_hues))
         _hue_provider.load_from_data(css.encode())
     return f"cp-hue-{hue}"
 
@@ -340,17 +410,22 @@ class ChoutesShell(Gtk.Box):
         self.show("home")
 
     # ---------- theme ----------
+    def theme_state(self):
+        return rust_glass_on(), animations_on(), system_accent()
+
     def apply_theme(self):
-        self.glass = rust_glass_on()
-        self.provider.load_from_data(theme_css(self.style_manager.get_dark(), self.glass).encode())
+        self.glass, self.motion, _accent = self.theme_state()
+        self.provider.load_from_data(theme_css(self.style_manager.get_dark(), self.glass, self.motion).encode())
+        # with the system animations off nothing in the window moves
+        Gtk.Settings.get_default().set_property("gtk-enable-animations", self.motion)
         if hasattr(self, "stack"):
-            self.stack.set_transition_duration(167 if self.glass else 0)
+            self.stack.set_transition_duration(167 if self.glass and self.motion else 0)
 
     def on_kdeglobals_changed(self, _monitor, _file, _other, event):
         if event in (Gio.FileMonitorEvent.CHANGES_DONE_HINT, Gio.FileMonitorEvent.CREATED,
                      Gio.FileMonitorEvent.DELETED, Gio.FileMonitorEvent.RENAMED,
                      Gio.FileMonitorEvent.MOVED_IN):
-            if rust_glass_on() != self.glass:
+            if self.theme_state() != (self.glass, self.motion, _current_accent()):
                 self.apply_theme()
 
     # ---------- layout helpers ----------
@@ -401,7 +476,10 @@ class ChoutesShell(Gtk.Box):
         content = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4,
                           halign=Gtk.Align.CENTER, valign=Gtk.Align.CENTER)
         content.append(new_icon_image(f"{icon}.svg", 20))
-        content.append(Gtk.Label(label=text))
+        # a long name (Malay, German...) wraps to a second line instead of widening the rail
+        label = Gtk.Label(label=text, wrap=True, justify=Gtk.Justification.CENTER, max_width_chars=9)
+        label.set_wrap_mode(Pango.WrapMode.WORD_CHAR)
+        content.append(label)
         overlay.set_child(content)
         pill = Gtk.Box(halign=Gtk.Align.START, valign=Gtk.Align.CENTER)
         pill.add_css_class("cp-rail-pill")
@@ -435,7 +513,7 @@ class ChoutesShell(Gtk.Box):
         rail.append(lib)
         rail.append(Gtk.Box(vexpand=True))
         rail.append(self.rail_item(None, "tritron-launcher-add-symbolic", _("Add game"), self.win.on_button_add_clicked))
-        rail.append(self.rail_item(None, "tritron-launcher-settings-symbolic", _("Settings"), self.win.on_button_settings_clicked))
+        rail.append(self.rail_item(None, "tritron-launcher-proton-symbolic", _("Proton Manager"), self.win.on_button_proton_clicked))
         return rail
 
     def build_header(self):

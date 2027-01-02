@@ -8,7 +8,6 @@ their artwork is unchanged.
 - tritron-launcher-add-symbolic.svg
 - tritron-launcher-kill-symbolic.svg
 - tritron-launcher-play-symbolic.svg
-- tritron-launcher-settings-symbolic.svg
 - tritron-launcher-stop-symbolic.svg
 
 License: https://creativecommons.org/licenses/by/4.0/
@@ -16,4 +15,5 @@ Copyright (c) 2026 Felix Ribeiro (Faugus Launcher assets)
 
 The Tritron Launcher app icon (tritron-launcher.svg, tritron-launcher-mono.svg and
 tritron-launcher-raster.png) is original ChoutesOS artwork and replaces the
-Faugus Launcher app icon. It is released under the same CC BY 4.0 license.
+Faugus Launcher app icon. It is released under the same CC BY 4.0 license, and so is
+the Proton Manager icon (tritron-launcher-proton-symbolic.svg).

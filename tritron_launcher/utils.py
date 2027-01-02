@@ -3941,3 +3941,36 @@ class TritronLauncherMessage:
 
     def run(self):
         self.loop.run()
+
+
+def request_blur_behind(window):
+    """Ask KWin to blur the desktop behind the window, so the see-through rust-glass window reads
+    as glass. On X11 this is the _KDE_NET_WM_BLUR_BEHIND_REGION property (empty: the whole
+    window). GTK has no way to ask for it on Wayland; there the ChoutesOS window effect has to blur
+    windows of class com.choutes.TritronLauncher."""
+    try:
+        gi.require_version("GdkX11", "4.0")
+        from gi.repository import GdkX11
+    except (ImportError, ValueError):
+        return
+    surface = window.get_surface()
+    if not isinstance(surface, GdkX11.X11Surface):
+        return
+    try:
+        xlib = ctypes.CDLL("libX11.so.6")
+    except OSError:
+        return
+    xlib.XOpenDisplay.restype = ctypes.c_void_p
+    xlib.XOpenDisplay.argtypes = [ctypes.c_char_p]
+    xlib.XInternAtom.restype = ctypes.c_ulong
+    xlib.XInternAtom.argtypes = [ctypes.c_void_p, ctypes.c_char_p, ctypes.c_int]
+    xlib.XChangeProperty.argtypes = [ctypes.c_void_p, ctypes.c_ulong, ctypes.c_ulong, ctypes.c_ulong,
+                                     ctypes.c_int, ctypes.c_int, ctypes.c_void_p, ctypes.c_int]
+    xlib.XCloseDisplay.argtypes = [ctypes.c_void_p]
+    display = xlib.XOpenDisplay(None)
+    if not display:
+        return
+    atom = xlib.XInternAtom(display, b"_KDE_NET_WM_BLUR_BEHIND_REGION", 0)
+    cardinal = xlib.XInternAtom(display, b"CARDINAL", 0)
+    xlib.XChangeProperty(display, surface.get_xid(), atom, cardinal, 32, 0, None, 0)  # 0 = PropModeReplace
+    xlib.XCloseDisplay(display)  # closing flushes the request

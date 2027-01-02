@@ -43,7 +43,7 @@ SHELF_PADDING = 120
 SHELF_FADE_START = 140
 SHELF_FADE_END = 140
 SHELF_ZOOM = 1.1
-TOP_BAR_ORDER = "search,categories,add,clock,settings,sort,kill"
+TOP_BAR_ORDER = "search,categories,add,clock,proton,sort,kill"
 
 LAUNCHER_EXE_PATHS = {
     "amazon": "drive_c/users/steamuser/AppData/Local/Amazon Games/App/Amazon Games.exe",
@@ -261,6 +261,8 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
         super().__init__(application=app, title="Tritron Launcher")
         apply_titlebar_preference(self)
         self.add_css_class("main-window")
+        self.add_css_class("tritron-main")
+        self.connect("realize", lambda win: request_blur_behind(win))
         self.connect("close-request", self.on_close)
         self.cover_textures = TextureCache(build_cover_texture, cover_identity)
         self.icon_textures = TextureCache(build_icon_texture, icon_identity)
@@ -1747,7 +1749,7 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
         self.stack_main.set_transition_duration(ANIMATION_MS)
 
         self.button_add = self.create_main_button("tritron-launcher-add-symbolic", self.on_button_add_clicked)
-        self.button_settings = self.create_main_button("tritron-launcher-settings-symbolic", self.on_button_settings_clicked)
+        self.button_proton = self.create_main_button("tritron-launcher-proton-symbolic", self.on_button_proton_clicked, _("Proton Manager"))
         self.button_kill = self.create_main_button("tritron-launcher-kill-symbolic", self.on_button_kill_clicked, _("Kill all running games"))
         self.button_play = self.create_main_button("tritron-launcher-play-symbolic", self.on_button_play_clicked)
         self.play_icon = "tritron-launcher-play-symbolic"
@@ -2049,7 +2051,7 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
             self.entry_search.set_hexpand(True)
 
             grid_controls.attach(self.button_add,   0, 0, 1, 1)
-            grid_controls.attach(self.button_settings,   1, 0, 1, 1)
+            grid_controls.attach(self.button_proton,   1, 0, 1, 1)
             grid_controls.attach(self.entry_search, 2, 0, 1, 1)
             grid_controls.attach(self.button_kill,       3, 0, 1, 1)
             grid_controls.attach(self.button_play,  4, 0, 1, 1)
@@ -4700,9 +4702,9 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
 
         self.entry_search.set_size_request(170, 40)
         for widget in (self.search_revealer, self.button_search, self.button_category, self.button_add,
-                       self.label_clock, self.button_settings, self.button_sort, self.button_kill):
+                       self.label_clock, self.button_proton, self.button_sort, self.button_kill):
             widget.set_valign(Gtk.Align.CENTER)
-        for button in (self.button_search, self.button_kill, self.button_settings, self.button_add):
+        for button in (self.button_search, self.button_kill, self.button_proton, self.button_add):
             button.set_size_request(40, 40)
 
         self.top_bar_items = {
@@ -4710,7 +4712,7 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
             "categories": self.button_category,
             "add": self.button_add,
             "clock": self.label_clock,
-            "settings": self.button_settings,
+            "proton": self.button_proton,
             "sort": self.button_sort,
             "kill": self.button_kill,
         }
@@ -4775,7 +4777,9 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
             self._clock_source = None
 
     def top_bar_order_keys(self):
-        keys = [key for key in self.top_bar_order.split(",") if key in self.top_bar_items]
+        # "settings" was the place of the old Settings button, which is now Proton Manager
+        keys = ["proton" if key == "settings" else key for key in self.top_bar_order.split(",")]
+        keys = [key for key in keys if key in self.top_bar_items]
         keys = list(dict.fromkeys(keys))
         return keys + [key for key in self.top_bar_items if key not in keys]
 
@@ -6365,14 +6369,10 @@ class Main(Gtk.ApplicationWindow, HiDpiMixin):
 
         self.play_or_notify(game)
 
-    def on_button_settings_clicked(self, widget):
-        """Tritron Launcher settings are a page of the Settings app."""
-        exe = shutil.which("choutes-settings")
-        if exe:
-            subprocess.Popen([exe, "--page", "gaming/tritron-launcher"], stdin=subprocess.DEVNULL,
-                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
-        else:
-            show_message_dialog(_("Settings is not installed."), parent=self)
+    def on_button_proton_clicked(self, widget):
+        """Proton Manager: install, search and remove Proton builds. Every other setting is in
+        the Settings app (Gaming > Tritron Launcher)."""
+        self.open_tool("proton-manager")
 
     def watch_config(self):
         """Follow changes the Settings app makes to config.json and envar.json."""

@@ -8,13 +8,13 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tritron-launcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 22:58+0000\n"
+"POT-Creation-Date: 2027-01-01 15:25+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #: tritron_launcher/backup.py:177 tritron_launcher/backup.py:326
@@ -25,17 +25,18 @@ msgstr ""
 msgid "Game"
 msgstr ""
 
-#: tritron_launcher/backup.py:204 tritron_launcher/backup.py:368 tritron_launcher/launcher.py:9994
+#: tritron_launcher/backup.py:204 tritron_launcher/backup.py:368
+#: tritron_launcher/launcher.py:9009
 msgid "Prefix"
 msgstr ""
 
-#: tritron_launcher/backup.py:209 tritron_launcher/backup.py:393 tritron_launcher/launcher.py:3297
-#: tritron_launcher/launcher.py:3326
+#: tritron_launcher/backup.py:209 tritron_launcher/backup.py:393
+#: tritron_launcher/launcher.py:3332 tritron_launcher/launcher.py:3361
 msgid "Size"
 msgstr ""
 
-#: tritron_launcher/backup.py:221 tritron_launcher/backup.py:284 tritron_launcher/backup.py:405
-#: tritron_launcher/backup.py:534
+#: tritron_launcher/backup.py:221 tritron_launcher/backup.py:284
+#: tritron_launcher/backup.py:405 tritron_launcher/backup.py:534
 msgid "Total:"
 msgstr ""
 
@@ -47,12 +48,13 @@ msgstr ""
 msgid "Shortcuts"
 msgstr ""
 
-#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:8105
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209
 msgid "Proton"
 msgstr ""
 
-#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209 tritron_launcher/launcher.py:9915
-#: tritron_launcher/launcher.py:9951 tritron_launcher/utils.py:2880
+#: tritron_launcher/backup.py:606 tritron_launcher/backup.py:1209
+#: tritron_launcher/launcher.py:8930 tritron_launcher/launcher.py:8966
+#: tritron_launcher/utils.py:2847
 msgid "Path"
 msgstr ""
 
@@ -108,23 +110,26 @@ msgstr ""
 msgid "Sunday"
 msgstr ""
 
-#: tritron_launcher/backup.py:779 tritron_launcher/backup.py:1114 tritron_launcher/launcher.py:3375
-#: tritron_launcher/launcher.py:8210 tritron_launcher/launcher.py:8937 tritron_launcher/launcher.py:9068
-#: tritron_launcher/launcher.py:9598 tritron_launcher/launcher.py:9654 tritron_launcher/launcher.py:10076
-#: tritron_launcher/launcher.py:10610 tritron_launcher/proton_manager.py:401
-#: tritron_launcher/proton_manager.py:490 tritron_launcher/shortcut.py:76 tritron_launcher/utils.py:1270
-#: tritron_launcher/utils.py:1281
+#: tritron_launcher/backup.py:779 tritron_launcher/backup.py:1114
+#: tritron_launcher/launcher.py:3410 tritron_launcher/launcher.py:8105
+#: tritron_launcher/launcher.py:8236 tritron_launcher/launcher.py:8731
+#: tritron_launcher/launcher.py:9091 tritron_launcher/launcher.py:9637
+#: tritron_launcher/proton_manager.py:686
+#: tritron_launcher/proton_manager.py:777 tritron_launcher/shortcut.py:76
+#: tritron_launcher/utils.py:1270 tritron_launcher/utils.py:1281
 msgid "Cancel"
 msgstr ""
 
-#: tritron_launcher/backup.py:783 tritron_launcher/backup.py:1118 tritron_launcher/backup.py:1306
-#: tritron_launcher/launcher.py:8214 tritron_launcher/launcher.py:8734 tritron_launcher/launcher.py:8941
-#: tritron_launcher/launcher.py:10080 tritron_launcher/launcher.py:10606 tritron_launcher/shortcut.py:80
+#: tritron_launcher/backup.py:783 tritron_launcher/backup.py:1118
+#: tritron_launcher/backup.py:1306 tritron_launcher/launcher.py:6425
+#: tritron_launcher/launcher.py:8109 tritron_launcher/launcher.py:9095
+#: tritron_launcher/launcher.py:9633 tritron_launcher/shortcut.py:80
 #: tritron_launcher/utils.py:1623
 msgid "Ok"
 msgstr ""
 
-#: tritron_launcher/backup.py:825 tritron_launcher/backup.py:856 tritron_launcher/utils.py:2274
+#: tritron_launcher/backup.py:825 tritron_launcher/backup.py:856
+#: tritron_launcher/utils.py:2241
 msgid "Disabled"
 msgstr ""
 
@@ -156,15 +161,17 @@ msgstr ""
 msgid "Do you want to save the backup settings?"
 msgstr ""
 
-#: tritron_launcher/backup.py:962 tritron_launcher/backup.py:1320 tritron_launcher/launcher.py:1532
-#: tritron_launcher/launcher.py:3079 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5387
-#: tritron_launcher/launcher.py:7372 tritron_launcher/launcher.py:8734
+#: tritron_launcher/backup.py:962 tritron_launcher/backup.py:1320
+#: tritron_launcher/launcher.py:1562 tritron_launcher/launcher.py:3114
+#: tritron_launcher/launcher.py:4011 tritron_launcher/launcher.py:5424
+#: tritron_launcher/launcher.py:6425 tritron_launcher/launcher.py:7448
 msgid "Yes"
 msgstr ""
 
-#: tritron_launcher/backup.py:963 tritron_launcher/backup.py:1321 tritron_launcher/launcher.py:1533
-#: tritron_launcher/launcher.py:3080 tritron_launcher/launcher.py:3976 tritron_launcher/launcher.py:5388
-#: tritron_launcher/launcher.py:7373 tritron_launcher/launcher.py:8735
+#: tritron_launcher/backup.py:963 tritron_launcher/backup.py:1321
+#: tritron_launcher/launcher.py:1563 tritron_launcher/launcher.py:3115
+#: tritron_launcher/launcher.py:4011 tritron_launcher/launcher.py:5425
+#: tritron_launcher/launcher.py:6426 tritron_launcher/launcher.py:7449
 msgid "No"
 msgstr ""
 
@@ -188,11 +195,12 @@ msgstr ""
 msgid "Failed to restore backup:"
 msgstr ""
 
-#: tritron_launcher/backup.py:1304 tritron_launcher/backup.py:1318 tritron_launcher/launcher.py:8675
+#: tritron_launcher/backup.py:1304 tritron_launcher/backup.py:1318
+#: tritron_launcher/launcher.py:6424 tritron_launcher/launcher.py:6450
 msgid "Restore Backup"
 msgstr ""
 
-#: tritron_launcher/backup.py:1317 tritron_launcher/launcher.py:8721
+#: tritron_launcher/backup.py:1317 tritron_launcher/launcher.py:6487
 msgid "Are you sure you want to overwrite the settings?"
 msgstr ""
 
@@ -216,1402 +224,1345 @@ msgstr ""
 msgid "Backup failed."
 msgstr ""
 
+#: tritron_launcher/home.py:491
+msgid "Home"
+msgstr ""
+
+#: tritron_launcher/home.py:492 tritron_launcher/home.py:884
+#: tritron_launcher/home.py:980
+msgid "Library"
+msgstr ""
+
+#: tritron_launcher/home.py:503 tritron_launcher/home.py:823
+#: tritron_launcher/home.py:985 tritron_launcher/launcher.py:8760
+msgid "Add game"
+msgstr ""
+
+#: tritron_launcher/home.py:504 tritron_launcher/launcher.py:1750
+#: tritron_launcher/launcher.py:6401
+msgid "Proton Manager"
+msgstr ""
+
+#: tritron_launcher/home.py:510
+msgid "Search your games"
+msgstr ""
+
+#: tritron_launcher/home.py:598
+msgid "Linux"
+msgstr ""
+
+#: tritron_launcher/home.py:601
+msgid "Windows"
+msgstr ""
+
+#: tritron_launcher/home.py:626 tritron_launcher/home.py:689
+#: tritron_launcher/home.py:730 tritron_launcher/launcher.py:4160
+#: tritron_launcher/utils.py:3854
+msgid "Stop"
+msgstr ""
+
+#: tritron_launcher/home.py:626 tritron_launcher/home.py:689
+#: tritron_launcher/launcher.py:4164
+msgid "Play"
+msgstr ""
+
+#: tritron_launcher/home.py:633
+msgid "More options"
+msgstr ""
+
+#: tritron_launcher/home.py:677 tritron_launcher/home.py:703
+msgid "Playing"
+msgstr ""
+
+#: tritron_launcher/home.py:724 tritron_launcher/home.py:909
+msgid "Playing now"
+msgstr ""
+
+#: tritron_launcher/home.py:726 tritron_launcher/home.py:854
+msgid "Details"
+msgstr ""
+
+#: tritron_launcher/home.py:740
+msgid "Now playing"
+msgstr ""
+
+#: tritron_launcher/home.py:748 tritron_launcher/launcher.py:4389
+#: tritron_launcher/launcher.py:4406
+msgid "Less than a minute"
+msgstr ""
+
+#: tritron_launcher/home.py:748 tritron_launcher/home.py:775
+msgid "Not played yet"
+msgstr ""
+
+#: tritron_launcher/home.py:751 tritron_launcher/launcher.py:4129
+#: tritron_launcher/launcher.py:5375
+msgid "Never played"
+msgstr ""
+
+#: tritron_launcher/home.py:764
+msgid "Continue playing"
+msgstr ""
+
+#: tritron_launcher/home.py:764
+msgid "Ready to play"
+msgstr ""
+
+#: tritron_launcher/home.py:771
+msgid "Jump back in"
+msgstr ""
+
+#: tritron_launcher/home.py:772 tritron_launcher/home.py:997
+msgid "Most played"
+msgstr ""
+
+#: tritron_launcher/home.py:774
+msgid "Recently added"
+msgstr ""
+
+#: tritron_launcher/home.py:775
+msgid "New in your library"
+msgstr ""
+
+#: tritron_launcher/home.py:787
+msgid "See all"
+msgstr ""
+
+#: tritron_launcher/home.py:821
+msgid "Your library is empty"
+msgstr ""
+
+#: tritron_launcher/home.py:822
+msgid "Add a Windows or Linux game and it will show up here."
+msgstr ""
+
+#: tritron_launcher/home.py:849
+msgid "Last played {}"
+msgstr ""
+
+#: tritron_launcher/home.py:881
+msgid "Back"
+msgstr ""
+
+#: tritron_launcher/home.py:915 tritron_launcher/launcher.py:4218
+msgid "Edit"
+msgstr ""
+
+#: tritron_launcher/home.py:931
+msgid "Artwork"
+msgstr ""
+
+#: tritron_launcher/home.py:937
+msgid "Your stats"
+msgstr ""
+
+#: tritron_launcher/home.py:939 tritron_launcher/launcher.py:1768
+#: tritron_launcher/launcher.py:4512
+msgid "Playtime"
+msgstr ""
+
+#: tritron_launcher/home.py:940 tritron_launcher/launcher.py:1769
+#: tritron_launcher/launcher.py:5374
+msgid "Last played"
+msgstr ""
+
+#: tritron_launcher/home.py:941
+msgid "Runs with"
+msgstr ""
+
+#: tritron_launcher/home.py:943 tritron_launcher/launcher.py:4229
+#: tritron_launcher/launcher.py:5358
+msgid "Category"
+msgstr ""
+
+#: tritron_launcher/home.py:943 tritron_launcher/launcher.py:2174
+#: tritron_launcher/launcher.py:2175 tritron_launcher/launcher.py:3076
+#: tritron_launcher/launcher.py:3096 tritron_launcher/launcher.py:4168
+#: tritron_launcher/launcher.py:4179 tritron_launcher/launcher.py:5496
+msgid "None"
+msgstr ""
+
+#: tritron_launcher/home.py:997
+msgid "Recently played"
+msgstr ""
+
+#: tritron_launcher/home.py:997
+msgid "A–Z"
+msgstr ""
+
+#: tritron_launcher/home.py:1003
+msgid "All games"
+msgstr ""
+
+#: tritron_launcher/home.py:1010
+msgid "No games match your search."
+msgstr ""
+
+#: tritron_launcher/home.py:1052 tritron_launcher/launcher.py:1541
+#: tritron_launcher/launcher.py:1780 tritron_launcher/launcher.py:2159
+#: tritron_launcher/launcher.py:2180 tritron_launcher/launcher.py:2998
+#: tritron_launcher/launcher.py:3076 tritron_launcher/launcher.py:3097
+#: tritron_launcher/launcher.py:3160
+msgid "All"
+msgstr ""
+
+#: tritron_launcher/home.py:1064
+msgid "game"
+msgstr ""
+
+#: tritron_launcher/home.py:1064
+msgid "games"
+msgstr ""
+
 #: tritron_launcher/keyboard.py:34
 msgid "Virtual Keyboard"
 msgstr ""
 
-#: tritron_launcher/launcher.py:1511 tritron_launcher/launcher.py:1750 tritron_launcher/launcher.py:2124
-#: tritron_launcher/launcher.py:2145 tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
-#: tritron_launcher/launcher.py:3062 tritron_launcher/launcher.py:3125
-msgid "All"
-msgstr ""
-
-#: tritron_launcher/launcher.py:1513 tritron_launcher/launcher.py:1752 tritron_launcher/launcher.py:2138
-#: tritron_launcher/launcher.py:2963 tritron_launcher/launcher.py:3041
+#: tritron_launcher/launcher.py:1543 tritron_launcher/launcher.py:1782
+#: tritron_launcher/launcher.py:2173 tritron_launcher/launcher.py:2998
+#: tritron_launcher/launcher.py:3076
 msgid "Uncategorized"
 msgstr ""
 
-#: tritron_launcher/launcher.py:1530
+#: tritron_launcher/launcher.py:1560
 msgid "Are you sure you want to quit?"
 msgstr ""
 
-#: tritron_launcher/launcher.py:1539
+#: tritron_launcher/launcher.py:1569
 msgid "An installation is in progress."
 msgstr ""
 
-#: tritron_launcher/launcher.py:1542
+#: tritron_launcher/launcher.py:1572
 msgid "A backup is in progress."
 msgstr ""
 
-#: tritron_launcher/launcher.py:1721
+#: tritron_launcher/launcher.py:1751
 msgid "Kill all running games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:1727
+#: tritron_launcher/launcher.py:1757
 msgid "Filter..."
 msgstr ""
 
-#: tritron_launcher/launcher.py:1737
+#: tritron_launcher/launcher.py:1767
 msgid "Alphabetical"
 msgstr ""
 
-#: tritron_launcher/launcher.py:1738 tritron_launcher/launcher.py:4477
-msgid "Playtime"
-msgstr ""
-
-#: tritron_launcher/launcher.py:1739 tritron_launcher/launcher.py:5337
-msgid "Last played"
-msgstr ""
-
-#: tritron_launcher/launcher.py:1740 tritron_launcher/launcher.py:3255
+#: tritron_launcher/launcher.py:1770 tritron_launcher/launcher.py:3290
 msgid "Custom"
 msgstr ""
 
-#: tritron_launcher/launcher.py:2139 tritron_launcher/launcher.py:2140 tritron_launcher/launcher.py:3041
-#: tritron_launcher/launcher.py:3061 tritron_launcher/launcher.py:4133 tritron_launcher/launcher.py:4144
-#: tritron_launcher/launcher.py:5459
-msgid "None"
-msgstr ""
-
-#: tritron_launcher/launcher.py:2986
+#: tritron_launcher/launcher.py:3021
 msgid "Manage categories"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3020
+#: tritron_launcher/launcher.py:3055
 msgid "Manage Categories"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3076 tritron_launcher/launcher.py:3947
+#: tritron_launcher/launcher.py:3111 tritron_launcher/launcher.py:3982
 msgid "Are you sure you want to delete?"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3077 tritron_launcher/launcher.py:4184
+#: tritron_launcher/launcher.py:3112 tritron_launcher/launcher.py:4219
 msgid "Delete"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3252 tritron_launcher/launcher.py:3265 tritron_launcher/launcher.py:3272
-#: tritron_launcher/launcher.py:8062 tritron_launcher/launcher.py:8123 tritron_launcher/launcher.py:10013
-#: tritron_launcher/shortcut.py:51 tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2270
-#: tritron_launcher/utils.py:3054
+#: tritron_launcher/launcher.py:3287 tritron_launcher/launcher.py:3300
+#: tritron_launcher/launcher.py:3307 tritron_launcher/launcher.py:9028
+#: tritron_launcher/proton_manager.py:291 tritron_launcher/shortcut.py:51
+#: tritron_launcher/utils.py:2196 tritron_launcher/utils.py:2237
+#: tritron_launcher/utils.py:3021
 msgid "Default"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3253
+#: tritron_launcher/launcher.py:3288
 msgid "Accent color"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3254
+#: tritron_launcher/launcher.py:3289
 msgid "Dominant color"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3257
+#: tritron_launcher/launcher.py:3292
 msgid "Background color"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3266
+#: tritron_launcher/launcher.py:3301
 msgid "Light"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3267
+#: tritron_launcher/launcher.py:3302
 msgid "Dark"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3269
+#: tritron_launcher/launcher.py:3304
 msgid "Color Scheme"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3272
+#: tritron_launcher/launcher.py:3307
 msgid "Accent Color"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3273 tritron_launcher/launcher.py:3274
+#: tritron_launcher/launcher.py:3308 tritron_launcher/launcher.py:3309
 msgid "Background"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3274
+#: tritron_launcher/launcher.py:3309
 msgid "Widgets"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3274
+#: tritron_launcher/launcher.py:3309
 msgid "Text/Icon"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3275 tritron_launcher/launcher.py:3340
+#: tritron_launcher/launcher.py:3310 tritron_launcher/launcher.py:3375
 msgid "Overview"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3276 tritron_launcher/launcher.py:8930 tritron_launcher/launcher.py:9871
-#: tritron_launcher/launcher.py:9897 tritron_launcher/launcher.py:9929 tritron_launcher/shortcut.py:41
+#: tritron_launcher/launcher.py:3311 tritron_launcher/launcher.py:8098
+#: tritron_launcher/launcher.py:8886 tritron_launcher/launcher.py:8912
+#: tritron_launcher/launcher.py:8944 tritron_launcher/shortcut.py:41
 msgid "Title"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3277
+#: tritron_launcher/launcher.py:3312
 msgid "Title outline"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3278
+#: tritron_launcher/launcher.py:3313
 msgid "Details text"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3279
+#: tritron_launcher/launcher.py:3314
 msgid "Details background"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3280
+#: tritron_launcher/launcher.py:3315
 msgid "Details border"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3292
+#: tritron_launcher/launcher.py:3327
 msgid "Above"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3293
+#: tritron_launcher/launcher.py:3328
 msgid "Below"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3296 tritron_launcher/launcher.py:3324
+#: tritron_launcher/launcher.py:3331 tritron_launcher/launcher.py:3359
 msgid "Position"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3302
+#: tritron_launcher/launcher.py:3337
 msgid "Top"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3302
+#: tritron_launcher/launcher.py:3337
 msgid "Middle"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3302
+#: tritron_launcher/launcher.py:3337
 msgid "Bottom"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3304
+#: tritron_launcher/launcher.py:3339
 msgid "Sets how games are positioned on the screen"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3306
+#: tritron_launcher/launcher.py:3341
 msgid "Vertical"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3307
+#: tritron_launcher/launcher.py:3342
 msgid "Horizontal"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3308
+#: tritron_launcher/launcher.py:3343
 msgid "Sets how games are scrolled through"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3310
+#: tritron_launcher/launcher.py:3345
 msgid "Carousel"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3311
+#: tritron_launcher/launcher.py:3346
 msgid "Shelf"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3325
+#: tritron_launcher/launcher.py:3360
 msgid "Orientation"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3327
+#: tritron_launcher/launcher.py:3362
 msgid "Style"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3331
+#: tritron_launcher/launcher.py:3366
 msgid "Layout"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3337
+#: tritron_launcher/launcher.py:3372
 msgid "Labels"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3337
+#: tritron_launcher/launcher.py:3372
 msgid "Displays the game title below the cover"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3338
+#: tritron_launcher/launcher.py:3373
 msgid "Platform icons"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3338
+#: tritron_launcher/launcher.py:3373
 msgid "Displays the platform icon on each game"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3339
+#: tritron_launcher/launcher.py:3374
 msgid "Banner"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3339 tritron_launcher/launcher.py:3668
+#: tritron_launcher/launcher.py:3374 tritron_launcher/launcher.py:3703
 msgid "Displays a banner for the currently selected game"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3340
+#: tritron_launcher/launcher.py:3375
 msgid ""
 "Displays a panel with the game title, categories, playtime, and last played "
 "date"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3341
+#: tritron_launcher/launcher.py:3376
 msgid "Hidden games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3341
+#: tritron_launcher/launcher.py:3376
 msgid "Displays hidden games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3341
+#: tritron_launcher/launcher.py:3376
 msgid "Ctrl+H toggles hidden games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3342
+#: tritron_launcher/launcher.py:3377
 msgid "Auto-hide"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3342
+#: tritron_launcher/launcher.py:3377
 msgid "Automatically hides widgets"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3343
+#: tritron_launcher/launcher.py:3378
 msgid "Filter"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3343
+#: tritron_launcher/launcher.py:3378
 msgid "Displays a button to filter games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3343
+#: tritron_launcher/launcher.py:3378
 msgid "Ctrl+F opens the filter"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3344 tritron_launcher/launcher.py:5321
+#: tritron_launcher/launcher.py:3379 tritron_launcher/launcher.py:5358
 msgid "Categories"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3344
+#: tritron_launcher/launcher.py:3379
 msgid "Displays a button to manage game categories"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3345
+#: tritron_launcher/launcher.py:3380
 msgid "Clock"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3345
+#: tritron_launcher/launcher.py:3380
 msgid "Displays a clock"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3346
+#: tritron_launcher/launcher.py:3381
 msgid "Sort"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3346
+#: tritron_launcher/launcher.py:3381
 msgid "Displays a button to change the game sorting order"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3347
+#: tritron_launcher/launcher.py:3382
 msgid "Kill"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3347
+#: tritron_launcher/launcher.py:3382
 msgid "Displays a button to kill all running games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3353
+#: tritron_launcher/launcher.py:3388
 msgid "Display"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3378
+#: tritron_launcher/launcher.py:3413
 msgid "Done"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3390
+#: tritron_launcher/launcher.py:3425
 msgid "Restore Defaults"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3531
+#: tritron_launcher/launcher.py:3566
 msgid "Opacity"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3669
+#: tritron_launcher/launcher.py:3704
 msgid "Covers or Showcase mode with SteamGridDB"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3678
+#: tritron_launcher/launcher.py:3713
 msgid "Maximum Rows"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3678
+#: tritron_launcher/launcher.py:3713
 msgid "Maximum Columns"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3832
+#: tritron_launcher/launcher.py:3867
 msgid "Shut down"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3833
+#: tritron_launcher/launcher.py:3868
 msgid "Reboot"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3834
+#: tritron_launcher/launcher.py:3869
 msgid "Close Tritron Launcher"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3949
+#: tritron_launcher/launcher.py:3984
 msgid "Uninstall the game"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3954
+#: tritron_launcher/launcher.py:3989
 msgid "Delete the prefix:"
 msgstr ""
 
-#: tritron_launcher/launcher.py:3961
+#: tritron_launcher/launcher.py:3996
 #, python-format
 msgid "WARNING: This prefix is used by %d other games."
 msgstr ""
 
-#: tritron_launcher/launcher.py:3963
+#: tritron_launcher/launcher.py:3998
 msgid "WARNING: This prefix is used by 1 other game."
 msgstr ""
 
-#: tritron_launcher/launcher.py:4080
+#: tritron_launcher/launcher.py:4115
 msgid "Playtime: {}"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4088
+#: tritron_launcher/launcher.py:4123
 msgid "Playing for: {}"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4093
+#: tritron_launcher/launcher.py:4128
 msgid "Last played: {}"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4094 tritron_launcher/launcher.py:5338
-msgid "Never played"
-msgstr ""
-
-#: tritron_launcher/launcher.py:4122
+#: tritron_launcher/launcher.py:4157
 msgid "Remove from hidden"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4122
+#: tritron_launcher/launcher.py:4157
 msgid "Hide"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4125 tritron_launcher/utils.py:3880
-msgid "Stop"
-msgstr ""
-
-#: tritron_launcher/launcher.py:4127
+#: tritron_launcher/launcher.py:4162
 msgid "Play with logs"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4129
-msgid "Play"
-msgstr ""
-
-#: tritron_launcher/launcher.py:4183
-msgid "Edit"
-msgstr ""
-
-#: tritron_launcher/launcher.py:4187
+#: tritron_launcher/launcher.py:4222
 msgid "Repair"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4188 tritron_launcher/launcher.py:5385
+#: tritron_launcher/launcher.py:4223 tritron_launcher/launcher.py:5422
 msgid "Uninstall"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4191
+#: tritron_launcher/launcher.py:4226
 msgid "Duplicate"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4194 tritron_launcher/launcher.py:5321
-msgid "Category"
-msgstr ""
-
-#: tritron_launcher/launcher.py:4196
+#: tritron_launcher/launcher.py:4231
 msgid "Open game location"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4199
+#: tritron_launcher/launcher.py:4234
 msgid "Open prefix location"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4202
+#: tritron_launcher/launcher.py:4237
 msgid "Show logs"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4209
+#: tritron_launcher/launcher.py:4244
 msgid "Run file in the prefix"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4223
+#: tritron_launcher/launcher.py:4258
 msgid "Clear recent"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4226 tritron_launcher/launcher.py:4274
+#: tritron_launcher/launcher.py:4261 tritron_launcher/launcher.py:4309
 msgid "Recent"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4344
+#: tritron_launcher/launcher.py:4379
 msgid "{} hour"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4344
+#: tritron_launcher/launcher.py:4379
 msgid "{} hours"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4347
+#: tritron_launcher/launcher.py:4382
 msgid "{} minute"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4347
+#: tritron_launcher/launcher.py:4382
 msgid "{} minutes"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4354 tritron_launcher/launcher.py:4371
-msgid "Less than a minute"
-msgstr ""
-
-#: tritron_launcher/launcher.py:4403
+#: tritron_launcher/launcher.py:4438
 msgid "Just now"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4408
+#: tritron_launcher/launcher.py:4443
 msgid "A minute ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4409
+#: tritron_launcher/launcher.py:4444
 msgid "{} minutes ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4414
+#: tritron_launcher/launcher.py:4449
 msgid "An hour ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4415
+#: tritron_launcher/launcher.py:4450
 msgid "{} hours ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4420
+#: tritron_launcher/launcher.py:4455
 msgid "Yesterday"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4421
+#: tritron_launcher/launcher.py:4456
 msgid "{} days ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4426
+#: tritron_launcher/launcher.py:4461
 msgid "A week ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4427
+#: tritron_launcher/launcher.py:4462
 msgid "{} weeks ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4432
+#: tritron_launcher/launcher.py:4467
 msgid "A month ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4433
+#: tritron_launcher/launcher.py:4468
 msgid "{} months ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4437
+#: tritron_launcher/launcher.py:4472
 msgid "A year ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:4438
+#: tritron_launcher/launcher.py:4473
 msgid "{} years ago"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5326
+#: tritron_launcher/launcher.py:5363
 msgid "Playing for"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5336
+#: tritron_launcher/launcher.py:5373
 msgid "%B %-d"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5336
+#: tritron_launcher/launcher.py:5373
 msgid "%B %-d, %Y"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5384
+#: tritron_launcher/launcher.py:5421
 #, python-format
 msgid "Uninstall %s?"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5396
+#: tritron_launcher/launcher.py:5433
 #, python-format
 msgid "Failed to uninstall %s"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5555
+#: tritron_launcher/launcher.py:5592
 msgid "Select a file to run in the prefix"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5598
+#: tritron_launcher/launcher.py:5635
 #, python-format
 msgid "%s Logs"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5635 tritron_launcher/utils.py:1617
+#: tritron_launcher/launcher.py:5672 tritron_launcher/utils.py:1617
 msgid "Copy to clipboard"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5639
+#: tritron_launcher/launcher.py:5676
 msgid "Open file location"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5689 tritron_launcher/launcher.py:7183
+#: tritron_launcher/launcher.py:5726 tritron_launcher/launcher.py:7259
 #, python-format
 msgid "%s already exists"
 msgstr ""
 
-#: tritron_launcher/launcher.py:5828 tritron_launcher/launcher.py:7026
+#: tritron_launcher/launcher.py:5872 tritron_launcher/launcher.py:7102
 #, python-format
 msgid "%s is running"
 msgstr ""
 
-#: tritron_launcher/launcher.py:6320 tritron_launcher/launcher.py:8732
-msgid "Settings"
+#: tritron_launcher/launcher.py:6410
+msgid "Backup Settings"
 msgstr ""
 
-#: tritron_launcher/launcher.py:6709
+#: tritron_launcher/launcher.py:6428
+msgid "Select a backup file to restore"
+msgstr ""
+
+#: tritron_launcher/launcher.py:6431
+msgid "Tritron Launcher Backup files"
+msgstr ""
+
+#: tritron_launcher/launcher.py:6444 tritron_launcher/launcher.py:6471
+msgid "This is not a valid Tritron Launcher backup file."
+msgstr ""
+
+#: tritron_launcher/launcher.py:6785
 msgid "Steam games can't run"
 msgstr ""
 
-#: tritron_launcher/launcher.py:6710
+#: tritron_launcher/launcher.py:6786
 msgid "To run Steam games, Tritron Launcher needs access to the host system."
 msgstr ""
 
-#: tritron_launcher/launcher.py:6710 tritron_launcher/utils.py:1754
+#: tritron_launcher/launcher.py:6786 tritron_launcher/utils.py:1754
 msgid "Run the command below in a terminal, then restart Tritron Launcher."
 msgstr ""
 
-#: tritron_launcher/launcher.py:6958
+#: tritron_launcher/launcher.py:7034
 #, python-format
 msgid "Edit %s"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7083
+#: tritron_launcher/launcher.py:7159
 msgid "Failed to remove prefix"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7324
+#: tritron_launcher/launcher.py:7400
 msgid "No internet connection"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7358
+#: tritron_launcher/launcher.py:7434
 msgid "Do you want to discard these prefixes?"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7359
+#: tritron_launcher/launcher.py:7435
 msgid "Do you want to discard this prefix?"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7420 tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1330
+#: tritron_launcher/launcher.py:7496 tritron_launcher/runner.py:1384
+#: tritron_launcher/runner.py:1391
 msgid "Downloading {}..."
 msgstr ""
 
-#: tritron_launcher/launcher.py:7479
+#: tritron_launcher/launcher.py:7555
 #, python-format
 msgid "%s was not installed!"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7526
+#: tritron_launcher/launcher.py:7602
 msgid "Download complete"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7533
+#: tritron_launcher/launcher.py:7609
 #, python-format
 msgid "Error during download: %s"
 msgstr ""
 
-#: tritron_launcher/launcher.py:7538
+#: tritron_launcher/launcher.py:7614
 #, python-format
 msgid "Installing %s..."
 msgstr ""
 
-#: tritron_launcher/launcher.py:7540 tritron_launcher/launcher.py:7543 tritron_launcher/launcher.py:7546
-#: tritron_launcher/launcher.py:7550
+#: tritron_launcher/launcher.py:7616 tritron_launcher/launcher.py:7619
+#: tritron_launcher/launcher.py:7622 tritron_launcher/launcher.py:7626
 msgid "Please close the login window and wait."
 msgstr ""
 
-#: tritron_launcher/launcher.py:7549
+#: tritron_launcher/launcher.py:7625
 msgid "Please don't change the installation path."
 msgstr ""
 
-#: tritron_launcher/launcher.py:7556
+#: tritron_launcher/launcher.py:7632
 msgid "Please close Wargaming to finish the installation."
 msgstr ""
 
-#: tritron_launcher/launcher.py:8043
-msgid "Language"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8047
-msgid "Interface Mode"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8051
-msgid "List"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8052
-msgid "Grid"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8053
-msgid "Covers"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8054
-msgid "Showcase"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8056
-msgid "Customize"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8059
-msgid "Theme"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8063
-msgid "System Theme"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8067
-msgid "Startup Window Size"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8071
-msgid "Default size"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8072
-msgid "Remember size"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8073
-msgid "Maximized"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8074
-msgid "Fullscreen"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8075 tritron_launcher/launcher.py:8488
-msgid "Alt+Enter toggles fullscreen"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8077
-msgid "SteamGridDB"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8078
-msgid "Automatically fetches game icons, covers, and banners from SteamGridDB"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8082
-msgid "API Key"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8089
-msgid "Prefixes Location"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8093
-msgid "The location where prefixes are created"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8102 tritron_launcher/launcher.py:10093
-msgid "Tools"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8109
-msgid "Runtime"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8114 tritron_launcher/launcher.py:8561
-msgid "Proton Manager"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8117
-msgid "Miscellaneous"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8120 tritron_launcher/launcher.py:10010 tritron_launcher/shortcut.py:48
-msgid "GPU"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8129
-msgid "Auto-close"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8130
-msgid "Automatically closes the application when launching a game"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8132
-msgid "Autostart"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8133
-msgid "Automatically starts the application with the system"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8135
-msgid "System tray icon"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8136
-msgid "Displays the application icon in the system tray"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8139
-msgid "Minimized startup"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8140
-msgid "Starts the application minimized to the system tray"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8143
-msgid "Monochrome icon"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8144
-msgid "Displays a monochrome application icon in the system tray"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8147
-msgid "Splash window"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8148
-msgid ""
-"Displays a splash window with information about Proton, Steam Linux Runtime, "
-"and other required components when launching a game"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8151
-msgid "Automatic updates"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8152
-msgid ""
-"Checks for and updates Proton, Steam Linux Runtime, and other required "
-"components when launching a game"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8155 tritron_launcher/launcher.py:9464
-msgid "What's new"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8156
-msgid "Displays the release notes when the application starts"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8159
-msgid "AppImage update"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8160
-msgid "Checks for a new version of the AppImage when the application starts"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8164
-msgid "Auto-create shortcuts"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8166
-msgid ""
-"Automatically creates shortcuts when installing something through the file "
-"manager"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8169
-msgid "Title Bar"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8172 tritron_launcher/utils.py:2233
-msgid "System"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8174
-msgid "Hidden"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8176
-msgid "System: title bar drawn by the window manager"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8176
-msgid "GTK: default GTK header bar"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8176
-msgid ""
-"Hidden: hides the title bar of the main window, keeping only the window "
-"buttons"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8178
-msgid "Gamepad navigation"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8179
-msgid "Allows navigation through the application using a gamepad"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8181 tritron_launcher/launcher.py:10032 tritron_launcher/shortcut.py:71
-msgid "Wayland driver"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8182 tritron_launcher/launcher.py:10033 tritron_launcher/shortcut.py:72
-msgid "Runs games using the Wine Wayland driver"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8185 tritron_launcher/launcher.py:10035 tritron_launcher/shortcut.py:74
-msgid "Runs 32-bit games using the 64-bit driver"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8195 tritron_launcher/launcher.py:10022
-msgid "Cloud Sync"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8196 tritron_launcher/launcher.py:10023
-msgid ""
-"Syncs the saves and playtime of Steam, GOG and Epic Games with the cloud"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8199 tritron_launcher/launcher.py:10027 tritron_launcher/shortcut.py:66
-msgid "May fix gamepad issues with some games"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8200 tritron_launcher/launcher.py:10028 tritron_launcher/shortcut.py:67
-msgid "No Sleep"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8201 tritron_launcher/launcher.py:10029 tritron_launcher/shortcut.py:68
-msgid "Prevents the system from suspending while gaming"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8203 tritron_launcher/launcher.py:10031 tritron_launcher/shortcut.py:70
-msgid "Shows the running game as your Discord activity"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8205
-msgid "Support the Project"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8223
-msgid "Global Environment Variables"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8259
-msgid "Version"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8302
-msgid "Default Prefix Tools"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8332
-msgid "A lightweight and minimalist game launcher"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8341
-msgid "Report a Bug"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8354 tritron_launcher/launcher.py:10092 tritron_launcher/launcher.py:10239
-#: tritron_launcher/shortcut.py:151
-msgid "General"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8355
-msgid "Defaults"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8356
-msgid "Interface"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8357
-msgid "About"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8365
-msgid "Backup"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8365
-msgid "Restore"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8439
-#, python-format
-msgid "Clear Logs (%s)"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8442
-msgid "Clear Logs"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8488
-msgid "Grid, Covers or Showcase mode"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8606
-msgid "Do you want to save the changes?"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8636
-msgid "Backup Settings"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8643
-msgid "Select a backup file to restore"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8649
-msgid "Tritron Launcher Backup files"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8664 tritron_launcher/launcher.py:8698
-msgid "This is not a valid Tritron Launcher backup file."
-msgstr ""
-
-#: tritron_launcher/launcher.py:8742 tritron_launcher/launcher.py:11649
-msgid "Select a prefix location"
-msgstr ""
-
-#: tritron_launcher/launcher.py:8928
+#: tritron_launcher/launcher.py:8096
 #, python-format
 msgid "Duplicate %s"
 msgstr ""
 
-#: tritron_launcher/launcher.py:8989
+#: tritron_launcher/launcher.py:8157
 msgid "Sign in to Steam"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9014
+#: tritron_launcher/launcher.py:8182
 msgid "Username"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9014
+#: tritron_launcher/launcher.py:8182
 msgid "Password"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9070 tritron_launcher/launcher.py:9893 tritron_launcher/launcher.py:11130
+#: tritron_launcher/launcher.py:8238 tritron_launcher/launcher.py:8908
+#: tritron_launcher/launcher.py:10157
 msgid "Sign in"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9084 tritron_launcher/launcher.py:9892 tritron_launcher/launcher.py:11127
-#: tritron_launcher/launcher.py:11139
+#: tritron_launcher/launcher.py:8252 tritron_launcher/launcher.py:8907
+#: tritron_launcher/launcher.py:10154 tritron_launcher/launcher.py:10166
 msgid "Loading..."
 msgstr ""
 
-#: tritron_launcher/launcher.py:9090
+#: tritron_launcher/launcher.py:8258
 msgid "Failed to download Aurelia"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9142 tritron_launcher/launcher.py:9221
+#: tritron_launcher/launcher.py:8310 tritron_launcher/launcher.py:8389
 msgid "Approve this sign-in in your Steam Mobile app."
 msgstr ""
 
-#: tritron_launcher/launcher.py:9157
+#: tritron_launcher/launcher.py:8325
 msgid "QR sign-in is unavailable"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9183 tritron_launcher/launcher.py:9194 tritron_launcher/launcher.py:9378
+#: tritron_launcher/launcher.py:8351 tritron_launcher/launcher.py:8362
+#: tritron_launcher/launcher.py:8546
 msgid "Signing in..."
 msgstr ""
 
-#: tritron_launcher/launcher.py:9224
+#: tritron_launcher/launcher.py:8392
 msgid "Steam Guard code sent to your email"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9226
+#: tritron_launcher/launcher.py:8394
 msgid "Steam Guard code from your Steam Mobile app"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9236
+#: tritron_launcher/launcher.py:8404
 msgid "Approve this sign-in in your Steam Mobile app, then sign in again."
 msgstr ""
 
-#: tritron_launcher/launcher.py:9256 tritron_launcher/utils.py:2307 tritron_launcher/utils.py:2371
-#: tritron_launcher/utils.py:2378 tritron_launcher/utils.py:2470
+#: tritron_launcher/launcher.py:8424 tritron_launcher/utils.py:2274
+#: tritron_launcher/utils.py:2338 tritron_launcher/utils.py:2345
+#: tritron_launcher/utils.py:2437
 msgid "Sign-in failed"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9277
+#: tritron_launcher/launcher.py:8445
 msgid "Sign in to Epic Games"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9403
+#: tritron_launcher/launcher.py:8571
 msgid "Sign in to GOG"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9422
+#: tritron_launcher/launcher.py:8590
 msgid "Sign in to Battle.net"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9478
+#: tritron_launcher/launcher.py:8632
+msgid "What's new"
+msgstr ""
+
+#: tritron_launcher/launcher.py:8646
 msgid "Don't show this next time"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9592
+#: tritron_launcher/launcher.py:8725
 msgid "Blizzard does not allow third-party apps to connect to Battle.net."
 msgstr ""
 
-#: tritron_launcher/launcher.py:9593
+#: tritron_launcher/launcher.py:8726
 msgid ""
 "Use it at your own risk: your account could be suspended or banned.\n"
 "If you prefer a safe option, install the official Battle.net client."
 msgstr ""
 
-#: tritron_launcher/launcher.py:9596 tritron_launcher/utils.py:1561
+#: tritron_launcher/launcher.py:8729 tritron_launcher/utils.py:1561
 msgid "Warning"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9597 tritron_launcher/utils.py:3992
+#: tritron_launcher/launcher.py:8730
 msgid "Continue"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9600
+#: tritron_launcher/launcher.py:8733
 msgid "Install Battle.net"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9611
-#, python-brace-format
-msgid "Tritron Launcher {0} is available."
-msgstr ""
-
-#: tritron_launcher/launcher.py:9612
-msgid "Do you want to install it?"
-msgstr ""
-
-#: tritron_launcher/launcher.py:9614
-msgid "Install"
-msgstr ""
-
-#: tritron_launcher/launcher.py:9615
-msgid "Later"
-msgstr ""
-
-#: tritron_launcher/launcher.py:9617 tritron_launcher/launcher.py:9623
-msgid "Update"
-msgstr ""
-
-#: tritron_launcher/launcher.py:9649
-#, python-brace-format
-msgid "Downloading Tritron Launcher {0}..."
-msgstr ""
-
-#: tritron_launcher/launcher.py:9680
-msgid "Failed to install the update."
-msgstr ""
-
-#: tritron_launcher/launcher.py:9745
-msgid "New"
-msgstr ""
-
-#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+#: tritron_launcher/launcher.py:8832 tritron_launcher/shortcut.py:92
 msgid "Pre-launch"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9817 tritron_launcher/shortcut.py:92
+#: tritron_launcher/launcher.py:8832 tritron_launcher/shortcut.py:92
 msgid "Command or script to run before the game"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+#: tritron_launcher/launcher.py:8834 tritron_launcher/shortcut.py:94
 msgid "Post-launch"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9819 tritron_launcher/shortcut.py:94
+#: tritron_launcher/launcher.py:8834 tritron_launcher/shortcut.py:94
 msgid "Command or script to run after the game"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9851
+#: tritron_launcher/launcher.py:8866
 msgid "Steam User"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9868 tritron_launcher/launcher.py:10413 tritron_launcher/launcher.py:10415
+#: tritron_launcher/launcher.py:8883 tritron_launcher/launcher.py:9440
+#: tritron_launcher/launcher.py:9442
 msgid "No Steam users found"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9884
+#: tritron_launcher/launcher.py:8899
 msgid "User"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9910
+#: tritron_launcher/launcher.py:8925
 msgid "Account"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9955
+#: tritron_launcher/launcher.py:8970
 msgid "Path to the game executable"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9972
+#: tritron_launcher/launcher.py:8987
 msgid "Select an executable"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9973
+#: tritron_launcher/launcher.py:8988
 msgid "Run an installer"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9990
+#: tritron_launcher/launcher.py:9005
 msgid "Specific Runtime"
 msgstr ""
 
-#: tritron_launcher/launcher.py:9998
+#: tritron_launcher/launcher.py:9013
 msgid "Path to the prefix"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10006
+#: tritron_launcher/launcher.py:9021
 msgid "Specific Proton"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10017 tritron_launcher/shortcut.py:55
+#: tritron_launcher/launcher.py:9025 tritron_launcher/shortcut.py:48
+msgid "GPU"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9032 tritron_launcher/shortcut.py:55
 msgid "Game Arguments"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10045
+#: tritron_launcher/launcher.py:9037
+msgid "Cloud Sync"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9038
+msgid ""
+"Syncs the saves and playtime of Steam, GOG and Epic Games with the cloud"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9042 tritron_launcher/shortcut.py:66
+msgid "May fix gamepad issues with some games"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9043 tritron_launcher/shortcut.py:67
+msgid "No Sleep"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9044 tritron_launcher/shortcut.py:68
+msgid "Prevents the system from suspending while gaming"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9046 tritron_launcher/shortcut.py:70
+msgid "Shows the running game as your Discord activity"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9047 tritron_launcher/shortcut.py:71
+msgid "Wayland driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9048 tritron_launcher/shortcut.py:72
+msgid "Runs games using the Wine Wayland driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9050 tritron_launcher/shortcut.py:74
+msgid "Runs 32-bit games using the 64-bit driver"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9060
 msgid "Shortcut"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10050
+#: tritron_launcher/launcher.py:9065
 msgid "Desktop"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10051
+#: tritron_launcher/launcher.py:9066
 msgid "App Menu"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10052
+#: tritron_launcher/launcher.py:9067
 msgid "Steam"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10094 tritron_launcher/shortcut.py:152 tritron_launcher/utils.py:2710
+#: tritron_launcher/launcher.py:9107 tritron_launcher/launcher.py:9266
+#: tritron_launcher/shortcut.py:151
+msgid "General"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9108
+msgid "Tools"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9109 tritron_launcher/shortcut.py:152
+#: tritron_launcher/utils.py:2677
 msgid "Launch Arguments"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10095 tritron_launcher/shortcut.py:153
+#: tritron_launcher/launcher.py:9110 tritron_launcher/shortcut.py:153
 msgid "Additional Application"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10219
+#: tritron_launcher/launcher.py:9181
+msgid "Click to choose the cover art"
+msgstr ""
+
+#: tritron_launcher/launcher.py:9246
 msgid "Refresh"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10222
+#: tritron_launcher/launcher.py:9249
 msgid "Load from file"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10225
+#: tritron_launcher/launcher.py:9252
 msgid "Load from URL"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10228 tritron_launcher/proton_manager.py:334
-#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
-#: tritron_launcher/proton_manager.py:426 tritron_launcher/proton_manager.py:453
-#: tritron_launcher/proton_manager.py:521
+#: tritron_launcher/launcher.py:9255 tritron_launcher/proton_manager.py:306
+#: tritron_launcher/proton_manager.py:603
+#: tritron_launcher/proton_manager.py:646
+#: tritron_launcher/proton_manager.py:664
+#: tritron_launcher/proton_manager.py:711
+#: tritron_launcher/proton_manager.py:740
+#: tritron_launcher/proton_manager.py:808
 msgid "Remove"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10409
+#: tritron_launcher/launcher.py:9436
 msgid "Steam not found"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10410
+#: tritron_launcher/launcher.py:9437
 msgid "To add Steam shortcuts, Tritron Launcher needs access to Steam."
 msgstr ""
 
-#: tritron_launcher/launcher.py:10410
+#: tritron_launcher/launcher.py:9437
 msgid "Run the commands below in a terminal, then restart Tritron Launcher."
 msgstr ""
 
-#: tritron_launcher/launcher.py:10419 tritron_launcher/shortcut.py:169
+#: tritron_launcher/launcher.py:9446 tritron_launcher/shortcut.py:169
 msgid "Vulkan Layer not found"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10570
+#: tritron_launcher/launcher.py:9597
 msgid "Select an image for the cover"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10571
+#: tritron_launcher/launcher.py:9598
 msgid "Select an image for the banner"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10572
+#: tritron_launcher/launcher.py:9599
 msgid "Select an image for the icon"
 msgstr ""
 
-#: tritron_launcher/launcher.py:10602
+#: tritron_launcher/launcher.py:9629
 msgid "Enter the image URL"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11129
+#: tritron_launcher/launcher.py:10156
 msgid "Not logged in"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11130
+#: tritron_launcher/launcher.py:10157
 msgid "Switch User"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11333
+#: tritron_launcher/launcher.py:10360
 msgid "Select an install location"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11349
+#: tritron_launcher/launcher.py:10376
 msgid "Add a game"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11356
+#: tritron_launcher/launcher.py:10383
 msgid "Install a launcher"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11364
+#: tritron_launcher/launcher.py:10391
 msgid "Experimental"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11418
+#: tritron_launcher/launcher.py:10445
 msgid "Select the game installer"
 msgstr ""
 
-#: tritron_launcher/launcher.py:11626
+#: tritron_launcher/launcher.py:10653
 msgid "Select the game executable"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:161
+#: tritron_launcher/launcher.py:10676
+msgid "Select a prefix location"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:167
+msgid "Search every Proton build"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:170
+#: tritron_launcher/proton_manager.py:346
+msgid "Install from file"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:171
+msgid "Install a Proton build from a .tar.gz, .tar.xz or .tar.zst file"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:197
+#: tritron_launcher/proton_manager.py:198 tritron_launcher/runner.py:656
+#: tritron_launcher/runner.py:796 tritron_launcher/runner.py:883
+#: tritron_launcher/runner.py:956
+msgid "Installed"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:277
+msgid "No Proton build is installed yet. Pick one from the list above."
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:293
+msgid "Used by 1 game"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:293
+#, python-format
+msgid "Used by %d games"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:300
+msgid "Use as default"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:311
+msgid "Installed with ChoutesOS"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:313
+msgid "Games using it switch to the default Proton"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:340
+msgid "Proton archives"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:362
+#, python-format
+msgid "%s is installed."
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:364
+#, python-format
+msgid "Could not install this file: %s"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:411
+msgid "Still loading some sources…"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:413
+msgid "Searching…"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:413
+msgid "No Proton build matches your search."
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:424
 msgid "Retry"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:203
+#: tritron_launcher/proton_manager.py:466
 #, python-format
 msgid "GitHub rate limit reached until %s"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:205
+#: tritron_launcher/proton_manager.py:468
 msgid "GitHub rate limit reached"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:207
+#: tritron_launcher/proton_manager.py:470
 msgid "Set the GITHUB_TOKEN environment variable to raise the limit"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:209
+#: tritron_launcher/proton_manager.py:472
 msgid "Could not reach the server"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:235
+#: tritron_launcher/proton_manager.py:499
 msgid "Could not load releases"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:361 tritron_launcher/proton_manager.py:379
-#: tritron_launcher/proton_manager.py:393 tritron_launcher/proton_manager.py:426
-#: tritron_launcher/proton_manager.py:527 tritron_launcher/proton_manager.py:531
-#: tritron_launcher/proton_manager.py:541
+#: tritron_launcher/proton_manager.py:646
+#: tritron_launcher/proton_manager.py:664
+#: tritron_launcher/proton_manager.py:678
+#: tritron_launcher/proton_manager.py:711
+#: tritron_launcher/proton_manager.py:815
+#: tritron_launcher/proton_manager.py:819
+#: tritron_launcher/proton_manager.py:829
 msgid "Download"
 msgstr ""
 
-#: tritron_launcher/proton_manager.py:425
+#: tritron_launcher/proton_manager.py:710
 msgid "Download failed"
 msgstr ""
 
-#: tritron_launcher/runner.py:298
+#: tritron_launcher/proton_manager.py:841
+msgid "the archive must hold one folder"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:845
+#, python-format
+msgid "%s is already installed"
+msgstr ""
+
+#: tritron_launcher/proton_manager.py:854
+#, python-format
+msgid "%s is not a Proton build"
+msgstr ""
+
+#: tritron_launcher/runner.py:290
 msgid "Starting Steam game..."
 msgstr ""
 
-#: tritron_launcher/runner.py:609 tritron_launcher/runner.py:946
+#: tritron_launcher/runner.py:592 tritron_launcher/runner.py:929
 #, python-format
 msgid "Failed to install %s"
 msgstr ""
 
-#: tritron_launcher/runner.py:612 tritron_launcher/runner.py:615
+#: tritron_launcher/runner.py:595 tritron_launcher/runner.py:598
 #, python-format
 msgid "Not enough space to install %s"
 msgstr ""
 
-#: tritron_launcher/runner.py:613
+#: tritron_launcher/runner.py:596
 #, python-format
 msgid "It needs %s, but only %s is free."
 msgstr ""
 
-#: tritron_launcher/runner.py:629
+#: tritron_launcher/runner.py:612
 #, python-format
 msgid "Failed to repair %s"
 msgstr ""
 
-#: tritron_launcher/runner.py:631
+#: tritron_launcher/runner.py:614
 #, python-format
 msgid "%s was repaired"
 msgstr ""
 
-#: tritron_launcher/runner.py:656 tritron_launcher/runner.py:795 tritron_launcher/runner.py:882
-#: tritron_launcher/runner.py:955 tritron_launcher/runner.py:1267
+#: tritron_launcher/runner.py:639 tritron_launcher/runner.py:778
+#: tritron_launcher/runner.py:865 tritron_launcher/runner.py:938
+#: tritron_launcher/runner.py:1328
 msgid "Installing"
 msgstr ""
 
-#: tritron_launcher/runner.py:673 tritron_launcher/runner.py:813 tritron_launcher/runner.py:900
-#: tritron_launcher/runner.py:972
-msgid "Installed"
-msgstr ""
-
-#: tritron_launcher/runner.py:680 tritron_launcher/runner.py:903 tritron_launcher/runner.py:993
+#: tritron_launcher/runner.py:663 tritron_launcher/runner.py:886
+#: tritron_launcher/runner.py:980
 msgid "Syncing saves"
 msgstr ""
 
-#: tritron_launcher/runner.py:697 tritron_launcher/runner.py:838 tritron_launcher/runner.py:980
+#: tritron_launcher/runner.py:680 tritron_launcher/runner.py:821
+#: tritron_launcher/runner.py:964
 #, python-format
 msgid "Failed to launch %s"
 msgstr ""
 
-#: tritron_launcher/runner.py:723
+#: tritron_launcher/runner.py:706 tritron_launcher/runner.py:1016
+#: tritron_launcher/runner.py:1050
 msgid "Installing prerequisites"
 msgstr ""
 
-#: tritron_launcher/runner.py:798 tritron_launcher/runner.py:885 tritron_launcher/runner.py:958
-#: tritron_launcher/runner.py:1200 tritron_launcher/runner.py:1267
+#: tritron_launcher/runner.py:781 tritron_launcher/runner.py:868
+#: tritron_launcher/runner.py:942 tritron_launcher/runner.py:1261
+#: tritron_launcher/runner.py:1328
 msgid "Verifying"
 msgstr ""
 
-#: tritron_launcher/runner.py:1077
+#: tritron_launcher/runner.py:1139
 #, python-format
 msgid "%s was not found"
 msgstr ""
 
-#: tritron_launcher/runner.py:1078
+#: tritron_launcher/runner.py:1140
 msgid "Please install it or use another Proton version."
 msgstr ""
 
-#: tritron_launcher/runner.py:1236 tritron_launcher/runner.py:1273
+#: tritron_launcher/runner.py:1297 tritron_launcher/runner.py:1334
 #, python-format
 msgid "Time remaining: %s"
 msgstr ""
 
-#: tritron_launcher/runner.py:1240 tritron_launcher/runner.py:1267 tritron_launcher/runner.py:1269
-#: tritron_launcher/runner.py:1271
+#: tritron_launcher/runner.py:1301 tritron_launcher/runner.py:1328
+#: tritron_launcher/runner.py:1330 tritron_launcher/runner.py:1332
 msgid "Downloading"
 msgstr ""
 
-#: tritron_launcher/runner.py:1320 tritron_launcher/runner.py:1339
+#: tritron_launcher/runner.py:1381 tritron_launcher/runner.py:1400
 msgid "{} is up to date"
 msgstr ""
 
-#: tritron_launcher/runner.py:1323 tritron_launcher/runner.py:1328
+#: tritron_launcher/runner.py:1384 tritron_launcher/runner.py:1389
 msgid "Updating {}..."
 msgstr ""
 
-#: tritron_launcher/runner.py:1332
+#: tritron_launcher/runner.py:1393
 msgid "{} are up to date"
 msgstr ""
 
-#: tritron_launcher/runner.py:1394
+#: tritron_launcher/runner.py:1455
 msgid "The keys and values were successfully added to the registry."
 msgstr ""
 
@@ -1676,169 +1627,154 @@ msgstr ""
 msgid "Select an icon for the shortcut"
 msgstr ""
 
-#: tritron_launcher/utils.py:2227 tritron_launcher/utils.py:2228 tritron_launcher/utils.py:2229
-#: tritron_launcher/utils.py:2230
+#: tritron_launcher/utils.py:2197 tritron_launcher/utils.py:2198
+#: tritron_launcher/utils.py:2199 tritron_launcher/utils.py:2200
 msgid "Latest"
 msgstr ""
 
-#: tritron_launcher/utils.py:2254 tritron_launcher/utils.py:2260
-msgid "Flatpak"
-msgstr ""
-
-#: tritron_launcher/utils.py:2304
+#: tritron_launcher/utils.py:2271
 msgid "Failed to download Legendary"
 msgstr ""
 
-#: tritron_launcher/utils.py:2368
+#: tritron_launcher/utils.py:2335
 msgid "Failed to download GOGDL"
 msgstr ""
 
-#: tritron_launcher/utils.py:2417
+#: tritron_launcher/utils.py:2384
 #, python-format
 msgid "Could not remove %s"
 msgstr ""
 
-#: tritron_launcher/utils.py:2429 tritron_launcher/utils.py:2506 tritron_launcher/utils.py:2555
+#: tritron_launcher/utils.py:2396 tritron_launcher/utils.py:2473
+#: tritron_launcher/utils.py:2522
 msgid "Uninstall failed"
 msgstr ""
 
-#: tritron_launcher/utils.py:2467
+#: tritron_launcher/utils.py:2434
 msgid "Failed to download Battle.net"
 msgstr ""
 
-#: tritron_launcher/utils.py:2659
+#: tritron_launcher/utils.py:2626
 msgid "Select a command or script"
 msgstr ""
 
-#: tritron_launcher/utils.py:2708
+#: tritron_launcher/utils.py:2675
 msgid "Presets"
 msgstr ""
 
-#: tritron_launcher/utils.py:2877 tritron_launcher/utils.py:3022
+#: tritron_launcher/utils.py:2844 tritron_launcher/utils.py:2989
 msgid "Enable"
 msgstr ""
 
-#: tritron_launcher/utils.py:2884
+#: tritron_launcher/utils.py:2851
 msgid "Path to the application"
 msgstr ""
 
-#: tritron_launcher/utils.py:2896
+#: tritron_launcher/utils.py:2863
 msgid "Select an additional application"
 msgstr ""
 
-#: tritron_launcher/utils.py:2914
+#: tritron_launcher/utils.py:2881
 msgid "Delay (seconds)"
 msgstr ""
 
-#: tritron_launcher/utils.py:2923
+#: tritron_launcher/utils.py:2890
 msgid "Run the application first"
 msgstr ""
 
-#: tritron_launcher/utils.py:2979
+#: tritron_launcher/utils.py:2946
 msgid "Lossless Scaling Location"
 msgstr ""
 
-#: tritron_launcher/utils.py:2985
+#: tritron_launcher/utils.py:2952
 msgid "Lossless.dll location"
 msgstr ""
 
-#: tritron_launcher/utils.py:2997
+#: tritron_launcher/utils.py:2964
 msgid "Select the Lossless.dll file"
 msgstr ""
 
-#: tritron_launcher/utils.py:3025
+#: tritron_launcher/utils.py:2992
 msgid "Multiplier"
 msgstr ""
 
-#: tritron_launcher/utils.py:3030
+#: tritron_launcher/utils.py:2997
 msgid "Multiply the FPS"
 msgstr ""
 
-#: tritron_launcher/utils.py:3032
+#: tritron_launcher/utils.py:2999
 msgid "Flow Scale"
 msgstr ""
 
-#: tritron_launcher/utils.py:3041
+#: tritron_launcher/utils.py:3008
 msgid "Lower the internal motion estimation resolution"
 msgstr ""
 
-#: tritron_launcher/utils.py:3043
+#: tritron_launcher/utils.py:3010
 msgid "Performance Mode"
 msgstr ""
 
-#: tritron_launcher/utils.py:3044
+#: tritron_launcher/utils.py:3011
 msgid "Massively improve performance at the cost of quality"
 msgstr ""
 
-#: tritron_launcher/utils.py:3046
+#: tritron_launcher/utils.py:3013
 msgid "HDR Mode"
 msgstr ""
 
-#: tritron_launcher/utils.py:3047
+#: tritron_launcher/utils.py:3014
 msgid "Enable special HDR-only behavior"
 msgstr ""
 
-#: tritron_launcher/utils.py:3049
+#: tritron_launcher/utils.py:3016
 msgid "Present Mode (Experimental)"
 msgstr ""
 
-#: tritron_launcher/utils.py:3053
+#: tritron_launcher/utils.py:3020
 msgid "Override the present mode"
 msgstr ""
 
-#: tritron_launcher/utils.py:3464
+#: tritron_launcher/utils.py:3438
 msgid "No SteamGridDB API key configured."
 msgstr ""
 
-#: tritron_launcher/utils.py:3465
+#: tritron_launcher/utils.py:3439
 msgid "Add your API key in Settings first."
 msgstr ""
 
-#: tritron_launcher/utils.py:3478
+#: tritron_launcher/utils.py:3452
 msgid "Choose a cover"
 msgstr ""
 
-#: tritron_launcher/utils.py:3479
+#: tritron_launcher/utils.py:3453
 msgid "Choose a banner"
 msgstr ""
 
-#: tritron_launcher/utils.py:3480
+#: tritron_launcher/utils.py:3454
 msgid "Choose an icon"
 msgstr ""
 
-#: tritron_launcher/utils.py:3614
+#: tritron_launcher/utils.py:3588
 msgid "No results found"
 msgstr ""
 
-#: tritron_launcher/utils.py:3972
-msgid "Are you enjoying Tritron Launcher?"
-msgstr ""
-
-#: tritron_launcher/utils.py:3976
-msgid "Please consider donating"
-msgstr ""
-
-#: tritron_launcher/utils.py:3982
-msgid "Never show this message again"
-msgstr ""
-
-#: tritron_launcher/utils.py:4024
+#: tritron_launcher/utils.py:3918
 #, python-format
 msgid "The local saves of %s are different from the cloud saves."
 msgstr ""
 
-#: tritron_launcher/utils.py:4025
+#: tritron_launcher/utils.py:3919
 msgid "Which saves do you want to keep?"
 msgstr ""
 
-#: tritron_launcher/utils.py:4026
+#: tritron_launcher/utils.py:3920
 msgid "Keep cloud saves"
 msgstr ""
 
-#: tritron_launcher/utils.py:4027
+#: tritron_launcher/utils.py:3921
 msgid "Keep local saves"
 msgstr ""
 
-#: tritron_launcher/utils.py:4029
+#: tritron_launcher/utils.py:3923
 msgid "Save conflict"
 msgstr ""

@@ -106,9 +106,12 @@ LANG_NAMES = {
 
 
 def get_system_locale():
-    lang = os.environ.get('LANG') or os.environ.get('LC_MESSAGES')
-    if lang:
-        return lang.split('.')[0]
+    """The system language: LANGUAGE (its first entry, as Plasma sets it), then LC_ALL,
+    LC_MESSAGES and LANG."""
+    for var in ('LANGUAGE', 'LC_ALL', 'LC_MESSAGES', 'LANG'):
+        value = (os.environ.get(var) or '').split(':')[0].split('.')[0].split('@')[0]
+        if value and value not in ('C', 'POSIX'):
+            return value
 
     try:
         loc = locale.getdefaultlocale()[0]
@@ -124,7 +127,12 @@ def get_language_from_config():
     if os.path.exists(CONFIG_FILE_DIR):
         try:
             with open(CONFIG_FILE_DIR, 'r', encoding='utf-8') as f:
-                return json.load(f).get('language')
+                data = json.load(f)
+            # "" (the default) means the system language; a language saved before 2.0.0 was only the
+            # system language of the first start, so it does not count (see ConfigManager)
+            if data.get('language-follows-system') != 'True':
+                return None
+            return data.get('language') or None
         except (OSError, json.JSONDecodeError):
             return None
     return None

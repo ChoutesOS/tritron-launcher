@@ -28,7 +28,7 @@ class ConfigManager:
             'auto-create-shortcuts': 'False',
             'wayland': 'False',
             'wow64': 'False',
-            'language': lang,
+            'language': '',   # the system language
             'show-hidden': 'False',
             'automatic-updates': 'True',
             'whats-new-version': '',
@@ -83,7 +83,7 @@ class ConfigManager:
             'grid-position': 'Middle',
             'grid-orientation': 'Vertical',
             'carousel-style': 'Fan',
-            'top-bar-order': 'search,categories,add,clock,settings,sort,kill',
+            'top-bar-order': 'search,categories,add,clock,proton,sort,kill',
             'grid-max-children-enabled': 'False',
             'grid-max-children-per-line': '20',
             'overview-enabled': 'True',
@@ -110,6 +110,13 @@ class ConfigManager:
             if key not in self.config:
                 self.config[key] = default_value
                 updated = True
+
+        # Faugus and Choutes Play saved the system language of the first start as a fixed choice;
+        # from 2.0.0 the language follows the system unless the user picks one in Settings.
+        if self.config.get('language-follows-system') != 'True':
+            self.config['language'] = ''
+            self.config['language-follows-system'] = 'True'
+            updated = True
 
         # Tritron Launcher always uses its Home view, the system title bar and the
         # ChoutesOS look; these are no longer settings.
