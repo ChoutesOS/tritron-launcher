@@ -872,7 +872,9 @@ class ChoutesShell(Gtk.Box):
         hero.append(left)
         tex = texture(banner_path(game), 1280, 720)
         if tex is not None:
-            art = SizedPicture(tex, 460, 260)
+            # Game banners are 1920x620; a box of the same shape shows the whole picture, so a
+            # name or logo on it is never cut off.
+            art = SizedPicture(tex, 480, 155)
             art.add_css_class("cp-hero-art")
             art.set_overflow(Gtk.Overflow.HIDDEN)
             art.set_valign(Gtk.Align.CENTER)
