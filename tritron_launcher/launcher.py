@@ -9176,7 +9176,24 @@ class AddGame(Gtk.Box, HiDpiMixin, HookEntriesMixin, LaunchArgumentsMixin, AddAp
             button.set_halign(Gtk.Align.FILL)
             button.set_valign(Gtk.Align.FILL)
             button.set_overflow(Gtk.Overflow.HIDDEN)
-            button.set_child(content)
+            # hint shown while no cover is chosen, so the empty box reads as a button
+            hint = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+            hint.set_halign(Gtk.Align.CENTER)
+            hint.set_valign(Gtk.Align.CENTER)
+            hint.set_can_target(False)
+            hint_icon = Gtk.Image.new_from_icon_name("image-x-generic-symbolic")
+            hint_icon.set_pixel_size(32)
+            hint_label = Gtk.Label(label=_("Click to choose a cover"))
+            hint_label.set_wrap(True)
+            hint_label.set_justify(Gtk.Justification.CENTER)
+            hint.append(hint_icon)
+            hint.append(hint_label)
+            hint.add_css_class("dim-label")
+            overlay = Gtk.Overlay()
+            overlay.set_child(content)
+            overlay.add_overlay(hint)
+            self.cover_hint = hint
+            button.set_child(overlay)
             button.add_css_class("add-game-media-button")
             button.add_css_class("cover-empty")
             button.connect("clicked", on_cover_primary_click)
@@ -9870,6 +9887,7 @@ class AddGame(Gtk.Box, HiDpiMixin, HookEntriesMixin, LaunchArgumentsMixin, AddAp
             surface = HiDpiPaintable(texture, 300, 450)
             self.image_cover.set_paintable(surface)
             self.button_cover.remove_css_class("cover-empty")
+            self.cover_hint.set_visible(False)
 
         scale = self.device_scale()
 
@@ -9883,6 +9901,7 @@ class AddGame(Gtk.Box, HiDpiMixin, HookEntriesMixin, LaunchArgumentsMixin, AddAp
         else:
             self.image_cover.set_paintable(None)
             self.button_cover.add_css_class("cover-empty")
+            self.cover_hint.set_visible(True)
 
     def on_entry_focus_out(self):
         if self._steamgriddb_suggestion_id is not None:

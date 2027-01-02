@@ -1778,3 +1778,6 @@ msgstr ""
 #: tritron_launcher/utils.py:3923
 msgid "Save conflict"
 msgstr ""
+
+msgid "Click to choose a cover"
+msgstr ""
