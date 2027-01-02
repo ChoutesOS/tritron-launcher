@@ -22,4 +22,5 @@ jobs:
           test -x out/usr/bin/tritron-launcher
           test ! -e out/usr/bin/choutes-play
           test -f out/usr/share/icons/hicolor/scalable/apps/com.choutes.TritronLauncher.svg
+          test -f out/usr/share/icons/hicolor/16x16/apps/com.choutes.TritronLauncher.png
           test -f out/etc/xdg/autostart/com.choutes.TritronLauncher.migrate.desktop

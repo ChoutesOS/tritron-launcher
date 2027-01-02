@@ -40,3 +40,13 @@ install_data(
   install_dir: get_option('datadir') / 'icons' / 'hicolor' / 'scalable' / 'apps',
   rename: 'com.choutes.TritronLauncher.svg',
 )
+
+# Small sizes (menus, the taskbar) use a simpler drawing with a thicker ring
+# (small/tritron-launcher-small.svg), so the orbit stays visible at 16 to 32 px.
+foreach size : ['16', '22', '24', '32']
+  install_data(
+    'small' / 'com.choutes.TritronLauncher-' + size + '.png',
+    install_dir: get_option('datadir') / 'icons' / 'hicolor' / size + 'x' + size / 'apps',
+    rename: 'com.choutes.TritronLauncher.png',
+  )
+endforeach

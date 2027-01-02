@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="24 40 208 176">
   <!-- Tritron Launcher, one colour (tray) -->
-  <g fill="#bebebe" transform="translate(-14 -6) scale(1.12)">
-    <path d="M34 28h50a9 9 0 0 1 0 18H68v46a9 9 0 0 1-18 0V46H34a9 9 0 0 1 0-18z"/>
-    <path fill-opacity="0.75" d="M68 52a9 9 0 0 1 9 9v21h14.5l-1.2-1.3a6 6 0 0 1 8.4-8.5l12.2 11.3a6 6 0 0 1 0 8.8l-12.2 11.3a6 6 0 0 1-8.4-8.5l1.2-1.3H68a9 9 0 0 1-9-9V61a9 9 0 0 1 9-9z"/>
-  </g>
+  <defs><mask id="m"><rect x="0" y="0" width="256" height="256" fill="#fff"/>
+    <path d="M84 110 h16 v14 h14 v16 h-14 v14 h-16 v-14 h-14 v-16 h14 Z" fill="#000"/>
+    <circle cx="168" cy="114" r="9" fill="#000"/><circle cx="168" cy="146" r="9" fill="#000"/>
+    <circle cx="152" cy="130" r="9" fill="#000"/><circle cx="184" cy="130" r="9" fill="#000"/></mask></defs>
+  <g fill="#bebebe"><path mask="url(#m)" d="M62 108 C62 90 76 82 94 82 H162 C180 82 194 90 194 108 L212 168 C218 192 196 206 180 194 L156 174 H100 L76 194 C60 206 38 192 44 168 Z"/></g>
+  <ellipse cx="128" cy="142" rx="100" ry="30" fill="none" stroke="#bebebe" stroke-width="12" transform="rotate(-18 128 142)" stroke-dasharray="180 60 400"/>
 </svg>
